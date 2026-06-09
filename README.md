@@ -165,3 +165,4 @@ instead of silently falling back to the baked DB.
 write to the seed file, turning the host-unmodified property from a
 convention into a hard guarantee. Useful when sharing one seed across many
 parallel containers; not required for routine launches.
+# wps-sheets
