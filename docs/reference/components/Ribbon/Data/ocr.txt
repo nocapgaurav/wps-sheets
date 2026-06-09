@@ -1,0 +1,1 @@
+"Workbook(3)\nHome\nInsert\nData\nFormulas\nCollaboration\nView\nEfficiency\nShare\nEdit Mode\nWorkbook(3)\nData Import\nPivotTable\nFilter\nSort\nText to Number\nConditional Formatting\nData Validation\nDuplicates\nText to Columns\nSmart Fill\nGroup\nSplit Sheet\nMerge Sheets\nSheet1\n100%"

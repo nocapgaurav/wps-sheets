@@ -1,0 +1,105 @@
+- generic [ref=e2]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - button [ref=e8] [cursor=pointer]:
+          - img [ref=e10]
+        - button [ref=e15] [cursor=pointer]:
+          - img [ref=e17]
+        - button [ref=e23] [cursor=pointer]:
+          - img [ref=e25]
+        - generic [ref=e28]:
+          - generic [ref=e30]: Workbook(3)
+          - button [ref=e32] [cursor=pointer]:
+            - img [ref=e35]
+          - button [ref=e40] [cursor=pointer]:
+            - img [ref=e42]
+      - generic [ref=e75]:
+        - button [ref=e77] [cursor=pointer]
+        - button "Share" [ref=e83] [cursor=pointer]:
+          - img [ref=e85]
+          - generic [ref=e90]: Share
+        - button "Edit Mode" [ref=e94] [cursor=pointer]:
+          - img [ref=e97]
+          - generic [ref=e101]: Edit Mode
+          - img [ref=e103]
+        - generic [ref=e107]:
+          - generic:
+            - img
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - generic: Workbook(3)
+          - generic:
+            - button:
+              - generic:
+                - generic:
+                  - img
+          - generic:
+            - generic:
+              - button:
+                - generic:
+                  - img
+  - generic [ref=e108]:
+    - generic [ref=e3096]:
+      - generic [ref=e3100]:
+        - generic [ref=e3106]:
+          - button "Add component" [ref=e3108] [cursor=pointer]:
+            - img [ref=e3110]
+            - generic [ref=e3113]: Add component
+          - button "Title" [ref=e3116] [cursor=pointer]:
+            - img [ref=e3118]
+            - generic [ref=e3121]: Title
+          - button "Theme" [ref=e3123] [cursor=pointer]:
+            - img [ref=e3125]
+            - generic [ref=e3128]: Theme
+          - button "Full Screen Display" [ref=e3132] [cursor=pointer]:
+            - img [ref=e3134]
+            - generic [ref=e3143]: Full Screen Display
+        - button "Export dashboard" [ref=e3146] [cursor=pointer]:
+          - img [ref=e3148]
+          - generic [ref=e3154]: Export dashboard
+      - generic [ref=e3162]:
+        - generic [ref=e3163]:
+          - generic [ref=e3164]: Add a component to start building your dashboard
+          - generic [ref=e3165]: Supports various chart components such as bar charts, line charts, pie charts, etc., to visually present data and make business status clear at a glance
+        - generic [ref=e3166]:
+          - generic [ref=e3167] [cursor=pointer]:
+            - img [ref=e3169]
+            - generic [ref=e3170]: Bar Chart
+          - generic [ref=e3171] [cursor=pointer]:
+            - img [ref=e3173]
+            - generic [ref=e3174]: Line Chart
+          - generic [ref=e3175] [cursor=pointer]:
+            - img [ref=e3177]
+            - generic [ref=e3178]: Bar Graph
+          - generic [ref=e3179] [cursor=pointer]:
+            - img [ref=e3181]
+            - generic [ref=e3182]: Pie Chart
+          - generic [ref=e3183] [cursor=pointer]:
+            - img [ref=e3185]
+            - generic [ref=e3186]: Composite Chart
+          - generic [ref=e3187] [cursor=pointer]:
+            - img [ref=e3189]
+            - generic [ref=e3190]: Statistical Number
+          - generic [ref=e3191] [cursor=pointer]:
+            - img [ref=e3193]
+            - generic [ref=e3194]: Text
+    - generic [ref=e611]:
+      - generic [ref=e613]:
+        - button [ref=e616] [cursor=pointer]:
+          - img [ref=e618]
+        - generic [ref=e628]:
+          - option "Sheet1" [ref=e630] [cursor=pointer]:
+            - generic [ref=e634]: Sheet1
+          - option "Dashboard" [ref=e3196] [cursor=pointer]:
+            - generic [ref=e3199]:
+              - generic:
+                - img
+                - img
+              - generic [ref=e3200]: Dashboard
+        - button [ref=e638] [cursor=pointer]:
+          - img [ref=e640]
+      - button [ref=e3203] [cursor=pointer]:
+        - img [ref=e3205]

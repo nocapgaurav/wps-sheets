@@ -1,0 +1,123 @@
+{
+  "images": [
+    {
+      "url": "https://docs.cache.wpscdn.com/wps-365/production/assets/icon-close-2746e0b5.svg",
+      "status": 200,
+      "contentType": "image/svg+xml"
+    },
+    {
+      "url": "https://docs.cache.wpscdn.com/wps-365/production/assets/create-com-bg-76b8772e.png",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://docs.cache.wpscdn.com/wps-365/production/assets/img-docs-card-5935d6ed.png",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://docs.cache.wpscdn.com/wps-365/production/assets/img-sheets-card-280ae0ca.png",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://docs.cache.wpscdn.com/wps-365/production/assets/img-slides-card-88fa1211.png",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://docs.cache.wpscdn.com/encs/icons/logo.svg",
+      "status": 200,
+      "contentType": "image/svg+xml"
+    },
+    {
+      "url": "https://avatar.qwps.com/avatar/S3VzaGFsIFRhbGF0aQ==",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://docs.cache.wpscdn.com/intl/docs/img/check.9d05376.svg",
+      "status": 200,
+      "contentType": "image/svg+xml"
+    },
+    {
+      "url": "https://docs.cache.wpscdn.com/intl/docs/img/upload-file-s.e39c8ca.svg",
+      "status": 200,
+      "contentType": "image/svg+xml"
+    },
+    {
+      "url": "https://docs.cache.wpscdn.com/intl/docs/img/slides.09e025f.svg",
+      "status": 200,
+      "contentType": "image/svg+xml"
+    },
+    {
+      "url": "https://docs.cache.wpscdn.com/intl/docs/img/docs.bd73cdd.svg",
+      "status": 200,
+      "contentType": "image/svg+xml"
+    },
+    {
+      "url": "https://docs.cache.wpscdn.com/intl/docs/img/sheets.aced182.svg",
+      "status": 200,
+      "contentType": "image/svg+xml"
+    },
+    {
+      "url": "https://docs.cache.wpscdn.com/intl/docs/img/livepage(beta).6245de5.svg",
+      "status": 200,
+      "contentType": "image/svg+xml"
+    },
+    {
+      "url": "https://docs.cache.wpscdn.com/intl/docs/img/forms.254ae8c.png",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://docs.cache.wpscdn.com/intl/docs/img/icon-upload.dcf85b3.png",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "url": "https://docs.cache.wpscdn.com/intl/docs/img/pdf.c7da204.svg",
+      "status": 200,
+      "contentType": "image/svg+xml"
+    },
+    {
+      "url": "https://docs.cache.wpscdn.com/wps-365/production/assets/icon-sheets-old-f53d5605.svg",
+      "status": 200,
+      "contentType": "image/svg+xml"
+    },
+    {
+      "url": "https://docs.cache.wpscdn.com/intl/docs/img/icon-folder.08b8dda.svg",
+      "status": 200,
+      "contentType": "image/svg+xml"
+    },
+    {
+      "url": "https://docs.cache.wpscdn.com/intl/docs/img/icon-group.d7d35b3.svg",
+      "status": 200,
+      "contentType": "image/svg+xml"
+    },
+    {
+      "url": "https://qn.cache.wpscdn.com/kdocs/cloud/icon/img-s_v1.svg",
+      "status": 200,
+      "contentType": "image/svg+xml"
+    }
+  ],
+  "fonts": [
+    {
+      "url": "https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggexSvfedN4.woff2",
+      "status": 200,
+      "contentType": "font/woff2"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/manrope/v14/xn7gYHE41ni1AdIRggexSvfedN4.woff2",
+      "status": 200,
+      "contentType": "font/woff2"
+    },
+    {
+      "url": "https://docs.cache.wpscdn.com/intl/docs/fonts/yun.f82791f.woff2",
+      "status": 200,
+      "contentType": "font/woff2"
+    }
+  ],
+  "video": [],
+  "other": []
+}

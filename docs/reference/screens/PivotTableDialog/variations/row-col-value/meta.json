@@ -1,0 +1,1 @@
+{ "name": "PivotTableDialog.variations.row-col-value", "kind": "screen", "parent_state": "PivotTableDialog.variations.row-only", "depth_from_root": 6, "captured_at": "2026-05-25T13:29:00Z", "via": "+ Value > Revenue + + Column > Status — pivot now has Row=Month, Col=Status, Value=Sum of Revenue" }

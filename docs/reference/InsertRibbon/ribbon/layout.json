@@ -1,0 +1,79 @@
+{
+  "Cell": {
+    "single": true,
+    "x": 160,
+    "y": 47,
+    "w": 72,
+    "h": 28,
+    "html": "<button type=\"button\" class=\"kd-button kd-button-light kd-button-m kd-button-dropdown\"><i class=\"kd-icon kd-icon-pro kd-icon-cell_insert_right\" style=\"line-height: 0;\"><svg width=\"1em\" height=\"1em\" viewBox=\"0 0 16 16\" fill=\"none\"><style>.kd-stroke-width-icon-regular{stroke-width:var(--kd-stroke-widt"
+  },
+  "Row & Column": {
+    "single": true,
+    "x": 236,
+    "y": 47,
+    "w": 137,
+    "h": 28,
+    "html": "<button type=\"button\" class=\"kd-button kd-button-light kd-button-m kd-button-dropdown\"><i class=\"kd-icon kd-icon-pro kd-icon-ranks\" style=\"line-height: 0;\"><svg width=\"1em\" height=\"1em\" viewBox=\"0 0 16 16\" fill=\"none\"><style>.kd-stroke-width-icon-regular{stroke-width:var(--kd-stroke-width-icon-regul"
+  },
+  "Checkbox": {
+    "groupX": 377,
+    "groupY": 47,
+    "groupW": 106,
+    "groupH": 28,
+    "nButtons": 2,
+    "buttons": [
+      {
+        "x": 377,
+        "y": 47,
+        "w": 92,
+        "h": 28
+      },
+      {
+        "x": 469,
+        "y": 47,
+        "w": 14,
+        "h": 28
+      }
+    ]
+  },
+  "Drop-Down List": {
+    "single": true,
+    "x": 487,
+    "y": 47,
+    "w": 144,
+    "h": 28,
+    "html": "<button type=\"button\" class=\"kd-button kd-button-light kd-button-m kd-button-dropdown\"><i class=\"kd-icon kd-icon-pro kd-icon-drop_down_list\" style=\"line-height: 0;\"><svg width=\"1em\" height=\"1em\" viewBox=\"0 0 16 16\" fill=\"none\"><style>.kd-stroke-width-icon-regular{stroke-width:var(--kd-stroke-width-i"
+  },
+  "Picture": {
+    "single": true,
+    "x": 635,
+    "y": 47,
+    "w": 92,
+    "h": 28,
+    "html": "<button type=\"button\" class=\"kd-button kd-button-light kd-button-m kd-button-dropdown\"><i class=\"kd-icon kd-icon-pro kd-icon-pic\" style=\"line-height: 0;\"><svg width=\"1em\" height=\"1em\" viewBox=\"0 0 16 16\" fill=\"none\"><style>.kd-stroke-width-icon-regular{stroke-width:var(--kd-stroke-width-icon-regular"
+  },
+  "Symbol": {
+    "single": true,
+    "x": 798,
+    "y": 47,
+    "w": 94,
+    "h": 28,
+    "html": "<button data-keep-edit=\"true\" alt-force-direction=\"true\" type=\"button\" class=\"kd-button kd-button-light kd-button-m kd-button-dropdown\"><i class=\"kd-icon kd-icon-pro kd-icon-math_omega\" style=\"line-height: 0;\"><svg width=\"1em\" height=\"1em\" viewBox=\"0 0 16 16\" fill=\"none\"><style>.kd-stroke-width-icon"
+  },
+  "Document watermark": {
+    "single": true,
+    "x": 1103,
+    "y": 47,
+    "w": 168,
+    "h": 28,
+    "html": "<button alt-hint-keep=\"true\" type=\"button\" class=\"kd-button kd-button-light kd-button-m\"><i class=\"kd-icon kd-icon-pro kd-icon-watermark\" style=\"line-height: 0;\"><svg width=\"1em\" height=\"1em\" viewBox=\"0 0 16 16\" fill=\"none\"><style>.kd-stroke-width-icon-regular{stroke-width:var(--kd-stroke-width-icon"
+  },
+  "Dashboard": {
+    "single": true,
+    "x": 1275,
+    "y": 45,
+    "w": 118,
+    "h": 32,
+    "html": "<button type=\"button\" class=\"kd-button kd-button-light kd-button-lg\" style=\"pointer-events: auto;\"><i class=\"kd-icon kd-icon-pro kd-icon-shape_three\" style=\"line-height: 0;\"><svg width=\"1em\" height=\"1em\" viewBox=\"0 0 16 16\" fill=\"none\"><style>.kd-stroke-width-icon-regular{stroke-width:var(--kd-strok"
+  }
+}

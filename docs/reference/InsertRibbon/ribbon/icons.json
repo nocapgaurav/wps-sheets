@@ -1,0 +1,142 @@
+{
+  "Cell": {
+    "button": {
+      "x": 160,
+      "w": 72
+    },
+    "icons": [
+      {
+        "class": "kd-icon kd-icon-pro kd-icon-cell_insert_right",
+        "x": 169,
+        "y": 53,
+        "w": 16,
+        "h": 16
+      },
+      {
+        "class": "kd-icon kd-icon-pro kd-icon-arrow_down_s icon-dropdown",
+        "x": 216,
+        "y": 55,
+        "w": 12,
+        "h": 12
+      }
+    ]
+  },
+  "Row & Column": {
+    "button": {
+      "x": 236,
+      "w": 137
+    },
+    "icons": [
+      {
+        "class": "kd-icon kd-icon-pro kd-icon-ranks",
+        "x": 245,
+        "y": 53,
+        "w": 16,
+        "h": 16
+      },
+      {
+        "class": "kd-icon kd-icon-pro kd-icon-arrow_down_s icon-dropdown",
+        "x": 357,
+        "y": 55,
+        "w": 12,
+        "h": 12
+      }
+    ]
+  },
+  "Drop-Down List": {
+    "button": {
+      "x": 487,
+      "w": 144
+    },
+    "icons": [
+      {
+        "class": "kd-icon kd-icon-pro kd-icon-drop_down_list",
+        "x": 496,
+        "y": 53,
+        "w": 16,
+        "h": 16
+      },
+      {
+        "class": "kd-icon kd-icon-pro kd-icon-arrow_down_s icon-dropdown",
+        "x": 615,
+        "y": 55,
+        "w": 12,
+        "h": 12
+      }
+    ]
+  },
+  "Picture": {
+    "button": {
+      "x": 635,
+      "w": 92
+    },
+    "icons": [
+      {
+        "class": "kd-icon kd-icon-pro kd-icon-pic",
+        "x": 644,
+        "y": 53,
+        "w": 16,
+        "h": 16
+      },
+      {
+        "class": "kd-icon kd-icon-pro kd-icon-arrow_down_s icon-dropdown",
+        "x": 711,
+        "y": 55,
+        "w": 12,
+        "h": 12
+      }
+    ]
+  },
+  "Symbol": {
+    "button": {
+      "x": 798,
+      "w": 94
+    },
+    "icons": [
+      {
+        "class": "kd-icon kd-icon-pro kd-icon-math_omega",
+        "x": 807,
+        "y": 53,
+        "w": 16,
+        "h": 16
+      },
+      {
+        "class": "kd-icon kd-icon-pro kd-icon-arrow_down_s icon-dropdown",
+        "x": 876,
+        "y": 55,
+        "w": 12,
+        "h": 12
+      }
+    ]
+  },
+  "Document watermark": {
+    "button": {
+      "x": 1103,
+      "w": 168
+    },
+    "icons": [
+      {
+        "class": "kd-icon kd-icon-pro kd-icon-watermark",
+        "x": 1112,
+        "y": 53,
+        "w": 16,
+        "h": 16
+      }
+    ]
+  },
+  "Dashboard": {
+    "button": {
+      "x": 1275,
+      "w": 118
+    },
+    "icons": [
+      {
+        "class": "kd-icon kd-icon-pro kd-icon-shape_three",
+        "x": 1291,
+        "y": 53,
+        "w": 16,
+        "h": 16
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "FormulaBar",
+  "kind": "component",
+  "parent_screen": "SpreadsheetWithData",
+  "states": ["empty", "formula-shown"],
+  "source": "_raw/v1/components/FormulaBar"
+}

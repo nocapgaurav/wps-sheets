@@ -1,0 +1,12 @@
+{
+  "name": "CellEditing",
+  "kind": "screen-substate",
+  "route": null,
+  "depth": 2,
+  "parent": "SpreadsheetWithData",
+  "trigger": "double-click or type into cell",
+  "states": ["idle"],
+  "components": ["FormulaBar", "CellGrid"],
+  "manual_name": false,
+  "source": "_raw/v1/screens/CellEditing"
+}

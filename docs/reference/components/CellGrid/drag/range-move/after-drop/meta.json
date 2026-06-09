@@ -1,0 +1,10 @@
+{
+  "name": "CellGrid.drag.range-move.after-drop",
+  "kind": "drag-state",
+  "parent_state": "SpreadsheetWithData",
+  "depth_from_root": 3,
+  "captured_at": "2026-05-25T12:12:00Z",
+  "via": "mouse.move to (648, 330) ~ H10, then mouse.up",
+  "feature": "range-move",
+  "notes": "Drag-move did NOT relocate the cells. Original values remain in A2:B6 and the active cell is still A2. The range-move drag-and-drop gesture either is not supported in WPS Sheets Web in this state, or requires a different trigger (e.g., longer initial hold on the border, modifier key, or a specific hit zone we did not hit). Documenting as no-visible-effect."
+}

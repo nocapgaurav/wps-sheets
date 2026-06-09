@@ -1,0 +1,9 @@
+{
+  "name": "Ribbon",
+  "kind": "component",
+  "parent_screen": "SpreadsheetWithData",
+  "tabs": ["Home", "Insert", "Data", "Formulas", "Collaboration", "View", "Efficiency"],
+  "states": ["home-tab", "insert-tab", "data-tab", "formulas-tab", "collaboration-tab", "view-tab", "efficiency-tab"],
+  "source": "_raw/v1/components/Ribbon + components/Ribbon",
+  "notes": "Each tab is a STATE of this one component. Dropdowns are nested under each tab sub-dir."
+}

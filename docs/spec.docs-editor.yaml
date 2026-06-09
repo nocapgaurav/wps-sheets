@@ -1,0 +1,415 @@
+# rl-wps — Docs Editor Spec
+# Single source of truth for the docs editor surface of this RL project.
+# Companion to docs/spec.yaml (which covers the WPS 365 portal at docs.wps.com).
+
+project:
+  name: rl-wps-docs-editor
+  reference_type: web
+  reference_url: https://ap.wps.com/l/cbCaemahG41oO3ut?from=Latest&p=
+  stack: nextjs+fastapi+sqlite
+  notes: |
+    ap.wps.com Docs editor: ribbon (Home / Insert / Layout / Review / View),
+    canvas with page rendering, selection model, context menu, comments,
+    tracked changes, ruler, multi-page mode. Reference captures live under
+    reference/docs/ — ribbon-tab and canvas state dumps with ax-tree, DOM,
+    ribbon screenshot, and full-page screenshot per state.
+
+    Network APIs for the editor (document load, save, comments, presence)
+    have not yet been captured. Endpoints below are placeholders pending
+    /discover --network capture; shape will be revised 1:1 from real
+    traffic before any backend work begins. Per project rule, the only
+    allowed deviation from reference paths is the /api/ prefix.
+
+# ---------------------------------------------------------------------------
+# entities
+# ---------------------------------------------------------------------------
+entities:
+  Document:
+    fields:
+      id: str
+      title: str
+      owner_id: int
+      content: str            # serialized editor model (shape TBD from reference)
+      created_at: int
+      updated_at: int
+      page_count: int
+    indexes:
+      - [owner_id, updated_at]
+
+  Page:
+    fields:
+      id: str
+      document_id: str
+      index: int
+      paper_size: str         # "A4" | "Letter" | ... (from layout-paper-size capture)
+      orientation: str        # "portrait" | "landscape"
+      margins: str            # "normal" | "narrow" | "moderate" | "wide" | "custom"
+      header: str
+      footer: str
+      page_number_style: str  # from layout-page-number capture
+    relationships:
+      document:
+        kind: belongs_to
+        entity: Document
+        fk: document_id
+    indexes:
+      - [document_id, index]
+
+  Comment:
+    fields:
+      id: str
+      document_id: str
+      author_id: int
+      anchor: str             # range/selection anchor; shape TBD from reference
+      body: str
+      status: str             # "open" | "resolved"
+      created_at: int
+      updated_at: int
+    relationships:
+      document:
+        kind: belongs_to
+        entity: Document
+        fk: document_id
+      author:
+        kind: belongs_to
+        entity: User
+        fk: author_id
+
+  TrackedChange:
+    fields:
+      id: str
+      document_id: str
+      author_id: int
+      kind: str               # "insert" | "delete" | "format"
+      anchor: str
+      payload: str
+      accepted: bool
+      created_at: int
+    relationships:
+      document:
+        kind: belongs_to
+        entity: Document
+        fk: document_id
+
+  User:
+    fields:
+      id: int
+      name: str
+      email: str
+      avatar_url: str
+      is_plus: bool
+
+  RibbonAction:
+    fields:
+      id: str                 # stable key, e.g. "home.font.bold"
+      tab: str                # "Home" | "Insert" | "Layout" | "Review" | "View"
+      group: str              # "Font" | "Paragraph" | "Comments" | ...
+      label: str
+      icon: str
+      kind: str               # "button" | "toggle" | "dropdown" | "color-picker"
+      shortcut: str           # e.g. "Ctrl+B"
+      weight: int
+
+# ---------------------------------------------------------------------------
+# endpoints — placeholders pending real network capture from ap.wps.com
+# Mirror reference 1:1 once captured; only /api prefix is added.
+# ---------------------------------------------------------------------------
+endpoints:
+  - method: GET
+    path: /api/docs/v1/documents/{document_id}
+    response:
+      id: str
+      title: str
+      owner_id: int
+      content: str
+      page_count: int
+      updated_at: int
+    auth: required
+    notes: TBD — capture real shape from ap.wps.com before implementing.
+
+  - method: PATCH
+    path: /api/docs/v1/documents/{document_id}
+    request:
+      title: str?
+      content: str?
+    response:
+      id: str
+      updated_at: int
+    auth: required
+    notes: TBD — capture real shape; may be split into title vs content endpoints.
+
+  - method: GET
+    path: /api/docs/v1/documents/{document_id}/comments
+    response: { items: list, total: int, page: int }
+    auth: required
+    notes: TBD — drives Review > Comments panel and canvas-comment-* states.
+
+  - method: POST
+    path: /api/docs/v1/documents/{document_id}/comments
+    request:
+      anchor: str
+      body: str
+    response:
+      id: str
+      document_id: str
+      author_id: int
+      anchor: str
+      body: str
+      status: str
+      created_at: int
+      updated_at: int
+    auth: required
+    notes: TBD — emits the canvas-comment-saved state.
+
+  - method: GET
+    path: /api/docs/v1/documents/{document_id}/tracked-changes
+    response: { items: list, total: int, page: int }
+    auth: required
+    notes: TBD — drives Review > Track Changes and canvas-tracked-edit state.
+
+  - method: GET
+    path: /api/v3/userinfo
+    response:
+      id: int
+      name: str
+      avatar: str
+      is_plus: bool
+    auth: required
+    notes: Shared with portal spec; drives the editor's top-right avatar.
+
+# ---------------------------------------------------------------------------
+# screens
+# ---------------------------------------------------------------------------
+screens:
+  DocsEditor:
+    route: /docs/[documentId]
+    regions: [TitleBar, Ribbon, RulerBar, CanvasArea, RightPanel, StatusBar]
+    states: [loading, populated, empty, error]
+    data:
+      - hook: useUserInfo()
+      - hook: useDocument(documentId)
+      - hook: useComments(documentId)
+      - hook: useTrackedChanges(documentId)
+    interactions:
+      - "on": click(RibbonTab)
+        result: switchRibbonTab(tab)
+      - "on": click(RibbonAction)
+        result: dispatchEditorCommand(action.id)
+      - "on": click(CanvasArea)
+        result: placeCursor(point)
+      - "on": drag(CanvasArea)
+        result: selectRange(start, end)
+      - "on": doubleClick(CanvasArea)
+        result: selectWord(point)
+      - "on": tripleClick(CanvasArea)
+        result: selectParagraph(point)
+      - "on": contextmenu(CanvasArea)
+        result: openCanvasContextMenu(point, selection)
+      - "on": click(RibbonCollapseChevron)
+        result: toggleRibbonCollapsed()
+      - "on": keydown(Ctrl+Z)
+        result: undo()
+
+  HomeRibbon:
+    route: /docs/[documentId]#tab=home
+    regions: [Ribbon, Group:Clipboard, Group:Font, Group:Paragraph, Group:Styles, Group:Insert]
+    states: [default, hover, populated]
+    data:
+      - hook: useRibbon('Home')
+    interactions:
+      - "on": hover(FontFamily)
+        result: previewFontDropdown()
+      - "on": click(FontFamily)
+        result: openFontDropdown()      # captured: home-arial-8d34da979a09 (32 items)
+      - "on": click(TextDropdown)
+        result: openTextStylesDropdown() # captured: home-text-a74faf5d614a (54 items)
+      - "on": click(Insert)
+        result: deferred                 # skip-mutate-click in capture
+
+  LayoutRibbon:
+    route: /docs/[documentId]#tab=layout
+    regions: [Ribbon, Group:PageSetup, Group:PageBackground, Group:PageElements]
+    states: [default, hover, populated]
+    data:
+      - hook: useRibbon('Layout')
+    interactions:
+      - "on": click(Margins)
+        result: deferred                 # skip-mutate-click in capture
+      - "on": click(Orientation)
+        result: deferred
+      - "on": click(PaperSize)
+        result: openPaperSizeDropdown()  # captured: layout-paper-size-d674da95defd (34 items)
+      - "on": click(Columns)
+        result: deferred
+      - "on": click(Background)
+        result: openBackgroundDropdown() # captured: layout-background-27d21d5b0388 (3 items)
+      - "on": click(PageNumber)
+        result: openPageNumberDropdown() # captured: layout-page-number-b196c30e7dbb (15 items)
+
+  ReviewRibbon:
+    route: /docs/[documentId]#tab=review
+    regions: [Ribbon, Group:Proofing, Group:Comments, Group:Tracking, Group:Protect]
+    states: [default, hover, populated]
+    data:
+      - hook: useRibbon('Review')
+    interactions:
+      - "on": hover(SpellCheck)
+        result: showTooltip()
+      - "on": click(SpellCheck)
+        result: openSpellCheckMenu()     # captured: review-spell-check-menu-bf79c6c93df7
+      - "on": click(Comments)
+        result: openCommentsMenu()       # captured: review-comments-menu-9195b6d38764
+      - "on": click(NewComment)
+        result: startCommentAtSelection()
+      - "on": click(TrackChanges)
+        result: openTrackChangesMenu()   # captured: review-track-changes-menu-08c3f829a948
+      - "on": click(RestrictEditing)
+        result: openRestrictPanel()      # captured: review-restrict-open-778f8b3a0709
+
+  ViewRibbon:
+    route: /docs/[documentId]#tab=view
+    regions: [Ribbon, Group:DocumentViews, Group:Show, Group:Zoom]
+    states: [default, hover, populated]
+    data:
+      - hook: useRibbon('View')
+    interactions:
+      - "on": click(FullPageMode)
+        result: openFullPageMenu()       # captured: view-full-page-menu-26d82d81db92
+      - "on": click(Ruler)
+        result: toggleRuler()            # toggles canvas-ruler-on state
+      - "on": click(MultiplePages)
+        result: toggleMultiplePages()    # toggles canvas-multiple-pages-on state
+      - "on": click(EyeProtectionMode)
+        result: toggleEyeProtection()
+      - "on": click(HighlightCollaboratorColors)
+        result: toggleCollaboratorHighlights()
+      - "on": click(Outline)
+        result: toggleOutline()
+      - "on": click(Mark)
+        result: toggleMark()
+
+  CanvasSurface:
+    route: /docs/[documentId]
+    regions: [Page, Selection, Caret, ContextMenu, CommentBubble, TrackedChangeOverlay, Ruler]
+    states: [default, hover, selected, dragging, populated]
+    data:
+      - hook: useDocument(documentId)
+    interactions:
+      - "on": click
+        result: placeCaret()             # canvas-cursor-in-doc
+      - "on": type
+        result: insertText()             # canvas-text-typed
+      - "on": dblclick
+        result: selectWord()             # canvas-select-word
+      - "on": drag
+        result: selectRange()            # canvas-drag-select-sentence
+      - "on": tripleclick
+        result: selectParagraph()        # canvas-select-paragraph
+      - "on": contextmenu
+        result: openCanvasContextMenu()  # canvas-context-menu (14 items)
+      - "on": submit(CommentDraft)
+        result: createComment()          # canvas-comment-saved
+
+# ---------------------------------------------------------------------------
+# components
+# ---------------------------------------------------------------------------
+components:
+  TitleBar:
+    source: "new build (reason: WPS-specific title chrome with file name, breadcrumb, account)"
+    states: [default]
+    candidate_upstream: true
+  Ribbon:
+    source: "new build (reason: bespoke tabbed ribbon shell; rl_components has no equivalent)"
+    states: [default, collapsed, restored]
+    candidate_upstream: true
+  RibbonTabBar:
+    source: "new build (reason: horizontal tab strip with active underline)"
+    states: [default, hover, active]
+    candidate_upstream: true
+  RibbonGroup:
+    source: "new build (reason: grouped ribbon controls with section labels)"
+    states: [default]
+    candidate_upstream: true
+  RibbonButton:
+    source: "new build (reason: icon-and-label ribbon button with hover tooltip)"
+    states: [default, hover, active, disabled]
+    candidate_upstream: true
+  RibbonDropdown:
+    source: "new build (reason: ribbon-anchored popover; check rl_components Dropdowns first when building)"
+    states: [closed, open, hover-item]
+    candidate_upstream: true
+  RibbonToggle:
+    source: "new build (reason: stateful toggle for ruler / multiple-pages / etc.)"
+    states: ["off", "on", "hover"]
+  FontPicker:
+    source: "new build (reason: 32-item font dropdown with previews; check rl_components ComboBox first)"
+    states: [closed, open, hover-item, selected]
+    candidate_upstream: true
+  PaperSizePicker:
+    source: "new build (reason: 34-item size list with preview thumbnails)"
+    states: [closed, open, hover-item, selected]
+  PageNumberPicker:
+    source: "new build (reason: 15-item position picker)"
+    states: [closed, open, hover-item, selected]
+  CanvasArea:
+    source: "new build (reason: editor canvas surface; no upstream candidate exists)"
+    states: [default, hover, selected, dragging]
+  CanvasPage:
+    source: "new build (reason: paginated A4/Letter page renderer with margins/header/footer)"
+    states: [default]
+  CanvasCaret:
+    source: "new build (reason: blinking caret rendered at selection collapse point)"
+    states: [default, hidden]
+  CanvasSelection:
+    source: "new build (reason: range highlight overlay)"
+    states: [default, dragging]
+  CanvasContextMenu:
+    source: "new build (reason: 14-item right-click menu; check rl_components Menu/ContextMenu first)"
+    states: [closed, open, hover-item]
+    candidate_upstream: true
+  CommentBubble:
+    source: "new build (reason: floating draft + saved comment thread anchored to selection)"
+    states: [draft, saved, hover, focused]
+  TrackedChangeMark:
+    source: "new build (reason: inline insert/delete decoration)"
+    states: [default, hover, accepted, rejected]
+  Ruler:
+    source: "new build (reason: horizontal/vertical ruler with tick marks)"
+    states: [hidden, visible]
+  StatusBar:
+    source: "new build (reason: bottom bar with page count, word count, zoom)"
+    states: [default]
+
+# ---------------------------------------------------------------------------
+# tokens — to be refined from reference/docs/*/screenshot.png samples
+# ---------------------------------------------------------------------------
+tokens:
+  color:
+    bg-page: "#F4F6FA"
+    bg-canvas: "#FFFFFF"
+    bg-ribbon: "#FFFFFF"
+    bg-ribbon-hover: "#F2F4F7"
+    bg-ribbon-active: "#E8F0FE"
+    bg-canvas-margin: "#E5E8EE"
+    border: "#EBEEF2"
+    border-ribbon-tab-active: "#2D7BFF"
+    text-primary: "#1F2329"
+    text-secondary: "#646A73"
+    text-muted: "#8F959E"
+    link-blue: "#2D7BFF"
+    selection-bg: "#B4D7FF"
+    caret: "#1F2329"
+    comment-yellow: "#FFEFB5"
+    tracked-insert: "#1AB17C"
+    tracked-delete: "#EE352F"
+  spacing:
+    titlebar-height: "40px"
+    ribbon-height: "84px"
+    ribbon-tabbar-height: "32px"
+    ruler-height: "20px"
+    statusbar-height: "28px"
+    page-pad-x: "24px"
+  typography:
+    font-family: "Manrope, Poppins, 'Noto Sans', 'Segoe UI', Avenir, Helvetica, Arial, sans-serif"
+    canvas-font-family: "Arial, 'Noto Sans', sans-serif"
+    canvas-font-size: "11pt"

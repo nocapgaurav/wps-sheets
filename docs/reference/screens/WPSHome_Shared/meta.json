@@ -1,0 +1,11 @@
+{
+  "name": "WPSHome_Shared",
+  "kind": "screen-substate",
+  "route": "/?tab=shared",
+  "depth": 1,
+  "parent": "WPSHome",
+  "states": ["empty"],
+  "components": [],
+  "manual_name": false,
+  "source": "screens/WPSHome_Shared"
+}

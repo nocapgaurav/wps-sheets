@@ -1,0 +1,10 @@
+{
+  "name": "PivotTableDialog.drag.field-to-filter.field-idle",
+  "kind": "drag-state",
+  "parent_state": "SpreadsheetWithData",
+  "depth_from_root": 3,
+  "captured_at": "2026-05-25T12:18:00Z",
+  "via": "Navigated to Sheet4; PivotTable Fields panel open on right",
+  "feature": "pivot-field-drag",
+  "notes": "PivotTable Fields panel shows fields: Month (checked, in Row), Revenue (checked, in Value as 'Sum of Revenue'), Growth, Date, Status. Each unassigned field row has a small handle icon (6-dot drag grip) on its left edge near x~1568. The Filter zone shows the empty drop placeholder 'Filter data according to fields' centered around (1636, 761)."
+}

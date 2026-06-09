@@ -1,0 +1,11 @@
+{
+  "name": "WPSHome_CreateMenu",
+  "kind": "menu",
+  "route": "/",
+  "depth": 1,
+  "parent": "WPSHome",
+  "states": ["open"],
+  "components": [],
+  "manual_name": false,
+  "source": "screens/WPSHome_CreateMenu"
+}

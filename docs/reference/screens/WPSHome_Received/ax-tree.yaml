@@ -1,0 +1,85 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e4]:
+      - generic "WPS 365" [ref=e7]
+      - generic [ref=e10]:
+        - img [ref=e11]
+        - textbox "Search for files or folders" [ref=e13]
+      - generic [ref=e14]:
+        - img [ref=e16] [cursor=pointer]
+        - img [ref=e21] [cursor=pointer]
+    - generic [ref=e22]:
+      - generic [ref=e25]:
+        - generic "Home" [ref=e27] [cursor=pointer]:
+          - img [ref=e28]
+          - generic [ref=e30]: Home
+        - generic "Drive" [ref=e32] [cursor=pointer]:
+          - img [ref=e33]
+          - generic [ref=e35]: Drive
+        - generic "Apps" [ref=e37] [cursor=pointer]:
+          - img [ref=e38]
+          - generic [ref=e40]: Apps
+        - generic "Docs" [ref=e44] [cursor=pointer]:
+          - img [ref=e45]
+          - generic [ref=e47]: Docs
+        - generic "Slides" [ref=e49] [cursor=pointer]:
+          - img [ref=e50]
+          - generic [ref=e52]: Slides
+      - generic [ref=e55]:
+        - generic [ref=e58]:
+          - heading "Welcome to WPS 365" [level=2] [ref=e59]
+          - generic [ref=e60]:
+            - generic [ref=e62] [cursor=pointer]:
+              - generic [ref=e63]: Create File
+              - img [ref=e64]
+            - generic [ref=e66]:
+              - paragraph [ref=e70] [cursor=pointer]:
+                - img [ref=e71]
+                - generic [ref=e73]: Docs
+              - paragraph [ref=e77] [cursor=pointer]:
+                - img [ref=e78]
+                - generic [ref=e80]: Sheets
+              - paragraph [ref=e84] [cursor=pointer]:
+                - img [ref=e85]
+                - generic [ref=e87]: Slides
+          - generic [ref=e88]:
+            - heading "Quick access" [level=2] [ref=e89]:
+              - text: Quick access
+              - paragraph [ref=e90] [cursor=pointer]:
+                - img [ref=e91]
+            - generic [ref=e93]:
+              - list [ref=e94]:
+                - button "Recent" [ref=e95] [cursor=pointer]:
+                  - generic [ref=e96]:
+                    - img [ref=e97]
+                    - text: Recent
+                - button "Starred" [ref=e99] [cursor=pointer]:
+                  - generic [ref=e100]:
+                    - img [ref=e101]
+                    - text: Starred
+                - button "Shared" [ref=e103] [cursor=pointer]:
+                  - generic [ref=e104]:
+                    - img [ref=e105]
+                    - text: Shared
+                - button "Received" [active] [ref=e107] [cursor=pointer]:
+                  - generic [ref=e108]:
+                    - img [ref=e109]
+                    - text: Received
+              - generic [ref=e112] [cursor=pointer]:
+                - img [ref=e113]
+                - text: Upload
+          - generic [ref=e115]:
+            - generic [ref=e117]:
+              - generic [ref=e119]: Name
+              - generic [ref=e121]: Creator
+              - generic [ref=e123]: Last Modified
+              - img [ref=e125] [cursor=pointer]
+            - generic [ref=e209]:
+              - img [ref=e211]
+              - paragraph [ref=e213]: No file available
+        - generic [ref=e196]:
+          - iframe
+  - img:
+    - generic:
+      - generic: PDF
+  - img [ref=e198]

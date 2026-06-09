@@ -1,0 +1,12 @@
+{
+  "name": "ChartContextMenu",
+  "kind": "context-menu",
+  "route": null,
+  "depth": 2,
+  "parent": "SpreadsheetWithData",
+  "trigger": "right-click on chart",
+  "states": ["idle"],
+  "components": [],
+  "manual_name": false,
+  "source": "_raw/v1/screens/ChartContextMenu"
+}

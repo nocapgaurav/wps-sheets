@@ -1,0 +1,74 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e4]:
+      - generic "WPS 365" [ref=e7]
+      - generic [ref=e10]:
+        - img [ref=e11]
+        - textbox "Search for files or folders" [ref=e13]
+      - generic [ref=e14]:
+        - img [ref=e16] [cursor=pointer]
+        - img [ref=e21] [cursor=pointer]
+    - generic [ref=e22]:
+      - generic [ref=e25]:
+        - generic "Home" [ref=e27] [cursor=pointer]:
+          - img [ref=e28]
+          - generic [ref=e30]: Home
+        - generic "Drive" [ref=e32] [cursor=pointer]:
+          - img [ref=e33]
+          - generic [ref=e35]: Drive
+        - generic "Apps" [ref=e37] [cursor=pointer]:
+          - img [ref=e38]
+          - generic [ref=e40]: Apps
+        - generic "Docs" [ref=e44] [cursor=pointer]:
+          - img [ref=e45]
+          - generic [ref=e47]: Docs
+        - generic "Slides" [ref=e49] [cursor=pointer]:
+          - img [ref=e50]
+          - generic [ref=e52]: Slides
+      - generic [ref=e55]:
+        - generic [ref=e308]:
+          - generic [ref=e310]:
+            - generic [ref=e311] [cursor=pointer]:
+              - paragraph [ref=e313]:
+                - img [ref=e314]
+              - generic [ref=e316]: Blank
+            - generic [ref=e317] [cursor=pointer]:
+              - paragraph [ref=e319]:
+                - img [ref=e320]
+              - generic [ref=e322]: Upload
+              - button "Upload" [ref=e323]
+          - generic [ref=e324]:
+            - generic [ref=e325]:
+              - generic [ref=e327] [cursor=pointer]: Recent
+              - generic [ref=e329] [cursor=pointer]: Starred
+            - paragraph [ref=e330] [cursor=pointer]:
+              - img [ref=e331]
+              - generic [ref=e333]: Refresh
+          - generic [ref=e335]:
+            - generic [ref=e337]:
+              - generic [ref=e339]: Name
+              - generic [ref=e341]: File Location
+              - generic [ref=e343]: Last Modified
+              - generic [ref=e345]: Size
+              - img [ref=e347] [cursor=pointer]
+            - generic [ref=e351]:
+              - generic [ref=e352]: Today
+              - generic [ref=e354]:
+                - generic "Document" [ref=e359]:
+                  - generic [ref=e360]: Docu
+                  - generic [ref=e361]: tnem
+                - generic "MyCloudDocuments" [ref=e365]:
+                  - generic [ref=e366]: MyCloudD
+                  - generic [ref=e367]: stnemuco
+                - generic "3 hours ago" [ref=e370]:
+                  - generic [ref=e371]: 3 hour
+                  - generic [ref=e372]: oga s
+                - generic "12.62 KB" [ref=e375]:
+                  - generic [ref=e376]: "12.6"
+                  - generic [ref=e377]: BK 2
+        - generic [ref=e196]:
+          - iframe
+  - img:
+    - generic:
+      - generic: PDF
+  - img [ref=e198]

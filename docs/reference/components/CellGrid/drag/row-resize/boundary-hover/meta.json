@@ -1,0 +1,10 @@
+{
+  "name": "CellGrid.drag.row-resize.boundary-hover",
+  "kind": "drag-state",
+  "parent_state": "SpreadsheetWithData",
+  "depth_from_root": 3,
+  "captured_at": "2026-05-25T12:16:00Z",
+  "via": "Hovered the row 1/2 boundary at (20, 178) on the row-header gutter",
+  "feature": "row-resize",
+  "notes": "Hover position on row 1/2 boundary. Cursor not visible in browser screenshot. The during-resize state demonstrates the gesture works similarly to column-resize."
+}

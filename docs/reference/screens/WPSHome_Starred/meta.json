@@ -1,0 +1,11 @@
+{
+  "name": "WPSHome_Starred",
+  "kind": "screen-substate",
+  "route": "/?tab=starred",
+  "depth": 1,
+  "parent": "WPSHome",
+  "states": ["empty"],
+  "components": [],
+  "manual_name": false,
+  "source": "screens/WPSHome_Starred"
+}

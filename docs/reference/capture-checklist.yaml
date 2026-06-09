@@ -1,0 +1,121 @@
+_meta:
+  version: v2
+  reference_url: https://docs.wps.com/
+  scope: WPS 365 Sheets (web)
+  viewport: 1920x1080
+  captured_at: 2026-05-25
+  driver: Playwright MCP (manual crawl)
+  animations_killed: true
+  artifact_set_per_state: [screenshot.png, ax-tree.yaml, dom.html, ocr.txt, meta.json]
+  auth_fallback_files:
+    - .auth.json                          # Playwright storageState (gitignored)
+    - .auth-cookies-user-provided.json    # user-shared cookies (gitignored)
+  v1_archive: _raw/v1/                    # previous pass, PNG-only
+
+screens:
+  WPSHome:
+    states_present: [populated]
+    has_full_artifact_set: true
+  WPSHome_Starred:
+    states_present: [empty]
+    has_full_artifact_set: true
+  WPSHome_Shared:
+    states_present: [empty]
+    has_full_artifact_set: true
+  WPSHome_Received:
+    states_present: [empty]
+    has_full_artifact_set: true
+  WPSHome_CreateMenu:
+    states_present: [open]
+    has_full_artifact_set: true
+  SpreadsheetWithData:
+    states_present: [populated]
+    has_full_artifact_set: true
+    seed_data_documented: true
+
+components:
+  Ribbon:
+    tabs_captured: [Home, Insert, Data, Formulas, Collaboration, View, Efficiency]
+    all_tabs_have_full_artifact_set: true
+    dropdowns_captured: [Home.Format, Home.Merge, Home.Wrap, Home.NumberFormat]
+    dropdowns_deferred:
+      - Home: [FontFamily, FontSize, FillColor, Border, TextColor, Alignment, Freeze, ConditionalFormat, Sort, Find]
+      - Insert: [PivotTable, Cell, Row&Column, Checkbox, DropDownList, Picture, Symbol, DocumentWatermark]
+      - Data: all
+      - Formulas: all
+      - Collaboration: all
+      - View: [Zoom, WindowArrangement, ShowHide]
+      - Efficiency: all
+
+  ChartTypePicker:
+    flyouts_captured: 10
+    flyouts_required: 10
+    coverage: 100%
+    subtype_renders_captured: 0  # v1 has them in _raw/v1/components/Charts/, recapture deferred
+    subtype_count_per_family:
+      Column: 3
+      Line: 6
+      Pie: 4
+      Bar: 3
+      Area: 3
+      Scatter: 6
+      Stock: 4
+      Radar: 3
+      Combo: 3
+      Sparkline: 3
+    total_subtypes_to_render: 38
+
+  ContextMenus:
+    captured: [Cell, Range, ColumnHeader, RowHeader, SheetTab]
+    deferred: [Chart]   # right-click on inserted chart object
+    submenus_deferred: every submenu opening from these (Format Cells, Paste Special, Insert > Above/Below/Left/Right, etc.)
+
+  AppChrome:
+    captured: [HamburgerMenu, EditModeMenu, ShareDialog]
+    deferred: [WorkbookTitleMenu, ProfileAvatarMenu, NotificationsBell, CloudIndicator]
+
+  FormulaBar:
+    captured_in_v1_only: true
+    deferred_states: [empty, value-shown, formula-shown, formula-editing, formula-error, name-box-dropdown]
+
+  CellGrid:
+    items_captured_in_v1_only:
+      text: idle
+      number: idle
+      percent: idle
+      date: idle
+      formula: idle
+    deferred:
+      - all hover/selected/editing states per cell type
+      - currency cell variant
+      - merged-cell variant
+      - error-value cell (#REF!, #DIV/0!, etc.)
+      - conditionally-formatted cell
+
+deferred_screens:
+  - PivotTableConfig dialog
+  - FormatCellsDialog (with Number/Alignment/Font/Border/Fill/Protection tabs)
+  - ConditionalFormattingRules dialog
+  - SortDialog
+  - FindReplaceDialog
+  - ChartEditor side pane (4 tabs: data, type, layout, format)
+  - PrintPreview screen
+
+stats:
+  total_state_dirs: 36
+  artifacts_per_dir_min: 4
+  artifacts_per_dir_max: 5
+  total_artifacts: 144
+  reference_size_mb: 53
+
+ribbon_chart_icon_mapping_1920px:
+  1386: Column
+  1434: Line
+  1482: Pie
+  1530: Bar
+  1578: Area
+  1626: Scatter
+  1674: Stock
+  1722: Radar
+  1770: Combo
+  1818: Sparkline

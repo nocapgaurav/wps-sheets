@@ -1,0 +1,6 @@
+{
+  "behavior": "native-file-chooser",
+  "note": "Clicking the Local Files button opens the operating system's native file picker — there is NO custom WPS dialog. The web app delegates entirely to <input type=\"file\"> + the OS chooser. After file selection, the file uploads and a LocalFileEmbed row is created server-side.",
+  "implication_for_clone": "Build the button to trigger a hidden <input type='file' /> click. No modal/dialog component needed. After the file is selected, POST to /api/sheets/sheets/{sheet_id}/local-files with the file payload (form-data multipart or pre-signed URL + metadata, depending on backend).",
+  "captured_via": "MCP Playwright — click() returned Modal state '[File chooser]: can be handled by browser_file_upload' confirming a native file picker."
+}

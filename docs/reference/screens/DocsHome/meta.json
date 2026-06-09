@@ -1,0 +1,10 @@
+{
+  "name": "DocsHome",
+  "kind": "screen",
+  "route": "https://docs.wps.com/launch/docs",
+  "depth": 1,
+  "states": ["populated"],
+  "components": ["LeftSidebar", "TopBar", "CreateFileCard", "FileList"],
+  "manual_name": false,
+  "source": "screens/DocsHome"
+}

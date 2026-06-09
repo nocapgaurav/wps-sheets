@@ -1,0 +1,10 @@
+{
+  "name": "CellGrid.drag.row-resize.during-resize",
+  "kind": "drag-state",
+  "parent_state": "SpreadsheetWithData",
+  "depth_from_root": 3,
+  "captured_at": "2026-05-25T12:16:30Z",
+  "via": "mouse.down at (20,178) on row 1/2 header boundary, then mouse.move to (20,210) in 10 steps",
+  "feature": "row-resize",
+  "notes": "Row-resize WORKS. Inline 'Pixels: 50' tooltip appears at the drag location to indicate the new row height. The tooltip rendered as 'Pixels: 50' superimposed at row 2's position (HTML-rendered overlay). The row chrome itself updates on release."
+}

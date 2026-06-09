@@ -1,0 +1,243 @@
+[00:00:40] turn diff: 2833 lines, code files: 15
+[00:00:40] turn diff: 2833 lines, code files: 15
+[00:00:40] running /code-review on diff (2833 lines)
+[00:00:41] LLD violations found in turn diff
+[00:00:41] code-review found issues
+[00:06:56] turn diff: 3083 lines, code files: 17
+[00:06:56] turn diff: 3083 lines, code files: 17
+[00:06:56] running /code-review on diff (3083 lines)
+[00:06:57] LLD violations found in turn diff
+[00:06:58] code-review found issues
+[00:20:16] turn diff: 3498 lines, code files: 21
+[00:20:16] turn diff: 3498 lines, code files: 21
+[00:20:16] running /code-review on diff (3498 lines)
+[00:20:18] running /code-review on diff (3498 lines)
+[00:20:18] code-review found issues
+[00:25:12] turn diff: 3557 lines, code files: 22
+[00:25:12] turn diff: 3557 lines, code files: 22
+[00:25:12] running /code-review on diff (3557 lines)
+[00:25:13] running /code-review on diff (3557 lines)
+[00:25:13] code-review found issues
+[00:29:02] turn diff: 3583 lines, code files: 22
+[00:29:02] turn diff: 3583 lines, code files: 22
+[00:29:02] running /code-review on diff (3583 lines)
+[00:29:03] running /code-review on diff (3583 lines)
+[00:29:04] code-review found issues
+[00:43:15] turn diff: 3624 lines, code files: 22
+[00:43:15] turn diff: 3624 lines, code files: 22
+[00:43:15] running /code-review on diff (3624 lines)
+[00:43:16] running /code-review on diff (3624 lines)
+[00:43:16] code-review found issues
+[00:48:43] turn diff: 3624 lines, code files: 22
+[00:48:43] turn diff: 3624 lines, code files: 22
+[00:48:43] running /code-review on diff (3624 lines)
+[00:48:44] running /code-review on diff (3624 lines)
+[00:48:44] code-review found issues
+[00:56:39] turn diff: 3802 lines, code files: 25
+[00:56:39] turn diff: 3802 lines, code files: 25
+[00:56:39] running /code-review on diff (3802 lines)
+[00:56:40] running /code-review on diff (3802 lines)
+[00:56:40] code-review found issues
+[01:28:11] turn diff: 738 lines, code files: 18
+[01:28:11] turn diff: 738 lines, code files: 18
+[01:28:11] running /code-review on diff (738 lines)
+[01:28:12] running /code-review on diff (738 lines)
+[01:28:12] code-review found issues
+[01:30:13] turn diff: 738 lines, code files: 18
+[01:30:13] turn diff: 738 lines, code files: 18
+[01:30:13] running /code-review on diff (738 lines)
+[01:30:14] running /code-review on diff (738 lines)
+[01:30:15] code-review found issues
+[11:50:00] turn diff: 107 lines, code files: 3
+[11:50:00] turn diff: 107 lines, code files: 3
+[11:50:00] running /code-review on diff (107 lines)
+[11:50:00] running /code-review on diff (107 lines)
+[11:50:04] code-review found issues
+[12:38:35] turn diff: 329 lines, code files: 4
+[12:38:35] turn diff: 329 lines, code files: 4
+[12:38:35] running /code-review on diff (329 lines)
+[12:38:36] running /code-review on diff (329 lines)
+[12:38:36] code-review found issues
+[12:50:02] turn diff: 342 lines, code files: 4
+[12:50:02] turn diff: 342 lines, code files: 4
+[12:50:02] running /code-review on diff (342 lines)
+[12:50:02] running /code-review on diff (342 lines)
+[12:50:03] code-review found issues
+[13:07:00] turn diff: 1288 lines, code files: 7
+[13:07:00] running /code-review on diff (1288 lines)
+[13:07:00] turn diff: 1288 lines, code files: 7
+[13:07:01] running /code-review on diff (1288 lines)
+[13:07:01] code-review found issues
+[13:29:46] turn diff: 1288 lines, code files: 7
+[13:29:46] turn diff: 1288 lines, code files: 7
+[13:29:46] running /code-review on diff (1288 lines)
+[13:29:46] code-review found issues
+[13:29:46] running /code-review on diff (1288 lines)
+[13:29:59] turn diff: 1288 lines, code files: 7
+[13:29:59] turn diff: 1288 lines, code files: 7
+[13:29:59] running /code-review on diff (1288 lines)
+[13:29:59] code-review found issues
+[13:29:59] running /code-review on diff (1288 lines)
+[13:30:31] turn diff: 1288 lines, code files: 7
+[13:30:31] turn diff: 1288 lines, code files: 7
+[13:30:31] running /code-review on diff (1288 lines)
+[13:30:31] code-review found issues
+[13:30:31] running /code-review on diff (1288 lines)
+[13:31:05] turn diff: 1288 lines, code files: 7
+[13:31:05] turn diff: 1288 lines, code files: 7
+[13:31:05] running /code-review on diff (1288 lines)
+[13:31:05] code-review found issues
+[13:31:05] running /code-review on diff (1288 lines)
+[13:32:37] turn diff: 1288 lines, code files: 7
+[13:32:37] turn diff: 1288 lines, code files: 7
+[13:32:37] running /code-review on diff (1288 lines)
+[13:32:37] code-review found issues
+[13:32:38] running /code-review on diff (1288 lines)
+[13:33:40] turn diff: 1288 lines, code files: 7
+[13:33:40] turn diff: 1288 lines, code files: 7
+[13:33:40] running /code-review on diff (1288 lines)
+[13:33:40] code-review found issues
+[13:33:40] running /code-review on diff (1288 lines)
+[13:35:42] turn diff: 1288 lines, code files: 7
+[13:35:42] turn diff: 1288 lines, code files: 7
+[13:35:42] running /code-review on diff (1288 lines)
+[13:35:42] code-review found issues
+[13:35:42] running /code-review on diff (1288 lines)
+[13:37:23] turn diff: 1288 lines, code files: 7
+[13:37:23] turn diff: 1288 lines, code files: 7
+[13:37:23] running /code-review on diff (1288 lines)
+[13:37:24] running /code-review on diff (1288 lines)
+[13:37:24] code-review found issues
+[13:46:37] turn diff: 1288 lines, code files: 7
+[13:46:37] turn diff: 1288 lines, code files: 7
+[13:46:37] running /code-review on diff (1288 lines)
+[13:46:38] running /code-review on diff (1288 lines)
+[13:46:38] code-review found issues
+[13:53:10] turn diff: 1629 lines, code files: 7
+[13:53:10] running /code-review on diff (1629 lines)
+[13:53:11] code-review found issues
+[13:55:32] turn diff: 1469 lines, code files: 6
+[13:55:32] running /code-review on diff (1469 lines)
+[13:55:32] code-review found issues
+[14:01:33] turn diff: 1140 lines, code files: 4
+[14:01:33] running /code-review on diff (1140 lines)
+[14:01:34] code-review found issues
+[14:05:19] turn diff: 1140 lines, code files: 4
+[14:05:19] running /code-review on diff (1140 lines)
+[14:05:19] code-review found issues
+[14:06:22] turn diff: 1140 lines, code files: 4
+[14:06:22] running /code-review on diff (1140 lines)
+[14:06:23] code-review found issues
+[14:07:09] turn diff: 1148 lines, code files: 4
+[14:07:09] running /code-review on diff (1148 lines)
+[14:07:09] code-review found issues
+[14:14:28] turn diff: 1380 lines, code files: 7
+[14:14:28] running /code-review on diff (1380 lines)
+[14:14:28] code-review found issues
+[14:17:28] turn diff: 1382 lines, code files: 7
+[14:17:28] running /code-review on diff (1382 lines)
+[14:17:29] code-review found issues
+[14:18:48] turn diff: 1382 lines, code files: 7
+[14:18:48] running /code-review on diff (1382 lines)
+[14:18:48] code-review found issues
+[14:20:10] turn diff: 1386 lines, code files: 7
+[14:20:10] running /code-review on diff (1386 lines)
+[14:20:10] code-review found issues
+[14:35:40] turn diff: 13 lines, code files: 0
+[14:35:40] turn diff: 13 lines, code files: 0
+[14:35:40] running /code-review on diff (13 lines)
+[14:35:40] running /code-review on diff (13 lines)
+[14:35:40] code-review found issues
+[14:36:14] turn diff: 13 lines, code files: 0
+[14:36:14] turn diff: 13 lines, code files: 0
+[14:36:14] running /code-review on diff (13 lines)
+[14:36:14] running /code-review on diff (13 lines)
+[14:36:15] code-review found issues
+[14:39:22] turn diff: 13 lines, code files: 0
+[14:39:22] turn diff: 13 lines, code files: 0
+[14:39:22] running /code-review on diff (13 lines)
+[14:39:22] running /code-review on diff (13 lines)
+[14:39:22] code-review found issues
+[14:40:01] turn diff: 13 lines, code files: 0
+[14:40:01] turn diff: 13 lines, code files: 0
+[14:40:01] running /code-review on diff (13 lines)
+[14:40:01] running /code-review on diff (13 lines)
+[14:40:01] code-review found issues
+[14:40:30] turn diff: 13 lines, code files: 0
+[14:40:30] turn diff: 13 lines, code files: 0
+[14:40:30] running /code-review on diff (13 lines)
+[14:40:30] running /code-review on diff (13 lines)
+[14:40:31] code-review found issues
+[14:42:18] turn diff: 41 lines, code files: 0
+[14:42:18] running /code-review on diff (41 lines)
+[14:42:18] turn diff: 41 lines, code files: 0
+[14:42:18] running /code-review on diff (41 lines)
+[14:42:18] code-review found issues
+[14:42:54] turn diff: 41 lines, code files: 0
+[14:42:54] turn diff: 41 lines, code files: 0
+[14:42:54] running /code-review on diff (41 lines)
+[14:42:54] running /code-review on diff (41 lines)
+[14:42:54] code-review found issues
+[14:43:45] turn diff: 41 lines, code files: 0
+[14:43:45] turn diff: 41 lines, code files: 0
+[14:43:45] running /code-review on diff (41 lines)
+[14:43:45] running /code-review on diff (41 lines)
+[14:43:45] code-review found issues
+[14:44:36] turn diff: 41 lines, code files: 0
+[14:44:36] turn diff: 41 lines, code files: 0
+[14:44:36] running /code-review on diff (41 lines)
+[14:44:36] running /code-review on diff (41 lines)
+[14:44:37] code-review found issues
+[14:54:50] turn diff: 41 lines, code files: 0
+[14:54:50] running /code-review on diff (41 lines)
+[14:54:50] turn diff: 41 lines, code files: 0
+[14:54:50] running /code-review on diff (41 lines)
+[14:54:51] code-review found issues
+[14:55:34] turn diff: 41 lines, code files: 0
+[14:55:34] turn diff: 41 lines, code files: 0
+[14:55:34] running /code-review on diff (41 lines)
+[14:55:34] running /code-review on diff (41 lines)
+[14:55:34] code-review found issues
+[14:56:09] turn diff: 54 lines, code files: 0
+[14:56:09] turn diff: 54 lines, code files: 0
+[14:56:09] running /code-review on diff (54 lines)
+[14:56:09] running /code-review on diff (54 lines)
+[14:56:09] code-review found issues
+[14:56:46] turn diff: 54 lines, code files: 0
+[14:56:46] turn diff: 54 lines, code files: 0
+[14:56:46] running /code-review on diff (54 lines)
+[14:56:46] running /code-review on diff (54 lines)
+[14:56:46] code-review found issues
+[14:57:33] turn diff: 54 lines, code files: 0
+[14:57:33] turn diff: 54 lines, code files: 0
+[14:57:33] running /code-review on diff (54 lines)
+[14:57:33] running /code-review on diff (54 lines)
+[14:57:34] code-review found issues
+[14:59:55] turn diff: 54 lines, code files: 0
+[14:59:55] turn diff: 54 lines, code files: 0
+[14:59:55] running /code-review on diff (54 lines)
+[14:59:55] running /code-review on diff (54 lines)
+[14:59:56] code-review found issues
+[15:00:47] turn diff: 54 lines, code files: 0
+[15:00:47] turn diff: 54 lines, code files: 0
+[15:00:47] running /code-review on diff (54 lines)
+[15:00:47] running /code-review on diff (54 lines)
+[15:00:48] code-review found issues
+[15:03:37] turn diff: 41 lines, code files: 0
+[15:03:37] running /code-review on diff (41 lines)
+[15:03:37] code-review found issues
+[15:04:48] turn diff: 41 lines, code files: 0
+[15:04:48] running /code-review on diff (41 lines)
+[15:04:48] code-review found issues
+[15:06:14] turn diff: 41 lines, code files: 0
+[15:06:14] running /code-review on diff (41 lines)
+[15:06:14] code-review found issues
+[15:44:39] turn diff: 14 lines, code files: 1
+[15:44:39] running /code-review on diff (14 lines)
+[15:44:40] code-review found issues
+[15:46:29] turn diff: 23 lines, code files: 1
+[15:46:29] running /code-review on diff (23 lines)
+[15:46:30] code-review found issues
+[16:11:01] no diff this turn
+[16:19:13] no diff this turn
+[16:19:54] no diff this turn

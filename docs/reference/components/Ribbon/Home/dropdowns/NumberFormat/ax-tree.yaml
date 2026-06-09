@@ -1,0 +1,306 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - button [ref=e8] [cursor=pointer]:
+            - img [ref=e10]
+          - button [ref=e15] [cursor=pointer]:
+            - img [ref=e17]
+          - button [ref=e23] [cursor=pointer]:
+            - img [ref=e25]
+          - generic [ref=e28]:
+            - generic [ref=e30]: Workbook(3)
+            - button [ref=e32] [cursor=pointer]:
+              - img [ref=e35]
+            - button [ref=e40] [cursor=pointer]:
+              - img [ref=e42]
+        - generic [ref=e47]:
+          - generic [ref=e50]:
+            - button "Home" [ref=e51]:
+              - generic [ref=e52]: Home
+            - button "Insert" [ref=e53]:
+              - generic [ref=e54]: Insert
+            - button "Data" [ref=e55]:
+              - generic [ref=e56]: Data
+            - button "Formulas" [ref=e57]:
+              - generic [ref=e58]: Formulas
+            - button "Collaboration" [ref=e59]:
+              - generic [ref=e60]: Collaboration
+            - button "View" [ref=e61]:
+              - generic [ref=e62]: View
+            - button "Efficiency" [ref=e63]:
+              - generic [ref=e64]: Efficiency
+          - button [disabled] [ref=e65]:
+            - img [ref=e67]
+          - button [ref=e70] [cursor=pointer]:
+            - img [ref=e72]
+        - generic [ref=e75]:
+          - button [ref=e77] [cursor=pointer]
+          - button "Share" [ref=e83] [cursor=pointer]:
+            - img [ref=e85]
+            - generic [ref=e90]: Share
+          - button "Edit Mode" [ref=e94] [cursor=pointer]:
+            - img [ref=e97]
+            - generic [ref=e101]: Edit Mode
+            - img [ref=e103]
+          - generic [ref=e107]:
+            - generic:
+              - img
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - generic: Workbook(3)
+            - generic:
+              - button:
+                - generic:
+                  - generic:
+                    - img
+            - generic:
+              - generic:
+                - button:
+                  - generic:
+                    - img
+    - generic [ref=e108]:
+      - generic [ref=e112]:
+        - generic [ref=e115]:
+          - group [ref=e116]:
+            - button [ref=e118] [cursor=pointer]:
+              - img [ref=e120]
+            - button [disabled] [ref=e125]:
+              - img [ref=e127]
+          - group [ref=e131]:
+            - button [ref=e133] [cursor=pointer]:
+              - img [ref=e135]
+            - button [ref=e140] [cursor=pointer]:
+              - img [ref=e142]
+          - group [ref=e146]:
+            - generic [ref=e148]:
+              - generic [ref=e149]: 宋体
+              - img [ref=e151]
+          - group [ref=e154]:
+            - button "11" [ref=e156] [cursor=pointer]:
+              - generic [ref=e158]: "11"
+              - img [ref=e160]
+          - group [ref=e163]:
+            - button [ref=e165] [cursor=pointer]:
+              - img [ref=e167]
+            - button [ref=e172] [cursor=pointer]:
+              - img [ref=e174]
+          - group [ref=e178]:
+            - button [ref=e180] [cursor=pointer]:
+              - img [ref=e182]
+            - button [ref=e186] [cursor=pointer]:
+              - img [ref=e188]
+            - button [ref=e192] [cursor=pointer]:
+              - img [ref=e194]
+            - button [ref=e198] [cursor=pointer]:
+              - img [ref=e200]
+          - group [ref=e205]:
+            - combobox [ref=e206]:
+              - generic [ref=e207]:
+                - button [ref=e209] [cursor=pointer]:
+                  - img [ref=e211]
+                - button [ref=e219] [cursor=pointer]:
+                  - img [ref=e221]
+            - combobox [ref=e224]:
+              - generic [ref=e225]:
+                - button [ref=e227] [cursor=pointer]:
+                  - img [ref=e229]
+                - button [ref=e233] [cursor=pointer]:
+                  - img [ref=e235]
+          - group [ref=e238]:
+            - combobox [ref=e239]:
+              - generic [ref=e240]:
+                - button [ref=e242] [cursor=pointer]:
+                  - img [ref=e244]
+                - button [ref=e256] [cursor=pointer]:
+                  - img [ref=e258]
+            - button "Format" [ref=e262] [cursor=pointer]:
+              - img [ref=e264]
+              - generic [ref=e271]: Format
+              - img [ref=e273]
+          - group [ref=e277]:
+            - button [ref=e279] [cursor=pointer]:
+              - img [ref=e281]
+            - button [ref=e284] [cursor=pointer]:
+              - img [ref=e286]
+            - button [ref=e289] [cursor=pointer]:
+              - img [ref=e291]
+            - button [ref=e294] [cursor=pointer]:
+              - img [ref=e296]
+              - img [ref=e301]
+          - group [ref=e304]:
+            - combobox [ref=e305]:
+              - generic [ref=e306]:
+                - button "Merge" [ref=e308] [cursor=pointer]:
+                  - img [ref=e310]
+                  - generic [ref=e316]: Merge
+                - button [ref=e318] [cursor=pointer]:
+                  - img [ref=e320]
+          - group [ref=e323]:
+            - combobox [ref=e324]:
+              - generic [ref=e325]:
+                - button "Wrap" [ref=e327] [cursor=pointer]:
+                  - img [ref=e329]
+                  - generic [ref=e334]: Wrap
+                - button [ref=e336] [cursor=pointer]:
+                  - img [ref=e338]
+          - group [ref=e342]:
+            - button "General" [active] [ref=e344] [cursor=pointer]:
+              - generic [ref=e346]: General
+              - img [ref=e348]
+            - button [ref=e352] [cursor=pointer]:
+              - img [ref=e354]
+            - button [ref=e360] [cursor=pointer]:
+              - img [ref=e362]
+            - button [ref=e372] [cursor=pointer]:
+              - img [ref=e374]
+          - group [ref=e383]:
+            - combobox [ref=e384]:
+              - generic [ref=e385]:
+                - button [ref=e387] [cursor=pointer]:
+                  - img [ref=e389]
+                - button [ref=e393] [cursor=pointer]:
+                  - img [ref=e395]
+            - combobox [ref=e399]:
+              - generic [ref=e400]:
+                - button [ref=e402] [cursor=pointer]:
+                  - img [ref=e404]
+                - button [ref=e408] [cursor=pointer]:
+                  - img [ref=e410]
+          - group [ref=e413]:
+            - combobox [ref=e414]:
+              - generic [ref=e415]:
+                - button [ref=e417] [cursor=pointer]:
+                  - img [ref=e419]
+                - button [ref=e427] [cursor=pointer]:
+                  - img [ref=e429]
+          - group [ref=e433]:
+            - button [ref=e435] [cursor=pointer]:
+              - img [ref=e437]
+              - img [ref=e441]
+            - button [ref=e445] [cursor=pointer]:
+              - img [ref=e447]
+              - img [ref=e454]
+          - group [ref=e457]:
+            - button "Freeze" [ref=e459] [cursor=pointer]:
+              - img [ref=e461]
+              - generic [ref=e467]: Freeze
+              - img [ref=e469]
+          - group [ref=e472]:
+            - combobox [ref=e473]:
+              - generic [ref=e474]:
+                - button [ref=e476] [cursor=pointer]:
+                  - img [ref=e478]
+                - button [ref=e483] [cursor=pointer]:
+                  - img [ref=e485]
+            - combobox [ref=e489]:
+              - generic [ref=e490]:
+                - button [ref=e492] [cursor=pointer]:
+                  - img [ref=e494]
+                - button [ref=e500] [cursor=pointer]:
+                  - img [ref=e502]
+        - button [ref=e516] [cursor=pointer]:
+          - img [ref=e518]
+      - generic [ref=e523]:
+        - generic [ref=e525]:
+          - textbox [ref=e527]: E11
+          - generic [ref=e528]:
+            - generic [ref=e530]:
+              - button [ref=e532] [cursor=pointer]:
+                - img [ref=e534]
+              - button [ref=e539] [cursor=pointer]:
+                - img [ref=e541]
+            - generic [ref=e548]:
+              - button [ref=e551] [cursor=pointer]:
+                - img [ref=e553]
+              - textbox [ref=e565]
+        - generic [ref=e568]:
+          - generic [ref=e570]:
+            - generic:
+              - textbox
+          - generic [ref=e585]:
+            - button [ref=e588] [cursor=pointer]
+            - button [ref=e595] [cursor=pointer]
+          - generic [ref=e598]:
+            - button [ref=e601] [cursor=pointer]
+            - button [ref=e608] [cursor=pointer]
+      - generic [ref=e611]:
+        - generic [ref=e612]:
+          - generic [ref=e613]:
+            - button [ref=e616] [cursor=pointer]:
+              - img [ref=e618]
+            - option "Sheet1" [ref=e630] [cursor=pointer]:
+              - generic [ref=e633]:
+                - generic:
+                  - img
+                  - img
+                - generic [ref=e634]: Sheet1
+            - button [ref=e638] [cursor=pointer]:
+              - img [ref=e640]
+          - button [ref=e646] [cursor=pointer]:
+            - img [ref=e648]
+        - generic [ref=e653]:
+          - button [ref=e664] [cursor=pointer]:
+            - img [ref=e666]
+          - generic [ref=e675]:
+            - button [ref=e677] [cursor=pointer]:
+              - img [ref=e679]
+            - button "100%" [ref=e682] [cursor=pointer]:
+              - generic [ref=e684]: 100%
+            - button [ref=e686] [cursor=pointer]:
+              - img [ref=e688]
+          - combobox [ref=e692]:
+            - generic [ref=e693]:
+              - button [ref=e695] [cursor=pointer]:
+                - img [ref=e697]
+              - button [ref=e702] [cursor=pointer]:
+                - img [ref=e704]
+          - button [ref=e708] [cursor=pointer]:
+            - img [ref=e710]
+          - button [ref=e717] [cursor=pointer]:
+            - img [ref=e719]
+          - button [ref=e728] [cursor=pointer]:
+            - img [ref=e2952]
+  - generic [ref=e2962]:
+    - option "General" [ref=e2964] [cursor=pointer]:
+      - img [ref=e2966]
+      - img [ref=e2970]
+      - generic [ref=e2979]: General
+    - option "Number" [ref=e2981] [cursor=pointer]:
+      - img [ref=e2983]
+      - generic [ref=e2989]: Number
+    - option "Currency" [ref=e2991] [cursor=pointer]:
+      - img [ref=e2993]
+      - generic [ref=e2997]: Currency
+    - option "Accounting" [ref=e2999] [cursor=pointer]:
+      - img [ref=e3001]
+      - generic [ref=e3009]: Accounting
+    - option "Short Date" [ref=e3011] [cursor=pointer]:
+      - img [ref=e3013]
+      - generic [ref=e3017]: Short Date
+    - option "Long Date" [ref=e3019] [cursor=pointer]:
+      - img [ref=e3021]
+      - generic [ref=e3025]: Long Date
+    - option "Time" [ref=e3027] [cursor=pointer]:
+      - img [ref=e3029]
+      - generic [ref=e3034]: Time
+    - option "Percentage" [ref=e3036] [cursor=pointer]:
+      - img [ref=e3038]
+      - generic [ref=e3044]: Percentage
+    - option "Fraction" [ref=e3046] [cursor=pointer]:
+      - img [ref=e3048]
+      - generic [ref=e3055]: Fraction
+    - option "Scientific" [ref=e3057] [cursor=pointer]:
+      - img [ref=e3059]
+      - generic [ref=e3066]: Scientific
+    - option "Text" [ref=e3068] [cursor=pointer]:
+      - img [ref=e3070]
+      - generic [ref=e3074]: Text
+    - option "Comma Style" [ref=e3076] [cursor=pointer]:
+      - img [ref=e3078]
+      - generic [ref=e3086]: Comma Style
+    - option "Custom" [ref=e3089] [cursor=pointer]:
+      - generic [ref=e3091]: Custom

@@ -1,0 +1,349 @@
+[
+  {
+    "phase": "request",
+    "url": "http://localhost:3000/sheets",
+    "method": "GET",
+    "resourceType": "document",
+    "headers": {
+      "upgrade-insecure-requests": "1",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"148\", \"HeadlessChrome\";v=\"148\", \"Not/A)Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    },
+    "postData": null,
+    "ts": 1779703136893
+  },
+  {
+    "phase": "response",
+    "url": "http://localhost:3000/sheets",
+    "method": "GET",
+    "status": 200,
+    "resourceType": "document",
+    "headers": {
+      "cache-control": "no-store, must-revalidate",
+      "connection": "keep-alive",
+      "content-encoding": "gzip",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Mon, 25 May 2026 09:58:56 GMT",
+      "keep-alive": "timeout=5",
+      "transfer-encoding": "chunked",
+      "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch, Accept-Encoding",
+      "x-powered-by": "Next.js"
+    },
+    "ts": 1779703136923
+  },
+  {
+    "phase": "request",
+    "url": "http://localhost:3000/_next/static/css/app/layout.css?v=1779703136905",
+    "method": "GET",
+    "resourceType": "stylesheet",
+    "headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "http://localhost:3000/sheets",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"148\", \"HeadlessChrome\";v=\"148\", \"Not/A)Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "postData": null,
+    "ts": 1779703136926
+  },
+  {
+    "phase": "request",
+    "url": "http://localhost:3000/_next/static/chunks/webpack.js?v=1779703136905",
+    "method": "GET",
+    "resourceType": "script",
+    "headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "http://localhost:3000/sheets",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"148\", \"HeadlessChrome\";v=\"148\", \"Not/A)Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "postData": null,
+    "ts": 1779703136926
+  },
+  {
+    "phase": "request",
+    "url": "http://localhost:3000/_next/static/chunks/main-app.js?v=1779703136905",
+    "method": "GET",
+    "resourceType": "script",
+    "headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "http://localhost:3000/sheets",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"148\", \"HeadlessChrome\";v=\"148\", \"Not/A)Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "postData": null,
+    "ts": 1779703136926
+  },
+  {
+    "phase": "request",
+    "url": "http://localhost:3000/_next/static/chunks/app-pages-internals.js",
+    "method": "GET",
+    "resourceType": "script",
+    "headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "http://localhost:3000/sheets",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"148\", \"HeadlessChrome\";v=\"148\", \"Not/A)Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "postData": null,
+    "ts": 1779703136926
+  },
+  {
+    "phase": "request",
+    "url": "http://localhost:3000/_next/static/chunks/app/(dashboard)/layout.js",
+    "method": "GET",
+    "resourceType": "script",
+    "headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "http://localhost:3000/sheets",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"148\", \"HeadlessChrome\";v=\"148\", \"Not/A)Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "postData": null,
+    "ts": 1779703136927
+  },
+  {
+    "phase": "request",
+    "url": "http://localhost:3000/_next/static/chunks/app/(dashboard)/sheets/page.js",
+    "method": "GET",
+    "resourceType": "script",
+    "headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "http://localhost:3000/sheets",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"148\", \"HeadlessChrome\";v=\"148\", \"Not/A)Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "postData": null,
+    "ts": 1779703136927
+  },
+  {
+    "phase": "response",
+    "url": "http://localhost:3000/_next/static/css/app/layout.css?v=1779703136905",
+    "method": "GET",
+    "status": 200,
+    "resourceType": "stylesheet",
+    "headers": {
+      "transfer-encoding": "chunked",
+      "cache-control": "no-store, must-revalidate",
+      "content-encoding": "gzip",
+      "etag": "W/\"5318-19e5e8fe4d6\"",
+      "connection": "keep-alive",
+      "accept-ranges": "bytes",
+      "keep-alive": "timeout=5",
+      "date": "Mon, 25 May 2026 09:58:56 GMT",
+      "last-modified": "Mon, 25 May 2026 09:55:49 GMT",
+      "content-type": "text/css; charset=UTF-8",
+      "vary": "Accept-Encoding"
+    },
+    "ts": 1779703136927
+  },
+  {
+    "phase": "response",
+    "url": "http://localhost:3000/_next/static/chunks/webpack.js?v=1779703136905",
+    "method": "GET",
+    "status": 200,
+    "resourceType": "script",
+    "headers": {
+      "transfer-encoding": "chunked",
+      "cache-control": "no-store, must-revalidate",
+      "content-encoding": "gzip",
+      "etag": "W/\"db69-19e5e9164d5\"",
+      "connection": "keep-alive",
+      "accept-ranges": "bytes",
+      "keep-alive": "timeout=5",
+      "date": "Mon, 25 May 2026 09:58:56 GMT",
+      "last-modified": "Mon, 25 May 2026 09:57:27 GMT",
+      "content-type": "application/javascript; charset=UTF-8",
+      "vary": "Accept-Encoding"
+    },
+    "ts": 1779703136931
+  },
+  {
+    "phase": "response",
+    "url": "http://localhost:3000/_next/static/chunks/app/(dashboard)/sheets/page.js",
+    "method": "GET",
+    "status": 200,
+    "resourceType": "script",
+    "headers": {
+      "transfer-encoding": "chunked",
+      "cache-control": "no-store, must-revalidate",
+      "content-encoding": "gzip",
+      "etag": "W/\"5154d-19e5e916205\"",
+      "connection": "keep-alive",
+      "accept-ranges": "bytes",
+      "keep-alive": "timeout=5",
+      "date": "Mon, 25 May 2026 09:58:56 GMT",
+      "last-modified": "Mon, 25 May 2026 09:57:26 GMT",
+      "content-type": "application/javascript; charset=UTF-8",
+      "vary": "Accept-Encoding"
+    },
+    "ts": 1779703136946
+  },
+  {
+    "phase": "response",
+    "url": "http://localhost:3000/_next/static/chunks/app-pages-internals.js",
+    "method": "GET",
+    "status": 200,
+    "resourceType": "script",
+    "headers": {
+      "transfer-encoding": "chunked",
+      "cache-control": "no-store, must-revalidate",
+      "content-encoding": "gzip",
+      "etag": "W/\"50b98-19e5e8fe4d6\"",
+      "connection": "keep-alive",
+      "accept-ranges": "bytes",
+      "keep-alive": "timeout=5",
+      "date": "Mon, 25 May 2026 09:58:56 GMT",
+      "last-modified": "Mon, 25 May 2026 09:55:49 GMT",
+      "content-type": "application/javascript; charset=UTF-8",
+      "vary": "Accept-Encoding"
+    },
+    "ts": 1779703136946
+  },
+  {
+    "phase": "response",
+    "url": "http://localhost:3000/_next/static/chunks/app/(dashboard)/layout.js",
+    "method": "GET",
+    "status": 200,
+    "resourceType": "script",
+    "headers": {
+      "transfer-encoding": "chunked",
+      "cache-control": "no-store, must-revalidate",
+      "content-encoding": "gzip",
+      "etag": "W/\"af497-19e5e8fe6fb\"",
+      "connection": "keep-alive",
+      "accept-ranges": "bytes",
+      "keep-alive": "timeout=5",
+      "date": "Mon, 25 May 2026 09:58:56 GMT",
+      "last-modified": "Mon, 25 May 2026 09:55:49 GMT",
+      "content-type": "application/javascript; charset=UTF-8",
+      "vary": "Accept-Encoding"
+    },
+    "ts": 1779703136953
+  },
+  {
+    "phase": "response",
+    "url": "http://localhost:3000/_next/static/chunks/main-app.js?v=1779703136905",
+    "method": "GET",
+    "status": 200,
+    "resourceType": "script",
+    "headers": {
+      "transfer-encoding": "chunked",
+      "cache-control": "no-store, must-revalidate",
+      "content-encoding": "gzip",
+      "etag": "W/\"5f7089-19e5e8fe0c3\"",
+      "connection": "keep-alive",
+      "accept-ranges": "bytes",
+      "keep-alive": "timeout=5",
+      "date": "Mon, 25 May 2026 09:58:56 GMT",
+      "last-modified": "Mon, 25 May 2026 09:55:48 GMT",
+      "content-type": "application/javascript; charset=UTF-8",
+      "vary": "Accept-Encoding"
+    },
+    "ts": 1779703137048
+  },
+  {
+    "phase": "request",
+    "url": "http://localhost:3000/api/docssvr/api/v1/user/menus",
+    "method": "GET",
+    "resourceType": "fetch",
+    "headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "http://localhost:3000/sheets",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"148\", \"HeadlessChrome\";v=\"148\", \"Not/A)Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "postData": null,
+    "ts": 1779703137186
+  },
+  {
+    "phase": "request",
+    "url": "http://localhost:3000/api/v3/userinfo",
+    "method": "GET",
+    "resourceType": "fetch",
+    "headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "http://localhost:3000/sheets",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"148\", \"HeadlessChrome\";v=\"148\", \"Not/A)Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "postData": null,
+    "ts": 1779703137186
+  },
+  {
+    "phase": "request",
+    "url": "http://localhost:3000/api/sheets/files?count=50&offset=0",
+    "method": "GET",
+    "resourceType": "fetch",
+    "headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "referer": "http://localhost:3000/sheets",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"148\", \"HeadlessChrome\";v=\"148\", \"Not/A)Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "postData": null,
+    "ts": 1779703137187
+  },
+  {
+    "phase": "response",
+    "url": "http://localhost:3000/api/docssvr/api/v1/user/menus",
+    "method": "GET",
+    "status": 200,
+    "resourceType": "fetch",
+    "headers": {
+      "content-length": "727",
+      "date": "Mon, 25 May 2026 09:58:56 GMT",
+      "content-type": "application/json",
+      "vary": "Accept-Encoding",
+      "server": "uvicorn",
+      "connection": "close"
+    },
+    "ts": 1779703137197,
+    "body": "{\"menus\":[{\"id\":1,\"key\":\"Home\",\"pin_able\":false,\"pin_state\":\"pinned\",\"type\":\"permanent\",\"weight\":1},{\"id\":2,\"key\":\"Drive\",\"pin_able\":false,\"pin_state\":\"pinned\",\"type\":\"permanent\",\"weight\":2},{\"id\":14,\"key\":\"BusinessTry\",\"pin_able\":false,\"pin_state\":\"pinned\",\"type\":\"permanent\",\"weight\":3},{\"id\":4,\"key\":\"Apps\",\"pin_able\":false,\"pin_state\":\"pinned\",\"type\":\"permanent\",\"weight\":4},{\"id\":5,\"key\":\"Docs\",\"pin_able\":false,\"pin_state\":\"pinned\",\"type\":\"docs\",\"weight\":5},{\"id\":7,\"key\":\"Slides\",\"pin_able\":false,\"pin_state\":\"pinned\",\"type\":\"docs\",\"weight\":6},{\"id\":6,\"key\":\"Sheets\",\"pin_able\":false,\"pin_state\":\"pinned\",\"type\":\"docs\",\"weight\":7},{\"id\":8,\"key\":\"AirPage\",\"pin_able\":false,\"pin_state\":\"pinned\",\"type\":\"docs\",\"weight\":8}]}"
+  },
+  {
+    "phase": "response",
+    "url": "http://localhost:3000/api/v3/userinfo",
+    "method": "GET",
+    "status": 200,
+    "resourceType": "fetch",
+    "headers": {
+      "content-length": "424",
+      "date": "Mon, 25 May 2026 09:58:56 GMT",
+      "content-type": "application/json",
+      "vary": "Accept-Encoding",
+      "server": "uvicorn",
+      "connection": "close"
+    },
+    "ts": 1779703137197,
+    "body": "{\"avatar\":\"https://avatar.qwps.com/avatar/S3VzaGFsIFRhbGF0aQ\",\"curtime\":1779703137,\"first_login\":0,\"id\":747887098,\"is_company_account\":false,\"is_plus\":true,\"name\":\"Kushal Talati\",\"privilege\":{\"create_group\":true,\"remain_group_num\":10000000000},\"regtime\":1779697955,\"roamingswitch\":0,\"status\":\"active\",\"vipinfo\":{\"enabled\":null,\"expire_time\":2090740645,\"has_ad\":1,\"memberid\":10,\"name\":\"注册用户\"},\"web_guide_versions\":[]}"
+  },
+  {
+    "phase": "response",
+    "url": "http://localhost:3000/api/sheets/files?count=50&offset=0",
+    "method": "GET",
+    "status": 200,
+    "resourceType": "fetch",
+    "headers": {
+      "transfer-encoding": "chunked",
+      "content-encoding": "gzip",
+      "date": "Mon, 25 May 2026 09:58:56 GMT",
+      "content-type": "application/json",
+      "vary": "Accept-Encoding",
+      "server": "uvicorn",
+      "connection": "close"
+    },
+    "ts": 1779703137200,
+    "body": "{\"list\":[{\"file\":{\"creator\":{\"corpid\":0,\"id\":747887098,\"name\":\"Kushal Talati\"},\"fileid\":89318739991838,\"ftype\":\"file\",\"fver\":1,\"groupid\":5058349600,\"modifier\":{\"corpid\":0,\"id\":747887098,\"name\":\"Kushal Talati\"},\"mtime\":1779700336,\"parent_id\":0,\"sha1\":\"c60fb75ef3d53bdf709af832711b3c75\",\"tagid\":0,\"userid\":747887098},\"roaming\":{\"app_type\":\"et\",\"b64fname\":\"V29ya2Jvb2soMykueGxzeA==\",\"collection_time\":0,\"ctime\":1779700341,\"current_device_id\":\"PC\",\"current_device_name\":\"Mozilla/5.0 (Macintosh)\",\"current_device_type\":\"Browser\",\"deleted\":0,\"external\":\"{}\",\"file_ctime\":1779700336,\"file_src\":\"MyCloudDocuments\",\"file_src_type\":\"private\",\"fileid\":\"89318739991838\",\"group_source\":\"yundoc\",\"group_type\":\"special\",\"groupid\":5058349600,\"is_tmp\":0,\"mtime\":1779700336007,\"name\":\"Workbook(3).xlsx\",\"operation\":\"open\",\"opv\":388437428143,\"original_device_id\":\"\",\"original_device_name\":\"MyCloudDocuments\",\"original_device_type\":\"CloudDocument\",\"path\":\"\",\"roamingid\":\"11792392102\",\"size\":8201,\"status\":\"ok\",\"summary\":\"\",\"thumbnail\":\"\",\"userid\":\"747887098\"}},{\"file\":{\"creator\":{\"corpid\":0,\"id\":747887098,\"name\":\"Kushal Talati\"},\"fileid\":89318739990373,\"ftype\":\"file\",\"fver\":1,\"groupid\":5058349600,\"modifier\":{\"corpid\":0,\"id\":747887098,\"name\":\"Kushal Talati\"},\"mtime\":1779700036,\"parent_id\":0,\"sha1\":\"c60fb75ef3d53bdf709af832711b3c75\",\"tagid\":0,\"userid\":747887098},\"roaming\":{\"app_type\":\"et\",\"b64fname\":\"V29ya2Jvb2soMikueGxzeA==\",\"collection_time\":0,\"ctime\":1779700041,\"current_device_id\":\"PC\",\"current_device_name\":\"Mozilla/5.0 (Macintosh)\",\"current_device_type\":\"Browser\",\"deleted\":0,\"external\":\"{}\",\"file_ctime\":1779700036,\"file_src\":\"MyCloudDocuments\",\"file_src_type\":\"private\",\"fileid\":\"89318739990373\",\"group_source\":\"yundoc\",\"group_type\":\"special\",\"groupid\":5058349600,\"is_tmp\":0,\"mtime\":1779700036007,\"name\":\"Workbook(2).xlsx\",\"operation\":\"open\",\"opv\":388437428143,\"original_device_id\":\"\",\"original_device_name\":\"MyCloudDocuments\",\"original_device_type\":\"CloudDocument\",\"path\":\"\",\"roamingid\":\"11792392101\",\"size\":8201,\"status\":\"ok\",\"summary\":\"\",\"thumbnail\":\"\",\"userid\":\"747887098\"}}]}"
+  }
+]

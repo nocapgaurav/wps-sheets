@@ -1,0 +1,9 @@
+{
+  "name": "Ribbon",
+  "kind": "component",
+  "parent_screen": "SpreadsheetWithData",
+  "tabs": ["Home", "Insert", "Data", "Formulas", "Collaboration", "View", "Efficiency"],
+  "active_tab_state_pattern": "{tab-name-lowercase}-tab.png",
+  "viewport_dependent_layout": true,
+  "notes": "Tabs are STATES of one component, not separate screens (per rl-discovery reference-organizer.md)."
+}

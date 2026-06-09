@@ -1,0 +1,1 @@
+{ "name": "FormatCellsDialog.Number", "kind": "dialog-tab", "parent_state": "ContextMenu.Cell", "depth_from_root": 3, "captured_at": "2026-05-25T12:51:00Z", "via": "right-click cell B3 -> Format Cells -> Number tab (default)" }

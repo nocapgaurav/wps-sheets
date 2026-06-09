@@ -1,0 +1,22 @@
+{
+  "button": {
+    "x": 235.71875,
+    "y": 47,
+    "width": 137.203125,
+    "height": 28,
+    "top": 47,
+    "right": 372.921875,
+    "bottom": 75,
+    "left": 235.71875
+  },
+  "popups": [
+    {
+      "cls": "ks-menu ks-component-panel et-cmd-bar-cell-menu insert-row-col-container component-dropdown-popup kd",
+      "x": 236,
+      "y": 79,
+      "w": 368,
+      "h": 435
+    }
+  ],
+  "text": ".kd-stroke-width-icon-regular{stroke-width:var(--kd-stroke-width-icon-regular, 1px); }.kd-color-icon-primary{fill:#333333; fill:var(--kd-color-icon-primary, #333333); stroke:#333333; stroke:var(--kd-color-icon-primary, #333333); }.kd-color-icon-green-primary{fill:#20804E; fill:var(--kd-color-icon-green-primary, #20804E); stroke:#20804E; stroke:var(--kd-color-icon-green-primary, #20804E); }Insert Rows Above.kd-stroke-width-icon-bold{stroke-width:1.2px; stroke-width:var(--kd-stroke-width-icon-bold"
+}

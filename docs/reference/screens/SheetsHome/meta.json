@@ -1,0 +1,11 @@
+{
+  "name": "SheetsHome",
+  "kind": "screen",
+  "route": "https://docs.wps.com/launch/sheet",
+  "depth": 1,
+  "notes": "Not implemented on this account (India/personal plan). Captured as empty.",
+  "states": ["empty"],
+  "components": [],
+  "manual_name": false,
+  "source": "screens/SheetsHome"
+}

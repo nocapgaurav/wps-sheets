@@ -1,0 +1,1197 @@
+# rl-wps — Spec (WPS 365 Sheets clone)
+# Single source of truth for this RL project. YAML-strict.
+# Drives /generate-docs, /new-resource, /new-screen.
+
+project:
+  name: rl-wps
+  reference_type: web
+  reference_url: https://docs.wps.com/?from=officialweb
+  stack: nextjs+fastapi+sqlite
+  notes: |
+    Web build of WPS 365 (docs.wps.com + ap.wps.com/l/...). All reference
+    network calls are reproduced 1:1 — only allowed deviation is the /api/
+    prefix on every backend route (per project rule).
+
+    Scope of this clone:
+      - WPS launcher (Home / Docs / Slides landing pages)
+      - WPS Sheets editor (ribbon, grid, formula bar, status bar,
+        sheet tabs, charts, pivot tables, dialogs)
+      - Sharing + version history + print preview
+
+# ===========================================================================
+# entities
+# ===========================================================================
+entities:
+
+  # ───── Launcher / cross-app ──────────────────────────────────────────────
+  User:
+    fields:
+      id: int
+      name: str
+      email: str
+      avatar_url: str
+      country: str
+      is_plus: bool
+    indexes:
+      - [email]
+
+  RoamingFile:
+    fields:
+      fileid: str
+      name: str
+      app_type: str
+      size: int
+      mtime: int
+      file_src: str
+      group_type: str
+      groupid: int
+      operation: str
+      owner_user_id: int
+      workbook_id: int
+    indexes:
+      - [owner_user_id, mtime]
+      - [app_type]
+
+  Menu:
+    fields:
+      id: int
+      key: str
+      pin_state: str
+      type: str
+      weight: int
+
+  # ───── Workbook + sheets ─────────────────────────────────────────────────
+  Workbook:
+    fields:
+      id: int
+      name: str
+      owner_user_id: int
+      app_type: str
+      thumbnail_url: str
+      created_at: str
+      updated_at: str
+      last_opened_at: str
+      starred: bool
+      is_template: bool
+      template_category: str
+    indexes:
+      - [owner_user_id, updated_at]
+      - [starred]
+
+  Sheet:
+    fields:
+      id: int
+      workbook_id: int
+      name: str
+      index: int
+      tab_color: str
+      hidden: bool
+      protected: bool
+      view_zoom: int
+      view_grid_lines: bool
+      view_headings: bool
+      freeze_rows: int
+      freeze_cols: int
+    indexes:
+      - [workbook_id, index]
+
+  # ───── Cell data (the spreadsheet body) ──────────────────────────────────
+  Cell:
+    fields:
+      id: int
+      sheet_id: int
+      row: int
+      col: int
+      value: str
+      formula: str
+      data_type: str
+      computed_value: str
+      format_id: int
+    indexes:
+      - [sheet_id, row, col]
+
+  CellFormat:
+    fields:
+      id: int
+      font_family: str
+      font_size: int
+      bold: bool
+      italic: bool
+      underline: bool
+      strikethrough: bool
+      text_color: str
+      fill_color: str
+      h_align: str
+      v_align: str
+      wrap: bool
+      number_format: str
+      number_format_pattern: str
+      border_top: str
+      border_right: str
+      border_bottom: str
+      border_left: str
+      border_color: str
+
+  MergedRange:
+    fields:
+      id: int
+      sheet_id: int
+      top_row: int
+      left_col: int
+      bottom_row: int
+      right_col: int
+    indexes:
+      - [sheet_id]
+
+  # ───── Per-column / per-row geometry (NEW — closes pixel-diff gap) ───────
+  ColumnWidth:
+    fields:
+      id: int
+      sheet_id: int
+      col_index: int
+      width_px: int
+      hidden: bool
+    indexes:
+      - [sheet_id, col_index]
+
+  RowHeight:
+    fields:
+      id: int
+      sheet_id: int
+      row_index: int
+      height_px: int
+      hidden: bool
+    indexes:
+      - [sheet_id, row_index]
+
+  # ───── Names / Comments ──────────────────────────────────────────────────
+  NamedRange:
+    fields:
+      id: int
+      workbook_id: int
+      name: str
+      sheet_id: int
+      range_a1: str
+      comment: str
+    indexes:
+      - [workbook_id, name]
+
+  Comment:
+    fields:
+      id: int
+      sheet_id: int
+      row: int
+      col: int
+      author_user_id: int
+      body: str
+      resolved: bool
+      created_at: str
+      updated_at: str
+      thread_root_id: int
+    indexes:
+      - [sheet_id, row, col]
+
+  # ───── Charts ────────────────────────────────────────────────────────────
+  Chart:
+    fields:
+      id: int
+      sheet_id: int
+      anchor_row: int
+      anchor_col: int
+      width_px: int
+      height_px: int
+      type: str
+      subtype: str
+      title: str
+      x_axis_title: str
+      y_axis_title: str
+      data_range: str
+      theme_color: str
+      series_json: str
+      show_legend: bool
+      show_data_labels: bool
+      show_grid_lines: bool
+
+  # ───── PivotTables ───────────────────────────────────────────────────────
+  PivotTable:
+    fields:
+      id: int
+      sheet_id: int
+      anchor_row: int
+      anchor_col: int
+      source_range: str
+      rows_json: str
+      cols_json: str
+      values_json: str
+      filters_json: str
+      layout: str
+      show_grand_total_rows: bool
+      show_grand_total_cols: bool
+
+  # ───── Rules: conditional format + data validation ───────────────────────
+  ConditionalFormatRule:
+    fields:
+      id: int
+      sheet_id: int
+      range_a1: str
+      rule_type: str
+      criteria_json: str
+      format_json: str
+      priority: int
+      stop_if_true: bool
+
+  DataValidationRule:
+    fields:
+      id: int
+      sheet_id: int
+      range_a1: str
+      criteria_type: str
+      criteria_value: str
+      input_message: str
+      error_style: str
+      error_title: str
+      error_message: str
+      show_dropdown: bool
+
+  # ───── Filter + Sort per-sheet ───────────────────────────────────────────
+  FilterView:
+    fields:
+      id: int
+      sheet_id: int
+      name: str
+      range_a1: str
+      criteria_json: str
+      hidden_values_json: str
+      enabled: bool
+
+  SortSpec:
+    fields:
+      id: int
+      sheet_id: int
+      range_a1: str
+      columns_json: str
+
+  # ───── Insert objects ────────────────────────────────────────────────────
+  Image:
+    fields:
+      id: int
+      sheet_id: int
+      anchor_row: int
+      anchor_col: int
+      width_px: int
+      height_px: int
+      src_url: str
+      alt_text: str
+
+  Shape:
+    fields:
+      id: int
+      sheet_id: int
+      anchor_row: int
+      anchor_col: int
+      offset_x_px: int
+      offset_y_px: int
+      width_px: int
+      height_px: int
+      kind: str
+      path_json: str
+      fill_color: str
+      fill_opacity: int
+      stroke_color: str
+      stroke_width_px: int
+      stroke_style: str
+      rotation_deg: int
+      z_index: int
+      text: str
+      text_color: str
+      font_family: str
+      font_size: int
+      font_bold: bool
+      font_italic: bool
+      text_align: str
+      created_at: str
+      updated_at: str
+    indexes:
+      - [sheet_id, z_index]
+
+  Hyperlink:
+    fields:
+      id: int
+      sheet_id: int
+      row: int
+      col: int
+      url: str
+      label: str
+
+  # ───── Insert ribbon — additional objects (NEW) ──────────────────────────
+  Checkbox:
+    # Cell-level boolean (Insert → Checkbox). One row per cell that the
+    # user has converted into a checkbox. `value` is the current
+    # checked/unchecked state; `style` is the visual variant
+    # (default/square/circle) shown in the Checkbox popover.
+    fields:
+      id: int
+      sheet_id: int
+      row: int
+      col: int
+      value: bool
+      style: str
+      created_at: str
+      updated_at: str
+    indexes:
+      - [sheet_id, row, col]
+
+  DocumentWatermark:
+    # Insert → Document watermark. One per workbook (or zero).
+    #
+    # REVISED 2026-05-26 after live capture against ap.wps.com — the
+    # actual "Set Watermark" dialog is much simpler than originally
+    # spec'd. It has: a Text Watermark toggle (+ text input + a
+    # "retained after others save" sub-toggle), a Visitor Watermark
+    # toggle (independent), a single transparency slider (default 15%),
+    # and a "Hide from yourself" toggle.
+    #
+    # The original fields (font_family, font_size, font_color, bold,
+    # italic, rotation_deg, layout, image_url, image_scale_percent)
+    # do NOT exist in the actual WPS dialog and have been removed.
+    # The text+visitor toggles run independently — both can be on at
+    # the same time. `text` defaults to the creator's display name
+    # when empty.
+    fields:
+      id: int
+      workbook_id: int
+      text_watermark_enabled: bool
+      text: str
+      retained_after_save: bool
+      visitor_watermark_enabled: bool
+      transparency_pct: int
+      hide_from_self: bool
+      created_at: str
+      updated_at: str
+    indexes:
+      - [workbook_id]
+
+  LocalFileEmbed:
+    # Insert → Local Files. Generic file attachment anchored to a cell —
+    # PDFs, docs, images-as-attachment, etc. Rendered as an icon chip in
+    # the grid; click opens the file in a side panel.
+    fields:
+      id: int
+      sheet_id: int
+      anchor_row: int
+      anchor_col: int
+      file_name: str
+      file_url: str
+      file_size: int
+      mime_type: str
+      icon_url: str
+      created_at: str
+      created_by_user_id: int
+    indexes:
+      - [sheet_id, anchor_row, anchor_col]
+
+  SymbolInsertHistory:
+    # Insert → Symbol. Per-user recently-used symbols cache so the
+    # Symbol dialog can show a "Recently used" row.
+    fields:
+      id: int
+      user_id: int
+      codepoint: str
+      font_family: str
+      used_at: str
+      use_count: int
+    indexes:
+      - [user_id, used_at]
+      - [user_id, codepoint]
+
+  Dashboard:
+    # Insert → Dashboard.
+    #
+    # REVISED 2026-05-26 after live capture: clicking "Dashboard" on
+    # the Insert ribbon creates a NEW SHEET of kind='dashboard' (shows
+    # up in the bottom tab bar as "Dashboard", "Dashboard (2)", etc.)
+    # and opens a full-page composer. So a Dashboard is in essence a
+    # variant Sheet — but tracked here as its own table 1-to-1 with a
+    # Sheet row (via sheet_id) for query simplicity. The Sheet row's
+    # `name` carries the human-readable name; this table carries the
+    # dashboard-specific state (theme + canvas size + creator).
+    #
+    # A workbook may have ANY number of dashboards (the reference
+    # workbook had 3 in the tab bar).
+    fields:
+      id: int
+      sheet_id: int
+      theme: str
+      width_px: int
+      height_px: int
+      created_at: str
+      updated_at: str
+      created_by_user_id: int
+    indexes:
+      - [sheet_id]
+
+  DashboardComponent:
+    # Slot inside a Dashboard. RENAMED from DashboardChart 2026-05-26
+    # after live capture — the dashboard composer offers 7 component
+    # types, not just charts:
+    #   bar_chart | line_chart | bar_graph | pie_chart |
+    #   composite_chart | statistical_number | text
+    #
+    # `chart_id` is only set when component_type ∈ {bar/line/bar-graph/
+    # pie/composite_chart}; for statistical_number + text it stays NULL
+    # and the component renders from `config_json` instead.
+    fields:
+      id: int
+      dashboard_id: int
+      component_type: str
+      chart_id: int
+      config_json: str
+      slot_index: int
+      x_px: int
+      y_px: int
+      width_px: int
+      height_px: int
+    indexes:
+      - [dashboard_id, slot_index]
+
+  Slicer:
+    # PivotTable popover → Slicer.
+    # A filter widget tied to a PivotTable, lets the user click values
+    # in a column to filter the pivot. Standalone entity (different
+    # storage from PivotTable but anchored to one).
+    fields:
+      id: int
+      sheet_id: int
+      pivot_table_id: int
+      anchor_row: int
+      anchor_col: int
+      width_px: int
+      height_px: int
+      source_field: str
+      selected_values_json: str
+      style: str
+      caption: str
+      created_at: str
+    indexes:
+      - [sheet_id]
+      - [pivot_table_id]
+
+  Sparkline:
+    # Last icon in the Chart-icons section of the Insert ribbon.
+    # A Sparkline is a tiny inline chart that lives inside a single
+    # cell, not a full Chart entity. Different storage shape — it
+    # references a source range and renders directly in the grid.
+    fields:
+      id: int
+      sheet_id: int
+      row: int
+      col: int
+      kind: str
+      data_range: str
+      color: str
+      negative_color: str
+      marker_color: str
+      show_high_point: bool
+      show_low_point: bool
+      show_markers: bool
+    indexes:
+      - [sheet_id, row, col]
+
+  # ───── Excel Tables (NEW — structured ranges) ────────────────────────────
+  ExcelTable:
+    fields:
+      id: int
+      sheet_id: int
+      name: str
+      range_a1: str
+      style_name: str
+      show_header_row: bool
+      show_totals_row: bool
+      show_first_column: bool
+      show_last_column: bool
+      show_row_stripes: bool
+      show_column_stripes: bool
+      header_row_count: int
+      totals_row_count: int
+      auto_filter_enabled: bool
+    indexes:
+      - [sheet_id]
+      - [name]
+
+  ExcelTableColumn:
+    fields:
+      id: int
+      table_id: int
+      col_index: int
+      name: str
+      totals_label: str
+      totals_function: str
+      totals_custom_formula: str
+      data_dxf_id: int
+      header_dxf_id: int
+    indexes:
+      - [table_id, col_index]
+
+  # ───── Page setup (NEW — backs PrintPreview screen) ──────────────────────
+  PageSetup:
+    fields:
+      id: int
+      sheet_id: int
+      paper_size: str
+      paper_width_mm: int
+      paper_height_mm: int
+      orientation: str
+      margin_top_mm: int
+      margin_right_mm: int
+      margin_bottom_mm: int
+      margin_left_mm: int
+      margin_header_mm: int
+      margin_footer_mm: int
+      header_left: str
+      header_center: str
+      header_right: str
+      footer_left: str
+      footer_center: str
+      footer_right: str
+      print_area: str
+      print_titles_rows: str
+      print_titles_cols: str
+      scale_percent: int
+      fit_to_pages_wide: int
+      fit_to_pages_tall: int
+      black_and_white: bool
+      draft_quality: bool
+      print_gridlines: bool
+      print_headings: bool
+    indexes:
+      - [sheet_id]
+
+  # ───── Collaboration ─────────────────────────────────────────────────────
+  ShareGrant:
+    fields:
+      id: int
+      workbook_id: int
+      grantee_user_id: int
+      grantee_email: str
+      permission: str
+      created_at: str
+      created_by_user_id: int
+    indexes:
+      - [workbook_id, grantee_user_id]
+
+  ProtectedRange:
+    fields:
+      id: int
+      sheet_id: int
+      range_a1: str
+      description: str
+      allowed_user_ids_json: str
+      created_by_user_id: int
+
+  VersionSnapshot:
+    fields:
+      id: int
+      workbook_id: int
+      author_user_id: int
+      snapshot_at: str
+      label: str
+      snapshot_blob_url: str
+      size_bytes: int
+    indexes:
+      - [workbook_id, snapshot_at]
+
+  # ───── Templates + Exports ───────────────────────────────────────────────
+  Template:
+    fields:
+      id: int
+      name: str
+      category: str
+      thumbnail_url: str
+      preview_url: str
+      app_type: str
+      source_workbook_id: int
+
+  ExportJob:
+    fields:
+      id: int
+      workbook_id: int
+      requested_by_user_id: int
+      format: str
+      status: str
+      result_url: str
+      created_at: str
+      finished_at: str
+
+# ===========================================================================
+# endpoints  —  every path /api/-prefixed.
+#                 Lists return { items, total, page }; writes return full resource.
+# ===========================================================================
+endpoints:
+
+  # Auth & launcher (existing)
+  - method: GET
+    path: "/api/v3/userinfo"
+    auth: required
+    response: User
+    notes: Drives top-right avatar + "me" semantics.
+
+  - method: GET
+    path: "/api/docssvr/api/v1/user/menus"
+    auth: required
+    response:
+      menus: "list[Menu]"
+    notes: Left sidebar nav.
+
+  - method: GET
+    path: "/api/v5/roaming"
+    auth: required
+    query:
+      count: "int?"
+      offset: "int?"
+      include: "str?"
+      exts: "str?"
+      max_mtime: "int?"
+    response:
+      list: "list[RoamingFile]"
+
+  # Workbooks
+  - { method: GET,    path: "/api/sheets/workbooks",           auth: required, response: "{items, total, page}" }
+  - { method: POST,   path: "/api/sheets/workbooks",           auth: required, response: Workbook }
+  - { method: GET,    path: "/api/sheets/workbooks/{id}",      auth: required, response: Workbook }
+  - { method: PATCH,  path: "/api/sheets/workbooks/{id}",      auth: required, response: Workbook }
+  - { method: DELETE, path: "/api/sheets/workbooks/{id}",      auth: required, response: "{deleted: bool}" }
+
+  # Sheets
+  - { method: GET,    path: "/api/sheets/workbooks/{workbook_id}/sheets", auth: required, response: "{items, total, page}" }
+  - { method: POST,   path: "/api/sheets/workbooks/{workbook_id}/sheets", auth: required, response: Sheet }
+  - { method: PATCH,  path: "/api/sheets/sheets/{id}",                    auth: required, response: Sheet }
+  - { method: DELETE, path: "/api/sheets/sheets/{id}",                    auth: required, response: "{deleted: bool}" }
+  - { method: POST,   path: "/api/sheets/sheets/{id}/duplicate",          auth: required, response: Sheet }
+
+  # Cells
+  - { method: GET,    path: "/api/sheets/sheets/{sheet_id}/cells",        auth: required, response: "{cells, merges}" }
+  - { method: PATCH,  path: "/api/sheets/sheets/{sheet_id}/cells",        auth: required, response: "{cells}" }
+  - { method: POST,   path: "/api/sheets/sheets/{sheet_id}/cells/clear",  auth: required, response: "{cleared: int}" }
+  - { method: POST,   path: "/api/sheets/sheets/{sheet_id}/cells/format", auth: required, response: "{format_id, cells}" }
+  - { method: POST,   path: "/api/sheets/sheets/{sheet_id}/cells/merge",  auth: required, response: MergedRange }
+  - { method: POST,   path: "/api/sheets/sheets/{sheet_id}/cells/unmerge",auth: required, response: "{unmerged: int}" }
+
+  # Rows / Columns (existing)
+  - { method: POST,   path: "/api/sheets/sheets/{sheet_id}/rows/insert",    auth: required, response: "{inserted: int}" }
+  - { method: POST,   path: "/api/sheets/sheets/{sheet_id}/rows/delete",    auth: required, response: "{deleted: int}" }
+  - { method: PATCH,  path: "/api/sheets/sheets/{sheet_id}/rows/resize",    auth: required, response: "{resized: int}" }
+  - { method: POST,   path: "/api/sheets/sheets/{sheet_id}/columns/insert", auth: required, response: "{inserted: int}" }
+  - { method: POST,   path: "/api/sheets/sheets/{sheet_id}/columns/delete", auth: required, response: "{deleted: int}" }
+  - { method: PATCH,  path: "/api/sheets/sheets/{sheet_id}/columns/resize", auth: required, response: "{resized: int}" }
+
+  # ColumnWidth (NEW)
+  - { method: GET,    path: "/api/sheets/sheets/{sheet_id}/column-widths", auth: required, response: "{items, total, page}" }
+  - { method: POST,   path: "/api/sheets/sheets/{sheet_id}/column-widths", auth: required, response: ColumnWidth }
+  - { method: PATCH,  path: "/api/sheets/column-widths/{id}",              auth: required, response: ColumnWidth }
+  - { method: DELETE, path: "/api/sheets/column-widths/{id}",              auth: required, response: "{deleted: bool}" }
+
+  # RowHeight (NEW)
+  - { method: GET,    path: "/api/sheets/sheets/{sheet_id}/row-heights",   auth: required, response: "{items, total, page}" }
+  - { method: POST,   path: "/api/sheets/sheets/{sheet_id}/row-heights",   auth: required, response: RowHeight }
+  - { method: PATCH,  path: "/api/sheets/row-heights/{id}",                auth: required, response: RowHeight }
+  - { method: DELETE, path: "/api/sheets/row-heights/{id}",                auth: required, response: "{deleted: bool}" }
+
+  # PageSetup (NEW — one per sheet)
+  - { method: GET,    path: "/api/sheets/sheets/{sheet_id}/page-setup",    auth: required, response: PageSetup }
+  - { method: PUT,    path: "/api/sheets/sheets/{sheet_id}/page-setup",    auth: required, response: PageSetup }
+
+  # ExcelTable (NEW)
+  - { method: GET,    path: "/api/sheets/sheets/{sheet_id}/excel-tables",  auth: required, response: "{items, total, page}" }
+  - { method: POST,   path: "/api/sheets/sheets/{sheet_id}/excel-tables",  auth: required, response: ExcelTable }
+  - { method: PATCH,  path: "/api/sheets/excel-tables/{id}",               auth: required, response: ExcelTable }
+  - { method: DELETE, path: "/api/sheets/excel-tables/{id}",               auth: required, response: "{deleted: bool}" }
+  - { method: GET,    path: "/api/sheets/excel-tables/{id}/columns",       auth: required, response: "{items, total, page}" }
+
+  # Named ranges
+  - { method: GET,    path: "/api/sheets/workbooks/{workbook_id}/named-ranges", auth: required, response: "{items, total, page}" }
+  - { method: POST,   path: "/api/sheets/workbooks/{workbook_id}/named-ranges", auth: required, response: NamedRange }
+  - { method: PATCH,  path: "/api/sheets/named-ranges/{id}",                    auth: required, response: NamedRange }
+  - { method: DELETE, path: "/api/sheets/named-ranges/{id}",                    auth: required, response: "{deleted: bool}" }
+
+  # Comments
+  - { method: GET,    path: "/api/sheets/sheets/{sheet_id}/comments", auth: required, response: "{items, total, page}" }
+  - { method: POST,   path: "/api/sheets/sheets/{sheet_id}/comments", auth: required, response: Comment }
+  - { method: PATCH,  path: "/api/sheets/comments/{id}",              auth: required, response: Comment }
+  - { method: DELETE, path: "/api/sheets/comments/{id}",              auth: required, response: "{deleted: bool}" }
+
+  # Charts
+  - { method: GET,    path: "/api/sheets/sheets/{sheet_id}/charts", auth: required, response: "{items, total, page}" }
+  - { method: POST,   path: "/api/sheets/sheets/{sheet_id}/charts", auth: required, response: Chart }
+  - { method: PATCH,  path: "/api/sheets/charts/{id}",              auth: required, response: Chart }
+  - { method: DELETE, path: "/api/sheets/charts/{id}",              auth: required, response: "{deleted: bool}" }
+
+  # Pivot tables
+  - { method: GET,    path: "/api/sheets/sheets/{sheet_id}/pivot-tables", auth: required, response: "{items, total, page}" }
+  - { method: POST,   path: "/api/sheets/sheets/{sheet_id}/pivot-tables", auth: required, response: PivotTable }
+  - { method: PATCH,  path: "/api/sheets/pivot-tables/{id}",              auth: required, response: PivotTable }
+  - { method: DELETE, path: "/api/sheets/pivot-tables/{id}",              auth: required, response: "{deleted: bool}" }
+
+  # Shapes
+  - { method: GET,    path: "/api/sheets/sheets/{sheet_id}/shapes", auth: required, response: "{items, total, page}" }
+  - { method: POST,   path: "/api/sheets/sheets/{sheet_id}/shapes", auth: required, response: Shape }
+  - { method: PATCH,  path: "/api/sheets/shapes/{id}",              auth: required, response: Shape }
+  - { method: DELETE, path: "/api/sheets/shapes/{id}",              auth: required, response: "{deleted: bool}" }
+
+  # Images (Insert → Picture)
+  - { method: GET,    path: "/api/sheets/sheets/{sheet_id}/images", auth: required, response: "{items, total, page}" }
+  - { method: POST,   path: "/api/sheets/sheets/{sheet_id}/images", auth: required, response: Image }
+  - { method: PATCH,  path: "/api/sheets/images/{id}",              auth: required, response: Image }
+  - { method: DELETE, path: "/api/sheets/images/{id}",              auth: required, response: "{deleted: bool}" }
+
+  # Hyperlinks (Insert → Link)
+  - { method: GET,    path: "/api/sheets/sheets/{sheet_id}/hyperlinks", auth: required, response: "{items, total, page}" }
+  - { method: POST,   path: "/api/sheets/sheets/{sheet_id}/hyperlinks", auth: required, response: Hyperlink }
+  - { method: PATCH,  path: "/api/sheets/hyperlinks/{id}",              auth: required, response: Hyperlink }
+  - { method: DELETE, path: "/api/sheets/hyperlinks/{id}",              auth: required, response: "{deleted: bool}" }
+
+  # Checkboxes (Insert → Checkbox)
+  - { method: GET,    path: "/api/sheets/sheets/{sheet_id}/checkboxes", auth: required, response: "{items, total, page}" }
+  - { method: POST,   path: "/api/sheets/sheets/{sheet_id}/checkboxes", auth: required, response: Checkbox }
+  - { method: PATCH,  path: "/api/sheets/checkboxes/{id}",              auth: required, response: Checkbox }
+  - { method: DELETE, path: "/api/sheets/checkboxes/{id}",              auth: required, response: "{deleted: bool}" }
+
+  # Local file embeds (Insert → Local Files)
+  - { method: GET,    path: "/api/sheets/sheets/{sheet_id}/local-files", auth: required, response: "{items, total, page}" }
+  - { method: POST,   path: "/api/sheets/sheets/{sheet_id}/local-files", auth: required, response: LocalFileEmbed }
+  - { method: PATCH,  path: "/api/sheets/local-files/{id}",              auth: required, response: LocalFileEmbed }
+  - { method: DELETE, path: "/api/sheets/local-files/{id}",              auth: required, response: "{deleted: bool}" }
+
+  # Document watermark (Insert → Document watermark — one per workbook)
+  - { method: GET,    path: "/api/sheets/workbooks/{workbook_id}/watermark", auth: required, response: DocumentWatermark }
+  - { method: PUT,    path: "/api/sheets/workbooks/{workbook_id}/watermark", auth: required, response: DocumentWatermark }
+  - { method: DELETE, path: "/api/sheets/workbooks/{workbook_id}/watermark", auth: required, response: "{deleted: bool}" }
+
+  # Symbol insert history (per-user; Insert → Symbol "Recently used" row)
+  - { method: GET,    path: "/api/sheets/symbol-history",   auth: required, response: "{items, total, page}" }
+  - { method: POST,   path: "/api/sheets/symbol-history",   auth: required, response: SymbolInsertHistory }
+  - { method: DELETE, path: "/api/sheets/symbol-history/{id}", auth: required, response: "{deleted: bool}" }
+
+  # Dashboards (Insert → Dashboard)
+  # NOTE: a Dashboard is 1:1 with a Sheet of kind='dashboard'. Creation
+  # endpoint takes a workbook_id and creates the sheet + dashboard pair
+  # atomically. Per-component CRUD uses the renamed dashboard-components
+  # path; the legacy /dashboard-charts/* paths are kept for backwards
+  # compat during the refactor (deprecate in next migration pass).
+  - { method: GET,    path: "/api/sheets/workbooks/{workbook_id}/dashboards", auth: required, response: "{items, total, page}" }
+  - { method: POST,   path: "/api/sheets/workbooks/{workbook_id}/dashboards", auth: required, response: Dashboard }
+  - { method: GET,    path: "/api/sheets/dashboards/{id}",                    auth: required, response: Dashboard }
+  - { method: PATCH,  path: "/api/sheets/dashboards/{id}",                    auth: required, response: Dashboard }
+  - { method: DELETE, path: "/api/sheets/dashboards/{id}",                    auth: required, response: "{deleted: bool}" }
+  - { method: GET,    path: "/api/sheets/dashboards/{id}/components",         auth: required, response: "{items, total, page}" }
+  - { method: POST,   path: "/api/sheets/dashboards/{id}/components",         auth: required, response: DashboardComponent }
+  - { method: PATCH,  path: "/api/sheets/dashboard-components/{id}",          auth: required, response: DashboardComponent }
+  - { method: DELETE, path: "/api/sheets/dashboard-components/{id}",          auth: required, response: "{deleted: bool}" }
+
+  # Slicers (PivotTable popover → Slicer)
+  - { method: GET,    path: "/api/sheets/sheets/{sheet_id}/slicers",   auth: required, response: "{items, total, page}" }
+  - { method: POST,   path: "/api/sheets/sheets/{sheet_id}/slicers",   auth: required, response: Slicer }
+  - { method: PATCH,  path: "/api/sheets/slicers/{id}",                auth: required, response: Slicer }
+  - { method: DELETE, path: "/api/sheets/slicers/{id}",                auth: required, response: "{deleted: bool}" }
+
+  # Sparklines (last icon in the chart-icons section)
+  - { method: GET,    path: "/api/sheets/sheets/{sheet_id}/sparklines", auth: required, response: "{items, total, page}" }
+  - { method: POST,   path: "/api/sheets/sheets/{sheet_id}/sparklines", auth: required, response: Sparkline }
+  - { method: PATCH,  path: "/api/sheets/sparklines/{id}",              auth: required, response: Sparkline }
+  - { method: DELETE, path: "/api/sheets/sparklines/{id}",              auth: required, response: "{deleted: bool}" }
+
+  # Conditional formats
+  - { method: GET,    path: "/api/sheets/sheets/{sheet_id}/conditional-formats", auth: required, response: "{items, total, page}" }
+  - { method: POST,   path: "/api/sheets/sheets/{sheet_id}/conditional-formats", auth: required, response: ConditionalFormatRule }
+  - { method: PATCH,  path: "/api/sheets/conditional-formats/{id}",              auth: required, response: ConditionalFormatRule }
+  - { method: DELETE, path: "/api/sheets/conditional-formats/{id}",              auth: required, response: "{deleted: bool}" }
+
+  # Data validation
+  - { method: GET,    path: "/api/sheets/sheets/{sheet_id}/data-validations", auth: required, response: "{items, total, page}" }
+  - { method: POST,   path: "/api/sheets/sheets/{sheet_id}/data-validations", auth: required, response: DataValidationRule }
+  - { method: PATCH,  path: "/api/sheets/data-validations/{id}",              auth: required, response: DataValidationRule }
+  - { method: DELETE, path: "/api/sheets/data-validations/{id}",              auth: required, response: "{deleted: bool}" }
+
+  # Filter + Sort + Find/Replace
+  - { method: GET,    path: "/api/sheets/sheets/{sheet_id}/filter-views", auth: required, response: "{items, total, page}" }
+  - { method: POST,   path: "/api/sheets/sheets/{sheet_id}/filter-views", auth: required, response: FilterView }
+  - { method: DELETE, path: "/api/sheets/filter-views/{id}",              auth: required, response: "{deleted: bool}" }
+  - { method: POST,   path: "/api/sheets/sheets/{sheet_id}/sort",         auth: required, response: "{sorted: int}" }
+  - { method: POST,   path: "/api/sheets/sheets/{sheet_id}/find",         auth: required, response: "{matches}" }
+  - { method: POST,   path: "/api/sheets/sheets/{sheet_id}/replace",      auth: required, response: "{replaced: int}" }
+
+  # Function library
+  - { method: GET,    path: "/api/sheets/functions", auth: required, response: "{categories}" }
+
+  # Shares
+  - { method: GET,    path: "/api/sheets/workbooks/{workbook_id}/shares", auth: required, response: "{items, total, page}" }
+  - { method: POST,   path: "/api/sheets/workbooks/{workbook_id}/shares", auth: required, response: ShareGrant }
+  - { method: PATCH,  path: "/api/sheets/shares/{id}",                    auth: required, response: ShareGrant }
+  - { method: DELETE, path: "/api/sheets/shares/{id}",                    auth: required, response: "{deleted: bool}" }
+
+  # Versions
+  - { method: GET,    path: "/api/sheets/workbooks/{workbook_id}/versions", auth: required, response: "{items, total, page}" }
+  - { method: POST,   path: "/api/sheets/workbooks/{workbook_id}/versions", auth: required, response: VersionSnapshot }
+  - { method: POST,   path: "/api/sheets/versions/{id}/restore",            auth: required, response: Workbook }
+
+  # Protected ranges
+  - { method: GET,    path: "/api/sheets/sheets/{sheet_id}/protected-ranges", auth: required, response: "{items, total, page}" }
+  - { method: POST,   path: "/api/sheets/sheets/{sheet_id}/protected-ranges", auth: required, response: ProtectedRange }
+  - { method: DELETE, path: "/api/sheets/protected-ranges/{id}",              auth: required, response: "{deleted: bool}" }
+
+  # Export + templates
+  - { method: POST,   path: "/api/sheets/workbooks/{workbook_id}/export", auth: required, response: ExportJob }
+  - { method: GET,    path: "/api/sheets/exports/{id}",                   auth: required, response: ExportJob }
+  - { method: GET,    path: "/api/sheets/templates",                      auth: required, response: "{items, total, page}" }
+  - { method: POST,   path: "/api/sheets/workbooks/from-template",        auth: required, response: Workbook }
+
+# ===========================================================================
+# screens
+# ===========================================================================
+screens:
+
+  Home:
+    route: /
+    regions: [Sidebar, TopBar, HeroSection, CreateFileSection, QuickAccessSection]
+    states: [loading, populated, empty]
+
+  DocsHome:
+    route: /docs
+    regions: [Sidebar, TopBar, FileTable]
+    states: [loading, populated, empty]
+
+  SlidesHome:
+    route: /slides
+    regions: [Sidebar, TopBar, FileTable]
+    states: [loading, populated, empty]
+
+  SpreadsheetEditor:
+    route: /sheets/{workbookId}
+    regions: [TopBar, RibbonTabs, RibbonBody, FormulaBar, CellGrid, StatusBar, SheetTabBar]
+    states: [loading, populated, empty, error]
+
+  ChartEditor:
+    route: /sheets/{workbookId}/chart/{chartId}
+    regions: [ChartEditorTabs, TypeAndDataPanel, ChartStylePanel, ChartPreview]
+    states: [loading, populated, error]
+
+  PrintPreview:
+    route: /sheets/{workbookId}/print
+    regions: [PreviewPane, PageSetupTabs]
+    states: [loading, populated, error]
+
+  FormatCellsDialog:
+    route: /sheets/{workbookId}#format-cells
+    regions: [DialogTabs, NumberPanel, CellPanel, TextPanel]
+    states: [default, error]
+
+  SortDialog:
+    route: /sheets/{workbookId}#sort
+    regions: [SortRows]
+    states: [default, error]
+
+  FilterDialog:
+    route: /sheets/{workbookId}#filter
+    regions: [FilterCriteriaList, FilterValueChooser]
+    states: [default, error]
+
+  FindReplaceDialog:
+    route: /sheets/{workbookId}#find-replace
+    regions: [FindField, ReplaceField, OptionsPanel, ResultsList]
+    states: [default, populated, empty]
+
+  ConditionalFormatDialog:
+    route: /sheets/{workbookId}#conditional-format
+    regions: [RulesList, RuleEditor]
+    states: [default, populated, empty, error]
+
+  DataValidationDialog:
+    route: /sheets/{workbookId}#data-validation
+    regions: [CriteriaPanel, ErrorMessagePanel]
+    states: [default, error]
+
+  InsertFunctionDialog:
+    route: /sheets/{workbookId}#fx
+    regions: [CategorySidebar, FunctionList, FunctionSignature, ArgsBuilder]
+    states: [default, populated]
+
+  PivotTableBuilder:
+    route: /sheets/{workbookId}#pivot
+    regions: [SourcePanel, FieldsPanel, AreasPanel, LayoutPanel, PivotPreview]
+    states: [default, populated, error]
+
+  ShareDialog:
+    route: /sheets/{workbookId}#share
+    regions: [InviteField, GranteeList, LinkSettingsPanel]
+    states: [default, populated, error]
+
+  VersionHistory:
+    route: /sheets/{workbookId}#versions
+    regions: [TimelinePanel, RestorePreview]
+    states: [loading, populated, empty]
+
+  # ───── Insert ribbon screens (1:1 with ap.wps.com Insert tab) ────────────
+  # The bar itself + every popover/dialog reachable from it. Screen names
+  # match the rl-builder convention used by /new-screen <Name>.
+
+  # REVISED 2026-05-26 after live capture of ap.wps.com Insert ribbon.
+  # Regions + states now match actual DOM. Many earlier guesses were wrong
+  # (Symbol is a popover not a modal; Local Files = native file picker;
+  # Comment is an inline composer; Watermark dialog is much simpler;
+  # Dashboard is a full-page editor; PivotTable popover has Slicer too).
+
+  InsertRibbon:
+    route: /sheets/{workbookId}#insert
+    regions: [PivotTableBtn, CellBtn, RowColBtn, CheckboxBtn, DropDownListBtn, PictureBtn, LinkBtn, SymbolBtn, LocalFilesBtn, CommentBtn, WatermarkBtn, DashboardBtn, ChartIcons]
+    states: [default, hover, button-active]
+    reference: docs/reference/InsertRibbon/ribbon/
+    notes: |
+      Full ribbon at 1920w fits 22 buttons. At <1900w the right-side
+      chart icons clip and a "show more" chevron at the right edge
+      reveals them. ChartIcons region holds 10 separate small buttons
+      (column, line, pie, bar, area, scatter, stock, radar, combo,
+      sparkline) each with its own subtype flyout.
+
+  PivotTablePopover:
+    # Confirmed: 2-item dropdown menu. No options for source-range / new
+    # sheet / existing sheet — clicking PivotTable directly opens the
+    # full PivotTableBuilder elsewhere. The popover only chooses between
+    # creating a PivotTable or a Slicer.
+    route: /sheets/{workbookId}#insert/pivot-table
+    regions: [PivotTableItem, SlicerItem]
+    states: [default, hover]
+    reference: docs/reference/InsertRibbon/pivottable/
+
+  CellInsertMenu:
+    route: /sheets/{workbookId}#insert/cell
+    regions: [InsertShiftRightItem, InsertShiftDownItem, InsertEntireRowItem, InsertEntireColumnItem, DeleteShiftLeftItem, DeleteShiftUpItem, DeleteEntireRowItem, DeleteEntireColumnItem]
+    states: [default, hover]
+    reference: docs/reference/InsertRibbon/cell/
+
+  RowColMenu:
+    route: /sheets/{workbookId}#insert/row-col
+    regions: [InsertRowsAboveItem, InsertRowsBelowItem, InsertColumnsLeftItem, InsertColumnsRightItem, DeleteRowsItem, DeleteColumnsItem, RowHeightItem, ColumnWidthItem, AutoFitRowItem, AutoFitColumnItem, HideRowsItem, HideColumnsItem, UnhideItem]
+    states: [default, hover]
+    reference: docs/reference/InsertRibbon/rowcol/
+
+  CheckboxStyleMenu:
+    route: /sheets/{workbookId}#insert/checkbox
+    regions: [DefaultStyleItem, SquareStyleItem, CircleStyleItem]
+    states: [default, hover, selected]
+    reference: docs/reference/InsertRibbon/checkbox/
+
+  DropDownListDialog:
+    route: /sheets/{workbookId}#insert/drop-down-list
+    regions: [SourceTypeRadio, ManualListField, RangeField, AllowBlankToggle, IgnoreCaseToggle, InputMessagePanel, ErrorPanel, ConfirmRow]
+    states: [default, populated, error]
+    reference: docs/reference/InsertRibbon/ddl/
+
+  PicturePopover:
+    # Confirmed: 3-item dropdown menu — NOT source choices (From Local /
+    # From URL / Icon Library) as originally guessed. Items are about
+    # PLACEMENT of an already-selected picture relative to the grid.
+    route: /sheets/{workbookId}#insert/picture
+    regions: [PlaceOverCellsItem, PlaceInCellItem, PastePictureItem]
+    states: [default, hover]
+    reference: docs/reference/InsertRibbon/picture/
+
+  LinkDialog:
+    # Confirmed: simple 3-field modal. No tabs. Type is a single select
+    # with 5 options: Link / Cell / Worksheet / Defined Name /
+    # AirScript Script.
+    route: /sheets/{workbookId}#insert/link
+    regions: [TextField, TypeSelect, LinkValueField, OkRow]
+    states: [default, populated, error]
+    reference: docs/reference/InsertRibbon/link/
+
+  SymbolPopover:
+    # REVISED: in WPS web this is a popover GRID (not a full modal
+    # like in MS Office). Two sections only: "Frequently Used" (~15
+    # symbols) and "Other Symbols" (~28 symbols in a fixed grid).
+    # No font dropdown, no subset dropdown, no preview panel, no OK
+    # button — clicking a symbol inserts it immediately.
+    route: /sheets/{workbookId}#insert/symbol
+    regions: [FrequentlyUsedRow, OtherSymbolsGrid]
+    states: [default, populated]
+    reference: docs/reference/InsertRibbon/symbol/
+
+  # LocalFilesDialog REMOVED — WPS uses the native OS file chooser, not
+  # a custom dialog. See docs/reference/InsertRibbon/localfiles/
+  # capture.json. The clone wires the button to <input type="file" />
+  # directly; no Next.js page/modal needed.
+
+  CommentComposer:
+    # RENAMED from CommentSidebar — actual UI is an inline composer
+    # popup anchored to the active cell, NOT a right-rail sidebar.
+    # Has: cell-ref label, author avatar+name, textarea (1000-word
+    # cap, ⌃Enter wraps), @-mention button, image-attach button,
+    # Cancel + Comment buttons.
+    route: /sheets/{workbookId}#insert/comment
+    regions: [CellRefLabel, AuthorRow, TextArea, MentionButton, ImageAttachButton, CancelButton, SubmitButton]
+    states: [empty, typing, has-content, posting]
+    reference: docs/reference/InsertRibbon/comment/
+
+  WatermarkDialog:
+    # REVISED: Set Watermark dialog has ONE text input + transparency
+    # slider + a few toggles. No font controls, no image/text-mode
+    # tabs, no layout panel, no rotation, no preview-positioning.
+    # Just the bare minimum.
+    route: /sheets/{workbookId}#insert/watermark
+    regions: [TextWatermarkToggle, TextInput, RetainedAfterSaveToggle, VisitorWatermarkToggle, PreviewArea, TransparencySlider, HideFromSelfToggle, OkRow]
+    states: [default, text-on, visitor-on, both-on, error]
+    reference: docs/reference/InsertRibbon/watermark/
+
+  DashboardComposerView:
+    # REVISED from DashboardLauncher — clicking Dashboard creates a
+    # NEW sheet of kind='dashboard' and opens its full-page composer.
+    # Not a launcher dropdown. The composer has a top toolbar
+    # (Add component, Title, Theme, Full Screen Display, Export) and
+    # an empty-state center with 7 component type cards.
+    route: /sheets/{workbookId}#insert/dashboard
+    regions: [TopToolbar, AddComponentButton, TitleButton, ThemeButton, FullScreenDisplayButton, ExportButton, EmptyStateCenter, ComponentTypeCards]
+    states: [empty, populated]
+    reference: docs/reference/InsertRibbon/dashboard/
+    notes: |
+      ComponentTypeCards shows the 7 types: Bar Chart, Line Chart,
+      Bar Graph, Pie Chart, Composite Chart, Statistical Number, Text.
+
+  ChartInsertFlyout:
+    # Confirmed: vertical column of subtype thumbnails, no text labels.
+    # 10 families × 3-6 subtypes each (~38 subtypes total). Family is a
+    # URL hash param; subtype list is fixed per family.
+    route: /sheets/{workbookId}#insert/chart/{family}
+    regions: [SubtypeThumbnailColumn]
+    states: [default, hover]
+    reference: docs/reference/InsertRibbon/charts/
+    notes: |
+      Family ∈ {column, line, pie, bar, area, scatter, stock, radar,
+      combination, sparkline}. Subtype heights from captured rects:
+      column=3, line=6, pie=4, bar=3, area=3, scatter=6, stock=4,
+      radar=3, combination=3, sparkline=3. Total 38 subtypes.
+
+# ===========================================================================
+# components
+# ===========================================================================
+components:
+
+  # ─── Launcher chrome
+  Sidebar:           { source: new build, states: [default, hover, selected] }
+  TopBar:            { source: new build, states: [default, hover] }
+  HeroSection:       { source: new build, states: [default] }
+  CreateFileSection: { source: new build, states: [default, hover] }
+  QuickAccessSection: { source: new build, states: [loading, populated, empty] }
+  FileTable:         { source: new build, states: [loading, populated, empty] }
+
+  # ─── Sheets editor — top chrome
+  AppChromeSheets: { source: new build, states: [default] }
+  HamburgerMenu:   { source: new build, states: [default, hover] }
+  RibbonTabs:      { source: new build, states: [default, selected, hover] }
+  RibbonBody:      { source: new build, states: [default] }
+  HomeRibbon:      { source: new build, states: [default] }
+  InsertRibbon:    { source: new build, states: [default] }
+  DataRibbon:      { source: new build, states: [default] }
+  FormulasRibbon:  { source: new build, states: [default] }
+  CollaborationRibbon: { source: new build, states: [default] }
+  ViewRibbon:      { source: new build, states: [default] }
+  EfficiencyRibbon: { source: new build, states: [default] }
+  RibbonButton:    { source: new build, states: [default, hover, selected] }
+  RibbonDropdown:  { source: new build, states: [default, hover, selected] }
+  FontFamilyDropdown: { source: new build, states: [default, populated] }
+  FontSizeDropdown:   { source: new build, states: [default, populated] }
+  FillColorPicker:    { source: new build, states: [default] }
+  TextColorPicker:    { source: new build, states: [default] }
+  BorderPicker:       { source: new build, states: [default] }
+  AlignmentPicker:    { source: new build, states: [default, selected] }
+  ChartTypePicker:    { source: new build, states: [default, hover] }
+  ChartFamilyFlyout:  { source: new build, states: [default, hover, selected] }
+  ShapePicker:        { source: new build, states: [default, hover] }
+  ShapeRenderer:      { source: new build, states: [default, selected, hover] }
+  ShapeResizeHandles: { source: new build, states: [default, dragging] }
+
+  # ─── Formula bar
+  FormulaBar:    { source: new build, states: [default, populated] }
+  NameBox:       { source: new build, states: [default, populated] }
+  FxButton:      { source: new build, states: [default, hover] }
+  FormulaEntry:  { source: new build, states: [default, populated] }
+
+  # ─── Cell grid
+  CellGrid:              { source: new build, states: [loading, populated, empty] }
+  ColumnHeader:          { source: new build, states: [default, hover, selected, dragging] }
+  RowHeader:             { source: new build, states: [default, hover, selected, dragging] }
+  Cell:                  { source: new build, states: [default, hover, selected] }
+  CellSelectionOverlay:  { source: new build, states: [default] }
+  FillHandle:            { source: new build, states: [default, dragging] }
+
+  # ─── Status + sheet tabs
+  StatusBar:        { source: new build, states: [default] }
+  ViewModeToggle:   { source: new build, states: [default, selected] }
+  ZoomSlider:       { source: new build, states: [default] }
+  SheetTabBar:      { source: new build, states: [default, dragging] }
+  SheetTabItem:     { source: new build, states: [default, hover, selected] }
+  AddSheetButton:   { source: new build, states: [default, hover] }
+
+  # ─── Dialogs
+  ContextMenu:                    { source: new build, states: [default, hover] }
+  FormatCellsDialogContent:       { source: new build, states: [default, error] }
+  NumberFormatPanel:              { source: new build, states: [default] }
+  CellFormatPanel:                { source: new build, states: [default] }
+  TextFormatPanel:                { source: new build, states: [default] }
+  SortDialogContent:              { source: new build, states: [default, error] }
+  FilterDropdownChooser:          { source: new build, states: [default, populated, empty] }
+  FindReplaceDialogContent:       { source: new build, states: [default, populated, empty] }
+  ConditionalFormatRulesManager:  { source: new build, states: [default, populated, empty, error] }
+  DataValidationDialogContent:    { source: new build, states: [default, error] }
+  InsertFunctionDialogContent:    { source: new build, states: [default, populated] }
+  PivotBuilderPanel:              { source: new build, states: [default, populated, error] }
+  ShareDialogContent:             { source: new build, states: [default, populated, error] }
+  VersionHistoryPanel:            { source: new build, states: [loading, populated, empty] }
+  PrintPreviewPanel:              { source: new build, states: [loading, populated] }
+  PageSetupTabs:                  { source: new build, states: [default] }
+  CommentThreadPanel:             { source: new build, states: [default, populated] }
+
+# ===========================================================================
+# tokens — sampled from reference screenshots
+# ===========================================================================
+tokens:
+  color:
+    bg-page: "#F4F6FA"
+    bg-sidebar: "#F7F8FA"
+    bg-card: "#FFFFFF"
+    bg-ribbon: "#FAFBFC"
+    bg-grid: "#FFFFFF"
+    bg-grid-header: "#F5F6F7"
+    border: "#EBEEF2"
+    border-grid: "#D8DBE0"
+    border-grid-active: "#1AB17C"
+    text-primary: "#1F2329"
+    text-secondary: "#646A73"
+    text-muted: "#8F959E"
+    link-blue: "#2D7BFF"
+    active-bg: "#E8F0FE"
+    selected-cell: "#E8F2EC"
+    selection-outline: "#1AB17C"
+    brand-red: "#EE352F"
+    docs-blue: "#2C7AFF"
+    sheets-green: "#1AB17C"
+    slides-orange: "#F76B1C"
+    avatar-purple: "#9180C1"
+    error: "#F53F3F"
+    warning: "#FF7D00"
+    success: "#00B42A"
+  spacing:
+    sidebar-width: "60px"
+    topbar-height: "56px"
+    ribbon-height: "92px"
+    formula-bar-height: "28px"
+    status-bar-height: "26px"
+    sheet-tab-height: "32px"
+    page-pad-x: "24px"
+    cell-default-width: "70px"
+    cell-default-height: "20px"
+    row-header-width: "40px"
+    col-header-height: "17px"
+  typography:
+    font-family: "Manrope, Poppins, 'Noto Sans', 'Segoe UI', Avenir, Helvetica, Arial, sans-serif"
+    font-family-mono: "'JetBrains Mono', 'Fira Code', Menlo, Consolas, monospace"
+    font-size-cell: "11px"
+    font-size-ribbon: "12px"
+    font-size-dialog: "13px"

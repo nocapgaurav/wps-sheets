@@ -1,0 +1,33 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e4]:
+      - generic "WPS 365" [ref=e7]
+      - generic [ref=e10]:
+        - img [ref=e11]
+        - textbox "Search for files or folders" [ref=e13]
+      - generic [ref=e14]:
+        - img [ref=e16] [cursor=pointer]
+        - img [ref=e21] [cursor=pointer]
+    - generic [ref=e22]:
+      - generic [ref=e25]:
+        - generic "Home" [ref=e27] [cursor=pointer]:
+          - img [ref=e28]
+          - generic [ref=e30]: Home
+        - generic "Drive" [ref=e32] [cursor=pointer]:
+          - img [ref=e33]
+          - generic [ref=e35]: Drive
+        - generic "Apps" [ref=e37] [cursor=pointer]:
+          - img [ref=e38]
+          - generic [ref=e40]: Apps
+        - generic "Docs" [ref=e44] [cursor=pointer]:
+          - img [ref=e45]
+          - generic [ref=e47]: Docs
+        - generic "Slides" [ref=e49] [cursor=pointer]:
+          - img [ref=e50]
+          - generic [ref=e52]: Slides
+      - generic [ref=e56]:
+        - iframe
+  - img:
+    - generic:
+      - generic: PDF
+  - img [ref=e58]

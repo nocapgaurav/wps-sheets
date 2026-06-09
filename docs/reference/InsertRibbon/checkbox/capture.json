@@ -1,0 +1,23 @@
+{
+  "buttonRect": {
+    "x": 469.1953125,
+    "y": 47,
+    "width": 14,
+    "height": 28,
+    "top": 47,
+    "right": 483.1953125,
+    "bottom": 75,
+    "left": 469.1953125
+  },
+  "popups": [
+    {
+      "cls": "ks-menu ks-component-panel component-dropdown-popup kd-popup-panel",
+      "x": 377,
+      "y": 79,
+      "w": 150,
+      "h": 82
+    }
+  ],
+  "bestHtml": "<div data-fullviewport=\"true\" data-keep-edit=\"true\" class=\"ks-menu ks-component-panel component-dropdown-popup kd-popup-panel\" tabindex=\"0\" data-level=\"1\" style=\"left:376.921875px;top:79px\"><div class=\"ks-menu-content\"><div class=\"ks-component-panel-content\"><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><span class=\"item-ellipse-text\">Set Checkbox</span></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><span class=\"item-ellipse-text\">Clear Checkbox</span></div></div></div></div></div></div>",
+  "bestText": "Set CheckboxClear Checkbox"
+}

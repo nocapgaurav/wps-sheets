@@ -1,0 +1,1 @@
+{ "name": "PivotTableDialog.with-fields", "kind": "screen", "parent_state": "PivotTableDialog.configured", "depth_from_root": 5, "captured_at": "2026-05-25T13:12:30Z", "via": "check Month + Revenue field checkboxes → fields auto-drop into Row + Value zones, pivot table populates in worksheet" }

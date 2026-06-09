@@ -1,0 +1,10 @@
+{
+  "name": "SlidesHome",
+  "kind": "screen",
+  "route": "https://docs.wps.com/launch/slide",
+  "depth": 1,
+  "states": ["populated"],
+  "components": ["LeftSidebar", "TopBar", "CreateFileCard", "FileList"],
+  "manual_name": false,
+  "source": "screens/SlidesHome"
+}

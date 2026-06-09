@@ -1,0 +1,1 @@
+{ "name": "PivotTableDialog.variations.row-filter-dropdown", "kind": "dropdown", "parent_state": "PivotTableDialog.configured", "depth_from_root": 5, "captured_at": "2026-05-25T13:37:00Z", "via": "click filter T icon next to Month row header on pivot table" }

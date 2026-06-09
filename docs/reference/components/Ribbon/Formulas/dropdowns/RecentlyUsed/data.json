@@ -1,0 +1,10 @@
+{
+  "name": "Recently Used",
+  "menuClass": "ks-menu ks-component-panel cmb-func-list component-dropdown-popup kd-popup-panel",
+  "menuRect": {
+    "top": 79,
+    "left": 46,
+    "w": 150,
+    "h": 303
+  }
+}

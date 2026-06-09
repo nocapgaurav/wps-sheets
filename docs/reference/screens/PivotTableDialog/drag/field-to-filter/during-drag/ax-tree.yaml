@@ -1,0 +1,603 @@
+- generic [active]:
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - button:
+                - generic:
+                  - img
+            - generic:
+              - generic:
+                - button:
+                  - generic:
+                    - img
+            - generic:
+              - generic:
+                - button:
+                  - generic:
+                    - img
+            - generic:
+              - generic:
+                - generic:
+                  - generic: Workbook(3)
+                - generic:
+                  - button:
+                    - generic:
+                      - generic:
+                        - img
+                - generic:
+                  - generic:
+                    - button:
+                      - generic:
+                        - img
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - button "Home":
+                        - generic: Home
+                      - button "Insert":
+                        - generic: Insert
+                      - button "Data":
+                        - generic: Data
+                      - button "Formulas":
+                        - generic: Formulas
+                      - button "Collaboration":
+                        - generic: Collaboration
+                      - button "View":
+                        - generic: View
+                      - button "Efficiency":
+                        - generic: Efficiency
+                - button [disabled]:
+                  - generic:
+                    - img
+                - button:
+                  - generic:
+                    - img
+          - generic:
+            - generic:
+              - button
+            - generic:
+              - generic:
+                - generic:
+                  - button "Share":
+                    - generic:
+                      - img
+                    - generic: Share
+            - generic:
+              - generic:
+                - generic:
+                  - button "Edit Mode":
+                    - generic:
+                      - generic:
+                        - img
+                    - generic: Edit Mode
+                    - generic:
+                      - img
+            - generic:
+              - generic:
+                - generic:
+                  - img
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - generic: Workbook(3)
+              - generic:
+                - button:
+                  - generic:
+                    - generic:
+                      - img
+              - generic:
+                - generic:
+                  - button:
+                    - generic:
+                      - img
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button "Recently Used":
+                          - generic:
+                            - img
+                          - generic: Recently Used
+                          - generic:
+                            - img
+                    - generic:
+                      - generic:
+                        - button "Financial":
+                          - generic:
+                            - img
+                          - generic: Financial
+                          - generic:
+                            - img
+                    - generic:
+                      - generic:
+                        - button "Logical":
+                          - generic:
+                            - img
+                          - generic: Logical
+                          - generic:
+                            - img
+                    - generic:
+                      - generic:
+                        - button "Text":
+                          - generic:
+                            - img
+                          - generic: Text
+                          - generic:
+                            - img
+                    - generic:
+                      - generic:
+                        - button "Date & Time":
+                          - generic:
+                            - img
+                          - generic: Date & Time
+                          - generic:
+                            - img
+                    - generic:
+                      - generic:
+                        - button "Lookup & Reference":
+                          - generic:
+                            - img
+                          - generic: Lookup & Reference
+                          - generic:
+                            - img
+                    - generic:
+                      - generic:
+                        - button "Math & Trig":
+                          - generic:
+                            - img
+                          - generic: Math & Trig
+                          - generic:
+                            - img
+                    - generic:
+                      - generic:
+                        - button "Statistical":
+                          - generic:
+                            - img
+                          - generic: Statistical
+                          - generic:
+                            - img
+                    - generic:
+                      - generic:
+                        - button "Engineering":
+                          - generic:
+                            - img
+                          - generic: Engineering
+                          - generic:
+                            - img
+                    - generic:
+                      - generic:
+                        - button "Information":
+                          - generic:
+                            - img
+                          - generic: Information
+                          - generic:
+                            - img
+                    - generic:
+                      - generic:
+                        - button "Database":
+                          - generic:
+                            - img
+                          - generic: Database
+                          - generic:
+                            - img
+                    - generic:
+                      - generic:
+                        - button "Name Manager":
+                          - generic:
+                            - img
+                          - generic: Name Manager
+                    - generic:
+                      - generic:
+                        - button "Recalculate":
+                          - generic:
+                            - img
+                          - generic: Recalculate
+                    - generic:
+                      - generic:
+                        - button "Calculation Options":
+                          - generic:
+                            - img
+                          - generic: Calculation Options
+                    - generic:
+                      - generic:
+                        - button "Cross-Table Reference":
+                          - generic:
+                            - img
+                          - generic: Cross-Table Reference
+                          - generic:
+                            - img
+                    - generic:
+                      - generic:
+                        - button "Locate Referenced Cell":
+                          - generic:
+                            - img
+                          - generic: Locate Referenced Cell
+              - button [disabled]:
+                - generic:
+                  - img
+              - button:
+                - generic:
+                  - img
+              - generic:
+                - button:
+                  - generic:
+                    - img
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - textbox: B5
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - button:
+                          - generic:
+                            - img
+                      - generic:
+                        - button:
+                          - generic:
+                            - img
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - button:
+                            - generic:
+                              - img
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - textbox
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - textbox
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - button
+                      - generic:
+                        - generic:
+                          - button
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - button
+                      - generic:
+                        - generic:
+                          - button
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic: PivotTable1
+                    - generic:
+                      - button:
+                        - generic:
+                          - img
+                - generic:
+                  - button:
+                    - generic:
+                      - img
+              - generic:
+                - tablist:
+                  - generic:
+                    - generic:
+                      - tab "Fields"
+                      - tab "Display"
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic: Data Source
+                            - generic:
+                              - generic:
+                                - button "Data refreshed":
+                                  - generic:
+                                    - img
+                                  - generic: Data refreshed
+                          - generic:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - textbox: Sheet1!$A$1:$E$7
+                                    - generic:
+                                      - generic:
+                                        - button:
+                                          - generic:
+                                            - img
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic: PivotTable Settings
+                              - generic:
+                                - button "Calculated Field":
+                                  - generic:
+                                    - img
+                                  - generic: Calculated Field
+                            - generic: Drag and drop or select fields to the areas
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - generic:
+                                          - generic:
+                                            - img
+                                        - textbox "Search fields"
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - generic:
+                                          - generic:
+                                            - img
+                                          - generic:
+                                            - generic:
+                                              - generic:
+                                                - checkbox [checked]
+                                              - generic:
+                                                - generic: Month
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - generic:
+                                          - generic:
+                                            - img
+                                          - generic:
+                                            - generic:
+                                              - generic:
+                                                - checkbox [checked]
+                                              - generic:
+                                                - generic: Revenue
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - generic:
+                                          - generic:
+                                            - img
+                                          - generic:
+                                            - generic:
+                                              - generic:
+                                                - checkbox
+                                              - generic:
+                                                - generic: Growth
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - generic:
+                                          - generic:
+                                            - img
+                                          - generic:
+                                            - generic:
+                                              - generic:
+                                                - checkbox
+                                              - generic:
+                                                - generic: Date
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - generic:
+                                          - generic:
+                                            - img
+                                          - generic:
+                                            - generic:
+                                              - generic:
+                                                - checkbox
+                                              - generic:
+                                                - generic: Status
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - img
+                                      - text: Filter
+                                    - generic:
+                                      - button:
+                                        - generic:
+                                          - img
+                                  - generic:
+                                    - generic:
+                                      - img
+                                      - generic: Filter data according to fields
+                                - generic:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - img
+                                      - text: Column
+                                    - generic:
+                                      - button:
+                                        - generic:
+                                          - img
+                                  - generic:
+                                    - generic:
+                                      - img
+                                      - generic: Fill fields in as columns
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - img
+                                      - text: Row
+                                    - generic:
+                                      - button:
+                                        - generic:
+                                          - img
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - generic:
+                                          - generic:
+                                            - generic:
+                                              - generic:
+                                                - img
+                                              - generic:
+                                                - generic:
+                                                  - generic: Month
+                                                - generic:
+                                                  - button:
+                                                    - generic:
+                                                      - img
+                                - generic:
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - img
+                                      - text: Value
+                                    - generic:
+                                      - button:
+                                        - generic:
+                                          - img
+                                  - generic:
+                                    - generic:
+                                      - generic:
+                                        - generic:
+                                          - generic:
+                                            - generic:
+                                              - generic:
+                                                - img
+                                              - generic:
+                                                - generic:
+                                                  - generic: Sum of Revenue
+                                                - generic:
+                                                  - button:
+                                                    - generic:
+                                                      - img
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - button:
+                    - generic:
+                      - img
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - option "Sheet4":
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - img
+                                    - img
+                                  - generic: Sheet4
+                          - generic:
+                            - option "Sheet1":
+                              - generic:
+                                - generic:
+                                  - generic: Sheet1
+                          - generic:
+                            - option "Dashboard":
+                              - generic:
+                                - generic:
+                                  - generic: Dashboard
+                          - generic:
+                            - option "Dashboard (2)":
+                              - generic:
+                                - generic:
+                                  - generic: Dashboard (2)
+              - generic:
+                - generic:
+                  - button:
+                    - generic:
+                      - img
+            - generic:
+              - generic:
+                - generic: 1,380.75
+              - generic:
+                - button:
+                  - generic:
+                    - img
+          - generic:
+            - generic:
+              - generic:
+                - button:
+                  - generic:
+                    - img
+            - generic:
+              - generic:
+                - button:
+                  - generic:
+                    - img
+              - generic:
+                - generic:
+                  - button "100%":
+                    - generic:
+                      - generic: 100%
+              - generic:
+                - button:
+                  - generic:
+                    - img
+            - combobox:
+              - generic:
+                - generic:
+                  - button:
+                    - generic:
+                      - img
+                - generic:
+                  - button:
+                    - generic:
+                      - img
+            - generic:
+              - button:
+                - generic:
+                  - img
+            - generic:
+              - generic:
+                - button:
+                  - generic:
+                    - img
+            - generic:
+              - generic:
+                - button:
+                  - generic:
+                    - img
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - img
+        - generic:
+          - generic:
+            - generic:
+              - checkbox
+            - generic:
+              - generic: Growth

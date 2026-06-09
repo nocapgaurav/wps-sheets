@@ -1,0 +1,12 @@
+{
+  "name": "CellContextMenu",
+  "kind": "context-menu",
+  "route": null,
+  "depth": 2,
+  "parent": "SpreadsheetWithData",
+  "trigger": "right-click on cell",
+  "states": ["idle"],
+  "components": [],
+  "manual_name": false,
+  "source": "_raw/v1/screens/CellContextMenu"
+}

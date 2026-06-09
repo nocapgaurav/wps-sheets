@@ -1,0 +1,26 @@
+{
+  "kind": "dropdown",
+  "parent_state": "Ribbon.Formulas",
+  "name": "DateAndTime",
+  "label": "Date & Time",
+  "trigger": {
+    "type": "ribbon-button",
+    "selector": "button.kd-button.kd-button-dropdown",
+    "match_by_label": "Date & Time"
+  },
+  "menu": {
+    "class": "ks-menu ks-component-panel cmb-func-list component-dropdown-popup kd-popup-panel",
+    "rect": {
+      "top": 79,
+      "left": 467.28125,
+      "w": 159.796875,
+      "h": 874
+    }
+  },
+  "source_url": "https://ap.wps.com/l/cbCaebBtGWJ06KhH",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "captured_at": "2026-05-25"
+}

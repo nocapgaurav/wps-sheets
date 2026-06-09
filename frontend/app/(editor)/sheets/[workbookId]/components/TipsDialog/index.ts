@@ -1,0 +1,1 @@
+export { TipsDialog } from "./TipsDialog";

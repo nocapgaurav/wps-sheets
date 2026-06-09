@@ -1,0 +1,231 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - button [ref=e8] [cursor=pointer]:
+            - img [ref=e10]
+          - button [ref=e15] [cursor=pointer]:
+            - img [ref=e17]
+          - button [ref=e23] [cursor=pointer]:
+            - img [ref=e25]
+          - generic [ref=e28]:
+            - generic [ref=e30]: Workbook(3)
+            - button [ref=e32] [cursor=pointer]:
+              - img [ref=e35]
+            - button [ref=e40] [cursor=pointer]:
+              - img [ref=e42]
+        - generic [ref=e75]:
+          - button [ref=e77] [cursor=pointer]
+          - button "Share" [ref=e83] [cursor=pointer]:
+            - img [ref=e85]
+            - generic [ref=e90]: Share
+          - button "Edit Mode" [ref=e94] [cursor=pointer]:
+            - img [ref=e97]
+            - generic [ref=e101]: Edit Mode
+            - img [ref=e103]
+          - generic [ref=e107]:
+            - generic:
+              - img
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - generic: Workbook(3)
+            - generic:
+              - button:
+                - generic:
+                  - generic:
+                    - img
+            - generic:
+              - generic:
+                - button:
+                  - generic:
+                    - img
+    - generic [ref=e108]:
+      - generic [ref=e4353]:
+        - generic [ref=e4357]:
+          - generic [ref=e4363]:
+            - button "Add component" [ref=e4365] [cursor=pointer]:
+              - img [ref=e4367]
+              - generic [ref=e4370]: Add component
+            - button "Title" [ref=e4373] [cursor=pointer]:
+              - img [ref=e4375]
+              - generic [ref=e4378]: Title
+            - button "Theme" [ref=e4380] [cursor=pointer]:
+              - img [ref=e4382]
+              - generic [ref=e4385]: Theme
+            - button "Full Screen Display" [ref=e4389] [cursor=pointer]:
+              - img [ref=e4391]
+              - generic [ref=e4400]: Full Screen Display
+          - button "Export dashboard" [ref=e4403] [cursor=pointer]:
+            - img [ref=e4405]
+            - generic [ref=e4411]: Export dashboard
+        - generic [ref=e4479] [cursor=pointer]: Unnamed chart
+      - generic [ref=e611]:
+        - generic [ref=e613]:
+          - button [ref=e616] [cursor=pointer]:
+            - img [ref=e618]
+          - generic [ref=e628]:
+            - option "Sheet1" [ref=e630] [cursor=pointer]:
+              - generic [ref=e634]: Sheet1
+            - option "Dashboard" [ref=e3196] [cursor=pointer]:
+              - generic [ref=e3200]: Dashboard
+            - option "Dashboard (2)" [ref=e4453] [cursor=pointer]:
+              - generic [ref=e4456]:
+                - generic:
+                  - img
+                  - img
+                - generic [ref=e4457]: Dashboard (2)
+          - button [ref=e638] [cursor=pointer]:
+            - img [ref=e640]
+        - button [ref=e4460] [cursor=pointer]:
+          - img [ref=e4462]
+  - generic [ref=e4488]:
+    - generic [ref=e4489]:
+      - generic [ref=e4491]:
+        - button [ref=e4494] [cursor=pointer]:
+          - img [ref=e4496]
+          - img [ref=e4500]
+        - generic [ref=e4505] [cursor=pointer]: Unnamed chart
+      - generic [ref=e4506]:
+        - generic [ref=e4514]:
+          - tablist [ref=e4515]:
+            - generic [ref=e4517]:
+              - tab "Type and data" [ref=e4518] [cursor=pointer]
+              - tab "Chart style" [ref=e4519] [cursor=pointer]
+          - generic [ref=e4524]:
+            - generic [ref=e4525]:
+              - generic [ref=e4527] [cursor=pointer]:
+                - img [ref=e4530]
+                - generic [ref=e4533]: Chart Type
+              - button "Bar Chart" [active] [ref=e4538] [cursor=pointer]:
+                - img [ref=e4540]
+                - generic [ref=e4543]: Bar Chart
+                - img [ref=e4545]
+            - generic [ref=e4548]:
+              - generic [ref=e4550] [cursor=pointer]:
+                - img [ref=e4553]
+                - generic [ref=e4556]: Data source
+              - generic [ref=e4559]:
+                - button "Sheet1" [ref=e4561] [cursor=pointer]:
+                  - generic [ref=e4562]: Sheet1
+                  - img [ref=e4564]
+                - generic [ref=e4567]:
+                  - generic [ref=e4568]: Sheet1!$A$1:$E$7
+                  - button "Modify range" [ref=e4570] [cursor=pointer]:
+                    - generic [ref=e4571]: Modify range
+            - generic [ref=e4572]:
+              - generic [ref=e4573]:
+                - generic [ref=e4575] [cursor=pointer]:
+                  - img [ref=e4578]
+                  - generic [ref=e4581]: Chart Configuration
+                - generic [ref=e4582]:
+                  - generic [ref=e4583]:
+                    - generic [ref=e4584]: Horizontal Axis (Category)
+                    - button "Month" [ref=e4587] [cursor=pointer]:
+                      - img [ref=e4589]
+                      - generic [ref=e4592]: Month
+                      - img [ref=e4594]
+                    - checkbox "Summarize the same categories" [checked] [ref=e4598] [cursor=pointer]:
+                      - generic [ref=e4601]: Summarize the same categories
+                  - generic [ref=e4602]:
+                    - generic [ref=e4603]: Vertical Axis (Series)
+                    - generic [ref=e4604]:
+                      - button "Total number of records" [ref=e4606] [cursor=pointer]:
+                        - generic [ref=e4607]: Total number of records
+                      - button "Statistical specified field" [ref=e4609] [cursor=pointer]:
+                        - generic [ref=e4610]: Statistical specified field
+                    - generic [ref=e4611]:
+                      - generic [ref=e4612]: Specified fields
+                      - button "Sum" [ref=e4614] [cursor=pointer]:
+                        - generic [ref=e4615]: Sum
+                        - img [ref=e4617]
+                    - generic [ref=e4622]:
+                      - option "Revenue Sum" [ref=e4624] [cursor=pointer]:
+                        - generic [ref=e4626]:
+                          - generic [ref=e4627]:
+                            - button "Revenue" [ref=e4629]:
+                              - img [ref=e4631]
+                              - generic [ref=e4636]: Revenue
+                            - button "Sum" [ref=e4638]:
+                              - generic [ref=e4639]: Sum
+                              - img [ref=e4641]
+                          - button [ref=e4645]:
+                            - img [ref=e4647]
+                      - option "Growth Sum" [ref=e4651] [cursor=pointer]:
+                        - generic [ref=e4653]:
+                          - generic [ref=e4654]:
+                            - button "Growth" [ref=e4656]:
+                              - img [ref=e4658]
+                              - generic [ref=e4663]: Growth
+                            - button "Sum" [ref=e4665]:
+                              - generic [ref=e4666]: Sum
+                              - img [ref=e4668]
+                          - button [ref=e4672]:
+                            - img [ref=e4674]
+                    - button "Add Series" [ref=e4678] [cursor=pointer]:
+                      - img [ref=e4680]
+                      - generic [ref=e4683]: Add Series
+              - button "Switch rows and columns" [ref=e4685] [cursor=pointer]:
+                - img [ref=e4687]
+                - generic [ref=e4691]: Switch rows and columns
+            - generic [ref=e4692]:
+              - generic [ref=e4694] [cursor=pointer]:
+                - img [ref=e4697]
+                - generic [ref=e4700]: Sort
+              - generic [ref=e4701]:
+                - generic [ref=e4702]:
+                  - generic [ref=e4703]: Sort by
+                  - generic [ref=e4704]:
+                    - button "Default Order" [ref=e4706] [cursor=pointer]:
+                      - generic [ref=e4707]: Default Order
+                    - button "Horizontal axis" [ref=e4709] [cursor=pointer]:
+                      - generic [ref=e4710]: Horizontal axis
+                - generic [ref=e4711]:
+                  - generic [ref=e4712]: Sort order
+                  - generic [ref=e4713]:
+                    - button "Ascending" [ref=e4715] [cursor=pointer]:
+                      - generic [ref=e4716]: Ascending
+                    - button "Descending" [ref=e4718] [cursor=pointer]:
+                      - generic [ref=e4719]: Descending
+            - generic [ref=e4720]:
+              - generic [ref=e4722] [cursor=pointer]:
+                - img [ref=e4725]
+                - generic [ref=e4728]: More Settings
+              - generic [ref=e4732]:
+                - checkbox "Show data in hidden rows and columns" [ref=e4734] [cursor=pointer]:
+                  - generic [ref=e4737]: Show data in hidden rows and columns
+                - button [ref=e4739] [cursor=pointer]:
+                  - img [ref=e4741]
+        - button "OK" [ref=e4748] [cursor=pointer]:
+          - generic [ref=e4749]: OK
+    - button [ref=e4750] [cursor=pointer]:
+      - img [ref=e4752]
+  - generic [ref=e4758]:
+    - generic [ref=e4759]:
+      - generic [ref=e4760]: Bar Chart
+      - generic [ref=e4761]:
+        - button [ref=e4763] [cursor=pointer]
+        - button [ref=e4766] [cursor=pointer]
+        - button [ref=e4769] [cursor=pointer]
+    - generic [ref=e4771]:
+      - generic [ref=e4772]: Line Chart
+      - generic [ref=e4773]:
+        - button [ref=e4775] [cursor=pointer]
+        - button [ref=e4778] [cursor=pointer]
+        - button [ref=e4781] [cursor=pointer]
+    - generic [ref=e4783]:
+      - generic [ref=e4784]: Bar Chart
+      - generic [ref=e4785]:
+        - button [ref=e4787] [cursor=pointer]
+        - button [ref=e4790] [cursor=pointer]
+        - button [ref=e4793] [cursor=pointer]
+    - generic [ref=e4795]:
+      - generic [ref=e4796]: Pie Chart
+      - generic [ref=e4797]:
+        - button [ref=e4799] [cursor=pointer]
+        - button [ref=e4802] [cursor=pointer]
+    - generic [ref=e4804]:
+      - generic [ref=e4805]: Combo
+      - button [ref=e4808] [cursor=pointer]

@@ -1,0 +1,1 @@
+"""slides domain stub."""

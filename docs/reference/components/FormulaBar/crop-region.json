@@ -1,0 +1,6 @@
+{
+  "parent_screen": "SpreadsheetWithData",
+  "region_label": "FormulaBar",
+  "notes": "Horizontal bar below ribbon; crop coordinates not available from v1 captures.",
+  "available": false
+}

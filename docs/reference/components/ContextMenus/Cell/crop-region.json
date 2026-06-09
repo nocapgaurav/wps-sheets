@@ -1,0 +1,6 @@
+{
+  "parent_screen": "SpreadsheetWithData",
+  "region_label": "ContextMenu.Cell",
+  "notes": "Right-click menu; position varies by click location. Crop not available.",
+  "available": false
+}

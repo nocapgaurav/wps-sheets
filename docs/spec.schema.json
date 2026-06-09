@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://scaler.internal/rl-foundation/spec.schema.json",
+  "title": "RL Project Spec",
+  "description": "Single source of truth for an RL project. Entities, endpoints, screens, components, and design tokens.",
+  "type": "object",
+  "required": ["project", "entities", "endpoints", "screens", "components", "tokens"],
+  "additionalProperties": false,
+  "properties": {
+    "project": {
+      "type": "object",
+      "required": ["name", "reference_type"],
+      "properties": {
+        "name": { "type": "string", "pattern": "^[a-z][a-z0-9_-]*$" },
+        "reference_type": { "enum": ["web", "desktop"] },
+        "stack": { "type": "string", "const": "nextjs+fastapi+sqlite" }
+      }
+    },
+    "entities": {
+      "type": "object",
+      "additionalProperties": { "$ref": "#/$defs/Entity" }
+    },
+    "endpoints": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/Endpoint" }
+    },
+    "screens": {
+      "type": "object",
+      "additionalProperties": { "$ref": "#/$defs/Screen" }
+    },
+    "components": {
+      "type": "object",
+      "additionalProperties": { "$ref": "#/$defs/Component" }
+    },
+    "tokens": {
+      "type": "object",
+      "properties": {
+        "color":      { "type": "object", "additionalProperties": { "type": "string" } },
+        "spacing":    { "type": "object", "additionalProperties": { "type": ["number", "string"] } },
+        "typography": { "type": "object" }
+      }
+    }
+  },
+  "$defs": {
+    "Entity": {
+      "type": "object",
+      "required": ["fields"],
+      "properties": {
+        "fields": { "type": "object", "additionalProperties": { "type": "string" } },
+        "relationships": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": ["kind", "entity"],
+            "properties": {
+              "kind": { "enum": ["belongs_to", "has_many", "has_one", "many_to_many"] },
+              "entity": { "type": "string" },
+              "fk": { "type": "string" }
+            }
+          }
+        },
+        "indexes": {
+          "type": "array",
+          "items": { "type": "array", "items": { "type": "string" } }
+        },
+        "soft_delete": { "type": "boolean" }
+      }
+    },
+    "Endpoint": {
+      "type": "object",
+      "required": ["method", "path", "response"],
+      "properties": {
+        "method": { "enum": ["GET", "POST", "PATCH", "PUT", "DELETE"] },
+        "path": { "type": "string", "pattern": "^/api/" },
+        "query": { "type": "object" },
+        "request": { "type": "object" },
+        "response": { },
+        "auth": { "enum": ["required", "optional", "none"] }
+      }
+    },
+    "Screen": {
+      "type": "object",
+      "required": ["route", "regions", "states"],
+      "properties": {
+        "route": { "type": "string" },
+        "regions": { "type": "array", "items": { "type": "string" } },
+        "states": {
+          "type": "array",
+          "items": { "enum": ["loading", "empty", "populated", "error", "default", "hover", "selected", "dragging", "skeleton"] }
+        },
+        "data": {
+          "type": "array",
+          "items": { "type": "object" }
+        },
+        "interactions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["on", "result"],
+            "properties": {
+              "on": { "type": "string" },
+              "result": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "Component": {
+      "type": "object",
+      "required": ["source", "states"],
+      "properties": {
+        "source": {
+          "description": "Either an rl_components path (e.g. 'rl_components/Tables/RowWithMeta.tsx [adapted: X]') or 'new build (reason: ...)'",
+          "type": "string"
+        },
+        "props": { "type": "object" },
+        "states": { "type": "array", "items": { "type": "string" } },
+        "behavior": { "type": "array", "items": { "type": "object" } },
+        "fidelity_targets": { "type": "object" }
+      }
+    }
+  }
+}

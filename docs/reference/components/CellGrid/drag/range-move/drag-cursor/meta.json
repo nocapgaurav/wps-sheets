@@ -1,0 +1,10 @@
+{
+  "name": "CellGrid.drag.range-move.drag-cursor",
+  "kind": "drag-state",
+  "parent_state": "SpreadsheetWithData",
+  "depth_from_root": 3,
+  "captured_at": "2026-05-25T12:11:00Z",
+  "via": "Selected A2:B6 via Name Box, then hovered bottom edge of selection at (140, 265) to evoke move cursor",
+  "feature": "range-move",
+  "notes": "Selection visible as bordered rectangle around A2:B6 (range Sum=7,617, Count=10). Browser screenshots do not render the OS cursor itself; the move-cursor affordance is implicit from hover position over selection edge."
+}

@@ -1,0 +1,1 @@
+"""Launcher wire-shape schemas."""

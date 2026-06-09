@@ -1,0 +1,26 @@
+{
+  "kind": "dropdown",
+  "parent_state": "Ribbon.Formulas",
+  "name": "MathAndTrig",
+  "label": "Math & Trig",
+  "trigger": {
+    "type": "ribbon-button",
+    "selector": "button.kd-button.kd-button-dropdown",
+    "match_by_label": "Math & Trig"
+  },
+  "menu": {
+    "class": "ks-menu ks-component-panel cmb-func-list component-dropdown-popup kd-popup-panel",
+    "rect": {
+      "top": 79,
+      "left": 769.9921875,
+      "w": 150,
+      "h": 997
+    }
+  },
+  "source_url": "https://ap.wps.com/l/cbCaebBtGWJ06KhH",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "captured_at": "2026-05-25"
+}

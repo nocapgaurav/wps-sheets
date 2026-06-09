@@ -1,0 +1,1 @@
+export { CollaborationRibbon } from "./CollaborationRibbon";

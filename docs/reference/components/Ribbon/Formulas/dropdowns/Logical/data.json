@@ -1,0 +1,10 @@
+{
+  "name": "Logical",
+  "menuClass": "ks-menu ks-component-panel cmb-func-list component-dropdown-popup kd-popup-panel",
+  "menuRect": {
+    "top": 79,
+    "left": 292.8125,
+    "w": 150,
+    "h": 694
+  }
+}

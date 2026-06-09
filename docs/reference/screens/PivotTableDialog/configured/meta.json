@@ -1,0 +1,1 @@
+{ "name": "PivotTableDialog.configured", "kind": "screen", "parent_state": "PivotTableDialog.create", "depth_from_root": 4, "captured_at": "2026-05-25T13:11:30Z", "via": "OK button — creates new sheet with PivotTable + opens PivotTable Fields panel" }

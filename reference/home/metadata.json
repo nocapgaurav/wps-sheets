@@ -1,0 +1,50 @@
+{
+  "title": "WPS 365",
+  "url": "https://docs.wps.com/?from=officialweb",
+  "lang": "en",
+  "meta": {
+    "viewport": "width=device-width,initial-scale=1"
+  },
+  "icons": [
+    {
+      "rel": "icon",
+      "href": "https://docs.cache.wpscdn.com/encs/icons/favicon.ico"
+    }
+  ],
+  "fontFamilies": [
+    "Manrope, Poppins, \"Noto Sans\", \"Segoe UI\", Avenir, Helvetica, Arial, \"sans-serif\"",
+    "Barlow-ExtraBold, Barlow"
+  ],
+  "foregroundColors": [
+    "rgba(0, 0, 0, 0.85)",
+    "rgba(13, 13, 13, 0.9)",
+    "rgb(0, 99, 244)",
+    "rgb(148, 154, 174)",
+    "rgb(118, 124, 133)",
+    "rgb(24, 144, 255)",
+    "rgb(13, 13, 13)",
+    "rgb(255, 255, 255)",
+    "rgba(255, 255, 255, 0.6)",
+    "rgba(13, 13, 13, 0.66)",
+    "rgb(117, 117, 117)",
+    "rgb(0, 0, 0)",
+    "rgb(163, 163, 163)",
+    "rgb(96, 98, 102)",
+    "rgb(144, 147, 153)",
+    "rgb(61, 71, 87)"
+  ],
+  "backgroundColors": [
+    "rgb(242, 242, 242)",
+    "rgb(255, 255, 255)",
+    "rgba(13, 13, 13, 0.12)",
+    "rgb(221, 221, 221)",
+    "rgb(250, 250, 250)",
+    "rgb(230, 230, 230)",
+    "rgb(10, 108, 255)",
+    "rgba(13, 13, 13, 0.06)",
+    "rgb(245, 247, 250)",
+    "rgb(13, 13, 13)",
+    "rgb(235, 84, 81)",
+    "rgba(0, 0, 0, 0.2)"
+  ]
+}

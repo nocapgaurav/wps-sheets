@@ -1,0 +1,20 @@
+"use client";
+
+import useSWR from "swr";
+
+import { fetcher } from "@/launcher/fetcher";
+import type { RoamingPayload } from "@/launcher/hooks/useRoaming";
+
+interface Options {
+  count?: number;
+  offset?: number;
+}
+
+/** Mirrors `GET /api/docs/files`. */
+export function useDocsFiles({ count = 20, offset = 0 }: Options = {}) {
+  const url = `/api/docs/files?count=${count}&offset=${offset}`;
+  const { data, error, isLoading, mutate } = useSWR<RoamingPayload>(url, fetcher, {
+    revalidateOnFocus: false,
+  });
+  return { entries: data?.list ?? [], error, isLoading, refresh: mutate };
+}

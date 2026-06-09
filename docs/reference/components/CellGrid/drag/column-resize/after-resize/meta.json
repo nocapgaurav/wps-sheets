@@ -1,0 +1,10 @@
+{
+  "name": "CellGrid.drag.column-resize.after-resize",
+  "kind": "drag-state",
+  "parent_state": "SpreadsheetWithData",
+  "depth_from_root": 3,
+  "captured_at": "2026-05-25T12:15:30Z",
+  "via": "mouse.up at (170, 146) — released boundary at new position",
+  "feature": "column-resize",
+  "notes": "Column A is now visibly wider (approximately 135px vs original ~72px). All columns to the right shifted accordingly. A floating canvas/image element in the grid also re-anchored to the new column positions."
+}

@@ -1,0 +1,10 @@
+{
+  "screen": "WPSHome",
+  "components": [
+    { "name": "LeftSidebar", "role": "nav", "crop_region": null },
+    { "name": "TopBar", "role": "toolbar", "crop_region": null },
+    { "name": "CreateFileCard", "role": "group", "crop_region": null },
+    { "name": "QuickAccessTabs", "role": "tabgroup", "crop_region": null },
+    { "name": "FileList", "role": "list", "crop_region": null }
+  ]
+}

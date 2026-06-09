@@ -1,0 +1,207 @@
+- generic [ref=e2]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - button [ref=e8] [cursor=pointer]:
+          - img [ref=e10]
+        - button [ref=e15] [cursor=pointer]:
+          - img [ref=e17]
+        - button [ref=e23] [cursor=pointer]:
+          - img [ref=e25]
+        - generic [ref=e28]:
+          - generic [ref=e13780]: Workbook(3)
+          - button [ref=e32] [cursor=pointer]:
+            - img [ref=e35]
+          - button [ref=e40] [cursor=pointer]:
+            - img [ref=e42]
+      - generic [ref=e5146]:
+        - generic [ref=e5149]:
+          - button "Home" [ref=e5150]:
+            - generic [ref=e5151]: Home
+          - button "Insert" [ref=e5152]:
+            - generic [ref=e5153]: Insert
+          - button "Data" [ref=e5154]:
+            - generic [ref=e5155]: Data
+          - button "Formulas" [ref=e5156]:
+            - generic [ref=e5157]: Formulas
+          - button "Collaboration" [ref=e5158]:
+            - generic [ref=e5159]: Collaboration
+          - button "View" [ref=e5160]:
+            - generic [ref=e5161]: View
+          - button "Efficiency" [ref=e5162]:
+            - generic [ref=e5163]: Efficiency
+        - button [disabled] [ref=e5164]:
+          - img [ref=e5166]
+        - button [ref=e5169] [cursor=pointer]:
+          - img [ref=e5171]
+      - generic [ref=e75]:
+        - button [ref=e77] [cursor=pointer]
+        - button "Share" [ref=e83] [cursor=pointer]:
+          - img [ref=e85]
+          - generic [ref=e90]: Share
+        - button "Edit Mode" [ref=e94] [cursor=pointer]:
+          - img [ref=e97]
+          - generic [ref=e101]: Edit Mode
+          - img [ref=e103]
+        - generic [ref=e107]:
+          - generic:
+            - img
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - generic: Workbook(3)
+          - generic:
+            - button:
+              - generic:
+                - generic:
+                  - img
+          - generic:
+            - generic:
+              - button:
+                - generic:
+                  - img
+  - generic [ref=e108]:
+    - generic [ref=e8678]:
+      - generic [ref=e8681]:
+        - button "Recently Used" [ref=e8684] [cursor=pointer]:
+          - img [ref=e8686]
+          - generic [ref=e8691]: Recently Used
+          - img [ref=e8693]
+        - button "Financial" [ref=e8698] [cursor=pointer]:
+          - img [ref=e8700]
+          - generic [ref=e8705]: Financial
+          - img [ref=e8707]
+        - button "Logical" [ref=e8712] [cursor=pointer]:
+          - img [ref=e8714]
+          - generic [ref=e8720]: Logical
+          - img [ref=e8722]
+        - button "Text" [ref=e8727] [cursor=pointer]:
+          - img [ref=e8729]
+          - generic [ref=e8732]: Text
+          - img [ref=e8734]
+        - button "Date & Time" [ref=e8739] [cursor=pointer]:
+          - img [ref=e8741]
+          - generic [ref=e8745]: Date & Time
+          - img [ref=e8747]
+        - button "Lookup & Reference" [ref=e8752] [cursor=pointer]:
+          - img [ref=e8754]
+          - generic [ref=e8758]: Lookup & Reference
+          - img [ref=e8760]
+        - button "Math & Trig" [ref=e8765] [cursor=pointer]:
+          - img [ref=e8767]
+          - generic [ref=e8770]: Math & Trig
+          - img [ref=e8772]
+        - button "Statistical" [ref=e8777] [cursor=pointer]:
+          - img [ref=e8779]
+          - generic [ref=e8784]: Statistical
+          - img [ref=e8786]
+        - button "Engineering" [ref=e8791] [cursor=pointer]:
+          - img [ref=e8793]
+          - generic [ref=e8799]: Engineering
+          - img [ref=e8801]
+        - button "Information" [ref=e8806] [cursor=pointer]:
+          - img [ref=e8808]
+          - generic [ref=e8815]: Information
+          - img [ref=e8817]
+        - button "Database" [ref=e8822] [cursor=pointer]:
+          - img [ref=e8824]
+          - generic [ref=e8827]: Database
+          - img [ref=e8829]
+        - button "Name Manager" [ref=e8834] [cursor=pointer]:
+          - img [ref=e8836]
+          - generic [ref=e8842]: Name Manager
+        - button "Recalculate" [ref=e8845] [cursor=pointer]:
+          - img [ref=e8847]
+          - generic [ref=e8853]: Recalculate
+        - button "Calculation Options" [ref=e8856] [cursor=pointer]:
+          - img [ref=e8858]
+          - generic [ref=e8863]: Calculation Options
+        - button "Cross-Table Reference" [ref=e8866] [cursor=pointer]:
+          - img [ref=e8868]
+          - generic [ref=e8872]: Cross-Table Reference
+          - img [ref=e8874]
+        - button "Locate Referenced Cell" [ref=e8879] [cursor=pointer]:
+          - img [ref=e8881]
+          - generic [ref=e8886]: Locate Referenced Cell
+      - button [disabled] [ref=e8887]:
+        - img [ref=e8889]
+      - button [ref=e8892] [cursor=pointer]:
+        - img [ref=e8894]
+      - button [ref=e8898] [cursor=pointer]:
+        - img [ref=e8900]
+    - generic [ref=e5467]:
+      - generic [ref=e5469]:
+        - textbox [ref=e5471]: B2
+        - generic [ref=e5472]:
+          - generic [ref=e5474]:
+            - button [ref=e5476] [cursor=pointer]:
+              - img [ref=e5478]
+            - button [ref=e5483] [cursor=pointer]:
+              - img [ref=e5485]
+          - generic [ref=e5492]:
+            - button [ref=e5495] [cursor=pointer]:
+              - img [ref=e5497]
+            - textbox [ref=e5509]
+      - generic [ref=e5512]:
+        - generic [ref=e5514]:
+          - generic:
+            - textbox [active]
+        - generic [ref=e5529]:
+          - button [ref=e5532] [cursor=pointer]
+          - button [ref=e5539] [cursor=pointer]
+        - generic [ref=e5542]:
+          - button [ref=e5545] [cursor=pointer]
+          - button [ref=e5552] [cursor=pointer]
+        - button [ref=e13821] [cursor=pointer]:
+          - img [ref=e13823]
+          - img [ref=e13829]
+    - generic [ref=e611]:
+      - generic [ref=e612]:
+        - generic [ref=e613]:
+          - button [ref=e616] [cursor=pointer]:
+            - img [ref=e618]
+          - generic [ref=e628]:
+            - option "Sheet4" [ref=e6767] [cursor=pointer]:
+              - generic [ref=e6771]: Sheet4
+            - option "Sheet1" [ref=e630] [cursor=pointer]:
+              - generic [ref=e633]:
+                - generic:
+                  - img
+                  - img
+                - generic [ref=e634]: Sheet1
+            - option "Dashboard" [ref=e3196] [cursor=pointer]:
+              - generic [ref=e3200]: Dashboard
+            - option "Dashboard (2)" [ref=e4453] [cursor=pointer]:
+              - generic [ref=e4457]: Dashboard (2)
+          - button [ref=e638] [cursor=pointer]:
+            - img [ref=e640]
+        - generic [ref=e5554]:
+          - generic [ref=e13781]:
+            - generic [ref=e13782] [cursor=pointer]: Sum=6,262.5
+            - generic [ref=e13832] [cursor=pointer]: Average=1,252.5
+            - generic [ref=e13833] [cursor=pointer]: Count=5
+          - button [ref=e13784] [cursor=pointer]:
+            - img [ref=e13786]
+      - generic [ref=e653]:
+        - button [ref=e5567] [cursor=pointer]:
+          - img [ref=e5569]
+        - generic [ref=e5578]:
+          - button [ref=e5580] [cursor=pointer]:
+            - img [ref=e5582]
+          - button "100%" [ref=e5585] [cursor=pointer]:
+            - generic [ref=e5587]: 100%
+          - button [ref=e5589] [cursor=pointer]:
+            - img [ref=e5591]
+        - combobox [ref=e5595]:
+          - generic [ref=e5596]:
+            - button [ref=e5598] [cursor=pointer]:
+              - img [ref=e5600]
+            - button [ref=e5605] [cursor=pointer]:
+              - img [ref=e5607]
+        - button [ref=e5611] [cursor=pointer]:
+          - img [ref=e5613]
+        - button [ref=e5620] [cursor=pointer]:
+          - img [ref=e5622]
+        - button [ref=e5631] [cursor=pointer]:
+          - img [ref=e13835]

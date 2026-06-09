@@ -1,0 +1,21 @@
+[
+  {
+    "href": "https://docs.cache.wpscdn.com/wps-365/production/assets/index-c524f0d6.css",
+    "bytes": 0,
+    "error": "SecurityError: Failed to read the 'cssRules' property from 'CSSStyleSheet': Cannot access rules"
+  },
+  {
+    "href": "(inline)",
+    "bytes": 649466
+  },
+  {
+    "href": "https://docs.cache.wpscdn.com/wps-365/production/assets/RefreshButton-d1a0d8b0.css",
+    "bytes": 0,
+    "error": "SecurityError: Failed to read the 'cssRules' property from 'CSSStyleSheet': Cannot access rules"
+  },
+  {
+    "href": "https://docs.cache.wpscdn.com/wps-365/production/assets/PageHome-954fe942.css",
+    "bytes": 0,
+    "error": "SecurityError: Failed to read the 'cssRules' property from 'CSSStyleSheet': Cannot access rules"
+  }
+]

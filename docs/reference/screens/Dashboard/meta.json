@@ -1,0 +1,11 @@
+{
+  "name": "Dashboard",
+  "kind": "screen",
+  "route": "https://ap.wps.com/l/cbCaebBtGWJ06KhH#Dashboard",
+  "depth": 2,
+  "scope_note": "OUT OF SPREADSHEET SCOPE - captured for completeness",
+  "states": ["empty", "populated"],
+  "components": ["BarChart"],
+  "manual_name": false,
+  "source": "screens/Dashboard"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "CellGrid.drag.column-resize.boundary-hover",
+  "kind": "drag-state",
+  "parent_state": "SpreadsheetWithData",
+  "depth_from_root": 3,
+  "captured_at": "2026-05-25T12:14:30Z",
+  "via": "Hovered the column boundary between A and B headers at (110, 146)",
+  "feature": "column-resize",
+  "notes": "Hover position on the A/B header boundary. The OS resize cursor is not captured by the browser screenshot. No visible chrome change on the boundary itself. Will rely on the during-resize state to evidence the gesture."
+}

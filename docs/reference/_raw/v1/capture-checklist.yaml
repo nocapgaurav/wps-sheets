@@ -1,0 +1,97 @@
+_meta:
+  reference_url: https://docs.wps.com/?from=officialweb
+  scope: WPS 365 Spreadsheets (Sheets) — web
+  viewport: 1920x1080
+  captured_at: 2026-05-25
+  driver: Playwright MCP (manual, animations killed via injected CSS)
+  notes: |
+    Patterns mirrored from rl-discovery (cloned to /Users/kushalscaler/Desktop/rl-plugins).
+    State vocab follows discovery.md required-states list.
+    Charts follow chart-auditor.md 25-state matrix (only data + interaction states captured so far;
+    config, responsive, animation states are deferred).
+
+screens:
+  WPSHome:
+    states_present: [idle]
+    states_required: [idle, hover, loading, empty, error, populated]
+    missing: [hover, loading, empty, error, populated]
+  SpreadsheetApp:
+    states_present: [idle, empty]
+    states_required: [idle, hover, loading, empty, error, populated]
+    missing: [hover, loading, error, populated]
+  SpreadsheetWithData:
+    states_present: [populated]
+    states_required: [idle, hover, populated]
+    missing: [idle, hover]
+  CellEditing:
+    states_present: [idle]
+    states_required: [idle]
+    missing: []
+  CellContextMenu:
+    states_present: [idle]
+    states_required: [idle]
+    missing: []
+  ChartContextMenu:
+    states_present: [idle]
+    states_required: [idle]
+    missing: []
+  ChartTypePicker:
+    states_present:
+      - column-flyout
+      - line-flyout
+      - pie-flyout
+      - bar-flyout
+      - area-flyout
+      - scatter-flyout
+      - stock-flyout
+      - radar-flyout
+      - combo-flyout
+    states_required: [column-flyout, line-flyout, pie-flyout, bar-flyout, area-flyout, scatter-flyout, stock-flyout, radar-flyout, combo-flyout, all-charts-dialog]
+    missing: [all-charts-dialog]
+
+components:
+  Ribbon:
+    states_present: [home-tab, insert-tab, data-tab, formulas-tab, collaboration-tab, view-tab, efficiency-tab]
+    states_required: [home-tab, insert-tab, data-tab, formulas-tab, collaboration-tab, view-tab, efficiency-tab, hover-tab, disabled-button]
+    missing: [hover-tab, disabled-button]
+  CellGrid:
+    states_present: [one-selected, range-selected, editing]
+    states_required: [empty, one-selected, range-selected, editing, populated]
+    missing: [empty, populated]
+  FormulaBar:
+    states_present: [empty, formula-shown]
+    states_required: [empty, value-shown, formula-shown, formula-error, formula-editing]
+    missing: [value-shown, formula-error, formula-editing]
+
+  CellGrid_items:
+    text:     { states_present: [selected] }
+    number:   { states_present: [selected] }
+    percent:  { states_present: [selected] }
+    date:     { states_present: [selected] }
+    formula:  { states_present: [selected] }
+    currency: { states_present: [] }   # no formatted-currency cell yet
+
+  Charts:
+    # 25-state matrix targets (data / interaction / config / responsive / animation)
+    Column:
+      states_present: [few-points, default-no-hover, hover-data-point]
+      states_required: [empty, single-point, few-points, many-points, all-zero, negative-values, very-large-values, default-no-hover, hover-data-point, hover-axis-label, click-legend, linear-y-axis, log-y-axis, dark-mode, mobile-360w, tablet-768w, desktop-1280w, desktop-1920w]
+    Line:    { states_present: [few-points] }
+    Pie:     { states_present: [few-slices] }
+    Bar:     { states_present: [few-points] }
+    Area:    { states_present: [few-points] }
+    Scatter: { states_present: [few-points] }
+    Radar:   { states_present: [few-points] }
+
+ribbon_chart_icon_mapping:
+  # x-center (1920px viewport) → chart type that flyout exposes
+  1386: Column
+  1434: Line
+  1482: Pie
+  1530: Bar
+  1578: Area
+  1626: Scatter
+  1674: Stock
+  1722: Radar
+  1770: Combo
+  1818: Sparkline

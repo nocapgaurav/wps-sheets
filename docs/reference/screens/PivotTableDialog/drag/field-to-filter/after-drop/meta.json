@@ -1,0 +1,10 @@
+{
+  "name": "PivotTableDialog.drag.field-to-filter.after-drop",
+  "kind": "drag-state",
+  "parent_state": "SpreadsheetWithData",
+  "depth_from_root": 3,
+  "captured_at": "2026-05-25T12:19:00Z",
+  "via": "Continued mouse.move into Filter zone (1636,761), then mouse.up",
+  "feature": "pivot-field-drag",
+  "notes": "Pivot field drop COMMITTED. Three coordinated state changes: (1) Filter zone in side panel now contains a 'Growth' chip with an overflow ... menu; (2) the Growth checkbox in the field list above is now checked; (3) the pivot table on the sheet has a new 'Growth | (All)' row inserted at the top (A1:B1) with a filter dropdown button to the right of '(All)'."
+}

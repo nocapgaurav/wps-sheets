@@ -1,0 +1,212 @@
+- generic [ref=e2]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - button [ref=e8] [cursor=pointer]:
+          - img [ref=e10]
+        - button [ref=e15] [cursor=pointer]:
+          - img [ref=e17]
+        - button [ref=e23] [cursor=pointer]:
+          - img [ref=e25]
+        - generic [ref=e28]:
+          - generic [ref=e30]: Workbook(3)
+          - button [ref=e32] [cursor=pointer]:
+            - img [ref=e35]
+          - button [ref=e40] [cursor=pointer]:
+            - img [ref=e42]
+      - generic [ref=e47]:
+        - generic [ref=e50]:
+          - button "Home" [ref=e51]:
+            - generic [ref=e52]: Home
+          - button "Insert" [ref=e53]:
+            - generic [ref=e54]: Insert
+          - button "Data" [ref=e55]:
+            - generic [ref=e56]: Data
+          - button "Formulas" [ref=e57]:
+            - generic [ref=e58]: Formulas
+          - button "Collaboration" [ref=e59]:
+            - generic [ref=e60]: Collaboration
+          - button "View" [ref=e61]:
+            - generic [ref=e62]: View
+          - button "Efficiency" [ref=e63]:
+            - generic [ref=e64]: Efficiency
+        - button [disabled] [ref=e65]:
+          - img [ref=e67]
+        - button [ref=e70] [cursor=pointer]:
+          - img [ref=e72]
+      - generic [ref=e75]:
+        - button [ref=e77] [cursor=pointer]
+        - button "Share" [ref=e83] [cursor=pointer]:
+          - img [ref=e85]
+          - generic [ref=e90]: Share
+        - button "Edit Mode" [ref=e94] [cursor=pointer]:
+          - img [ref=e97]
+          - generic [ref=e101]: Edit Mode
+          - img [ref=e103]
+        - generic [ref=e107]:
+          - generic:
+            - img
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - generic: Workbook(3)
+          - generic:
+            - button:
+              - generic:
+                - generic:
+                  - img
+          - generic:
+            - generic:
+              - button:
+                - generic:
+                  - img
+  - generic [ref=e108]:
+    - generic [ref=e736]:
+      - generic [ref=e739]:
+        - combobox [ref=e741]:
+          - generic [ref=e742]:
+            - button "PivotTable" [ref=e744] [cursor=pointer]:
+              - img [ref=e746]
+              - generic [ref=e755]: PivotTable
+            - button [ref=e757] [cursor=pointer]:
+              - img [ref=e759]
+        - button "Cell" [ref=e764] [cursor=pointer]:
+          - img [ref=e766]
+          - generic [ref=e771]: Cell
+          - img [ref=e773]
+        - button "Row & Column" [ref=e778] [cursor=pointer]:
+          - img [ref=e780]
+          - generic [ref=e787]: Row & Column
+          - img [ref=e789]
+        - combobox [ref=e793]:
+          - generic [ref=e794]:
+            - button "Checkbox" [ref=e796] [cursor=pointer]:
+              - img [ref=e798]
+              - generic [ref=e802]: Checkbox
+            - button [ref=e804] [cursor=pointer]:
+              - img [ref=e806]
+        - button "Drop-Down List" [ref=e811] [cursor=pointer]:
+          - img [ref=e813]
+          - generic [ref=e819]: Drop-Down List
+          - img [ref=e821]
+        - button "Picture" [ref=e826] [cursor=pointer]:
+          - img [ref=e828]
+          - generic [ref=e834]: Picture
+          - img [ref=e836]
+        - button "Link" [ref=e841] [cursor=pointer]:
+          - img [ref=e843]
+          - generic [ref=e846]: Link
+        - button "Symbol" [ref=e849] [cursor=pointer]:
+          - img [ref=e851]
+          - generic [ref=e854]: Symbol
+          - img [ref=e856]
+        - button "Local Files" [ref=e860]:
+          - button "Local Files" [ref=e862] [cursor=pointer]:
+            - img [ref=e864]
+            - generic [ref=e868]: Local Files
+        - button "Comment" [ref=e871] [cursor=pointer]:
+          - img [ref=e873]
+          - generic [ref=e876]: Comment
+        - button "Document watermark" [ref=e879] [cursor=pointer]:
+          - img [ref=e881]
+          - generic [ref=e886]: Document watermark
+        - button "Dashboard" [ref=e889] [cursor=pointer]:
+          - img [ref=e891]
+          - generic [ref=e896]: Dashboard
+        - generic [ref=e897]:
+          - button [ref=e899] [cursor=pointer]:
+            - img [ref=e901]
+            - img [ref=e905]
+          - button [ref=e909] [cursor=pointer]:
+            - img [ref=e911]
+            - img [ref=e917]
+        - generic [ref=e920]:
+          - button [ref=e922] [cursor=pointer]:
+            - img [ref=e924]
+            - img [ref=e929]
+          - button [ref=e933] [cursor=pointer]:
+            - img [ref=e935]
+            - img [ref=e942]
+        - generic [ref=e945]:
+          - button [ref=e947] [cursor=pointer]:
+            - img [ref=e949]
+            - img [ref=e954]
+          - button [ref=e958] [cursor=pointer]:
+            - img [ref=e960]
+            - img [ref=e967]
+        - generic [ref=e970]:
+          - button [ref=e972] [cursor=pointer]:
+            - img [ref=e974]
+            - img [ref=e981]
+          - button [ref=e985] [cursor=pointer]:
+            - img [ref=e987]
+            - img [ref=e992]
+        - button [ref=e997] [cursor=pointer]:
+          - img [ref=e999]
+          - img [ref=e1005]
+        - button [ref=e1010] [cursor=pointer]:
+          - img [ref=e1012]
+          - img [ref=e1017]
+      - button [ref=e1021] [cursor=pointer]:
+        - img [ref=e1023]
+    - generic [ref=e523]:
+      - generic [ref=e525]:
+        - textbox [ref=e527]: E11
+        - generic [ref=e528]:
+          - generic [ref=e530]:
+            - button [ref=e532] [cursor=pointer]:
+              - img [ref=e534]
+            - button [ref=e539] [cursor=pointer]:
+              - img [ref=e541]
+          - generic [ref=e548]:
+            - button [ref=e551] [cursor=pointer]:
+              - img [ref=e553]
+            - textbox [ref=e565]
+      - generic [ref=e568]:
+        - generic [ref=e570]:
+          - generic:
+            - textbox [active]
+        - generic [ref=e585]:
+          - button [ref=e588] [cursor=pointer]
+          - button [ref=e595] [cursor=pointer]
+        - generic [ref=e598]:
+          - button [ref=e601] [cursor=pointer]
+          - button [ref=e608] [cursor=pointer]
+    - generic [ref=e611]:
+      - generic [ref=e612]:
+        - generic [ref=e613]:
+          - button [ref=e616] [cursor=pointer]:
+            - img [ref=e618]
+          - option "Sheet1" [ref=e630] [cursor=pointer]:
+            - generic [ref=e633]:
+              - generic:
+                - img
+                - img
+              - generic [ref=e634]: Sheet1
+          - button [ref=e638] [cursor=pointer]:
+            - img [ref=e640]
+        - button [ref=e646] [cursor=pointer]:
+          - img [ref=e648]
+      - generic [ref=e653]:
+        - button [ref=e664] [cursor=pointer]:
+          - img [ref=e666]
+        - generic [ref=e675]:
+          - button [ref=e677] [cursor=pointer]:
+            - img [ref=e679]
+          - button "100%" [ref=e682] [cursor=pointer]:
+            - generic [ref=e684]: 100%
+          - button [ref=e686] [cursor=pointer]:
+            - img [ref=e688]
+        - combobox [ref=e692]:
+          - generic [ref=e693]:
+            - button [ref=e695] [cursor=pointer]:
+              - img [ref=e697]
+            - button [ref=e702] [cursor=pointer]:
+              - img [ref=e704]
+        - button [ref=e708] [cursor=pointer]:
+          - img [ref=e710]
+        - button [ref=e717] [cursor=pointer]:
+          - img [ref=e719]
+        - button [ref=e728] [cursor=pointer]:
+          - img [ref=e730]

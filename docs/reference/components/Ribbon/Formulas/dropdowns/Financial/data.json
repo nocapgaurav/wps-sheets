@@ -1,0 +1,10 @@
+{
+  "name": "Financial",
+  "menuClass": "ks-menu ks-component-panel cmb-func-list component-dropdown-popup kd-popup-panel",
+  "menuRect": {
+    "top": 79,
+    "left": 186.5546875,
+    "w": 150,
+    "h": 997
+  }
+}

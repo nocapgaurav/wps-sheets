@@ -1,0 +1,9 @@
+{
+  "name": "CellGrid",
+  "kind": "component",
+  "parent_screen": "SpreadsheetWithData",
+  "states": ["selected", "range-selected", "editing"],
+  "variations": ["date", "formula", "number", "percent", "text"],
+  "drag_operations": ["column-resize", "row-resize", "fill-handle", "range-move"],
+  "source": "_raw/v1/components/CellGrid + components/CellGrid"
+}

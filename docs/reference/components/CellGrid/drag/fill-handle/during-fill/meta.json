@@ -1,0 +1,10 @@
+{
+  "name": "CellGrid.drag.fill-handle.during-fill",
+  "kind": "drag-state",
+  "parent_state": "SpreadsheetWithData",
+  "depth_from_root": 3,
+  "captured_at": "2026-05-25T12:13:30Z",
+  "via": "mouse.down at fill handle (180,194), then mouse.move to (180,240) in 10 steps",
+  "feature": "fill-handle",
+  "notes": "Fill-handle drag WORKS. Selection extended to B2:B5 with a green dashed outline. Tooltip at the bottom of the preview shows the projected next value '1253.5' (incremental linear extrapolation from 1250.5). Tooltip appears to the right of the drag tip."
+}

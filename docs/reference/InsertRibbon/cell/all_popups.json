@@ -1,0 +1,18 @@
+[
+  {
+    "cls": "component-dropdown-popup kd-popup-panel",
+    "x": 1445,
+    "y": 79,
+    "w": 66,
+    "h": 310,
+    "text": ""
+  },
+  {
+    "cls": "ks-menu ks-component-panel chart-submenu-panel",
+    "x": 1445,
+    "y": 79,
+    "w": 66,
+    "h": 310,
+    "text": ""
+  }
+]

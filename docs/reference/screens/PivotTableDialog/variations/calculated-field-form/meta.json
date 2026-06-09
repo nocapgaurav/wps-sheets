@@ -1,0 +1,1 @@
+{ "name": "PivotTableDialog.variations.calculated-field-form", "kind": "dialog-form", "parent_state": "PivotTableDialog.variations.calculated-field-dialog", "depth_from_root": 6, "captured_at": "2026-05-25T13:36:00Z", "via": "click + Add Field in Calculated Field dialog" }

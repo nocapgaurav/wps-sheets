@@ -1,0 +1,10 @@
+{
+  "name": "CellGrid.drag.fill-handle.fill-handle-visible",
+  "kind": "drag-state",
+  "parent_state": "SpreadsheetWithData",
+  "depth_from_root": 3,
+  "captured_at": "2026-05-25T12:13:00Z",
+  "via": "Selected B2 via Name Box; selection rectangle visible around B2 with a small fill-handle indicator at the bottom-right corner (approx 180,194)",
+  "feature": "fill-handle",
+  "notes": "Active cell B2 with value 1250.5. Selection border with fill-handle nub visible at bottom-right of B2. The 1250.5 number takes the full cell so the handle is rendered on top of the right text edge."
+}

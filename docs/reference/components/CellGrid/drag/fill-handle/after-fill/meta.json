@@ -1,0 +1,10 @@
+{
+  "name": "CellGrid.drag.fill-handle.after-fill",
+  "kind": "drag-state",
+  "parent_state": "SpreadsheetWithData",
+  "depth_from_root": 3,
+  "captured_at": "2026-05-25T12:14:00Z",
+  "via": "Continued mouse.move to (180,260) and mouse.up to release on B6",
+  "feature": "fill-handle",
+  "notes": "Autofill committed. B3..B6 overwritten with incrementing series 1251.5,1252.5,1253.5,1254.5 (linear from 1250.5). B7 (Total) recalculated to 6262.5. An 'Auto Fill Options' badge appeared below B6 (small dropdown icon, like the Excel paste-options chip). Selection is now B2:B6 with Sum=6,262.5 Count=5."
+}

@@ -1,0 +1,158 @@
+{
+  "_meta": {
+    "version": "v2",
+    "captured_at": "2026-05-25T12:30:00Z",
+    "reference_url": "https://docs.wps.com/",
+    "scope": "WPS 365 Sheets",
+    "viewport": { "w": 1920, "h": 1080 },
+    "driver": "Playwright MCP (manual crawl)",
+    "animations_killed": true,
+    "artifact_set": ["screenshot.png", "ax-tree.yaml", "dom.html", "ocr.txt", "meta.json"]
+  },
+  "nodes": {
+    "WPSHome": { "url": "https://docs.wps.com/", "depth": 0, "kind": "screen" },
+    "WPSHome.Starred": { "url": "https://docs.wps.com/", "depth": 1, "kind": "screen-substate" },
+    "WPSHome.Shared": { "url": "https://docs.wps.com/", "depth": 1, "kind": "screen-substate" },
+    "WPSHome.Received": { "url": "https://docs.wps.com/", "depth": 1, "kind": "screen-substate" },
+    "WPSHome.CreateMenu": { "url": "https://docs.wps.com/", "depth": 1, "kind": "menu" },
+
+    "SpreadsheetWithData": { "url": "https://ap.wps.com/l/cbCaebBtGWJ06KhH", "depth": 1, "kind": "screen", "active_tab": "Home" },
+
+    "Ribbon.Home": { "depth": 2, "kind": "ribbon-tab" },
+    "Ribbon.Insert": { "depth": 2, "kind": "ribbon-tab" },
+    "Ribbon.Data": { "depth": 2, "kind": "ribbon-tab" },
+    "Ribbon.Formulas": { "depth": 2, "kind": "ribbon-tab" },
+    "Ribbon.Collaboration": { "depth": 2, "kind": "ribbon-tab" },
+    "Ribbon.View": { "depth": 2, "kind": "ribbon-tab" },
+    "Ribbon.Efficiency": { "depth": 2, "kind": "ribbon-tab" },
+
+    "Ribbon.Home.Format": { "depth": 3, "kind": "dropdown", "rendered_as": "Table Styles picker" },
+    "Ribbon.Home.Merge": { "depth": 3, "kind": "dropdown" },
+    "Ribbon.Home.Wrap": { "depth": 3, "kind": "dropdown" },
+    "Ribbon.Home.NumberFormat": { "depth": 3, "kind": "dropdown", "trigger_label": "General" },
+
+    "ChartTypePicker.Column.flyout": { "depth": 3, "kind": "flyout", "subtypes": 3, "icon_cx": 1386 },
+    "ChartTypePicker.Line.flyout":   { "depth": 3, "kind": "flyout", "subtypes": 6, "icon_cx": 1434 },
+    "ChartTypePicker.Pie.flyout":    { "depth": 3, "kind": "flyout", "subtypes": 4, "icon_cx": 1482 },
+    "ChartTypePicker.Bar.flyout":    { "depth": 3, "kind": "flyout", "subtypes": 3, "icon_cx": 1530 },
+    "ChartTypePicker.Area.flyout":   { "depth": 3, "kind": "flyout", "subtypes": 3, "icon_cx": 1578 },
+    "ChartTypePicker.Scatter.flyout":{ "depth": 3, "kind": "flyout", "subtypes": 6, "icon_cx": 1626 },
+    "ChartTypePicker.Stock.flyout":  { "depth": 3, "kind": "flyout", "subtypes": 4, "icon_cx": 1674 },
+    "ChartTypePicker.Radar.flyout":  { "depth": 3, "kind": "flyout", "subtypes": 3, "icon_cx": 1722 },
+    "ChartTypePicker.Combo.flyout":  { "depth": 3, "kind": "flyout", "subtypes": 3, "icon_cx": 1770 },
+    "ChartTypePicker.Sparkline.flyout": { "depth": 3, "kind": "flyout", "subtypes": 3, "icon_cx": 1818, "opens_dialog": "CreateMiniChartDialog" },
+
+    "ContextMenu.Cell":         { "depth": 2, "kind": "context-menu" },
+    "ContextMenu.Range":        { "depth": 2, "kind": "context-menu" },
+    "ContextMenu.ColumnHeader": { "depth": 2, "kind": "context-menu" },
+    "ContextMenu.RowHeader":    { "depth": 2, "kind": "context-menu" },
+    "ContextMenu.SheetTab":     { "depth": 2, "kind": "context-menu" },
+
+    "AppChrome.HamburgerMenu":  { "depth": 2, "kind": "menu" },
+    "AppChrome.EditModeMenu":   { "depth": 2, "kind": "menu" },
+    "AppChrome.ShareDialog":    { "depth": 2, "kind": "dialog" },
+
+    "DocsHome":   { "url": "https://docs.wps.com/launch/docs",  "depth": 1, "kind": "screen", "notes": "Docs-filtered home (Blank/Upload + Recent/Starred)" },
+    "SheetsHome": { "url": "https://docs.wps.com/launch/sheet", "depth": 1, "kind": "screen", "state": "empty (not implemented on this account)" },
+    "SlidesHome": { "url": "https://docs.wps.com/launch/slide", "depth": 1, "kind": "screen", "state": "empty (not implemented on this account)" },
+
+    "FormatCellsDialog.Number":         { "depth": 3, "kind": "dialog-tab", "rendered_as": "side pane" },
+    "FormatCellsDialog.Number.dropdown":{ "depth": 4, "kind": "dropdown", "options": ["General","Number","Currency","Accounting","Date","Time","Percentage","Fraction","Scientific","Text","Special","Custom"] },
+    "FormatCellsDialog.Cell":           { "depth": 3, "kind": "dialog-tab" },
+    "FormatCellsDialog.Text":           { "depth": 3, "kind": "dialog-tab" },
+
+    "StatusBar.range-selected":  { "depth": 2, "kind": "status", "shows": ["Sum","Average","Count"] },
+    "StatusBar.sheet-list-menu": { "depth": 2, "kind": "menu", "shows": "list of sheets (Sheet1, Dashboard, Dashboard(2))" },
+    "StatusBar.zoom-dropdown":   { "depth": 2, "kind": "dropdown", "options": ["25%","50%","75%","100%","150%","200%","custom slider"] },
+
+    "PivotTableDialog.create":     { "depth": 3, "kind": "dialog", "fields": ["data_range","location_radio(New/Existing)","cell_picker"] },
+    "PivotTableDialog.configured": { "depth": 4, "kind": "screen", "rendered_as": "new Sheet4 + PivotTable Fields panel on right" },
+    "PivotTableDialog.display":    { "depth": 5, "kind": "dialog-tab" },
+    "PivotTableDialog.with-fields":{ "depth": 5, "kind": "screen", "interaction": "check Month + Revenue → auto-drop into Row + Value zones" },
+
+    "Dashboard.empty":     { "url": "https://ap.wps.com/l/cbCaebBtGWJ06KhH#Dashboard", "depth": 2, "kind": "screen", "scope_note": "OUT OF SPREADSHEET SCOPE — captured for completeness" },
+    "Dashboard.BarChart":  { "depth": 3, "kind": "component-config", "scope_note": "OUT OF SPREADSHEET SCOPE" },
+    "Dashboard.populated": { "depth": 3, "kind": "screen", "scope_note": "OUT OF SPREADSHEET SCOPE" },
+    "ChartEditor.TypeAndData":                       { "depth": 4, "kind": "modal-dialog-tab", "scope_note": "Dashboard-scoped chart editor" },
+    "ChartEditor.ChartStyle":                        { "depth": 5, "kind": "modal-dialog-tab", "scope_note": "Dashboard-scoped" },
+    "ChartEditor.ChartStyle.ThemeColorDropdown":     { "depth": 6, "kind": "dropdown", "scope_note": "Dashboard-scoped" },
+    "ChartEditor.ChartStyle.ChartElements_expanded": { "depth": 6, "kind": "expanded-section", "scope_note": "Dashboard-scoped" },
+    "ChartEditor.ChartTypeDropdown":                 { "depth": 5, "kind": "dropdown", "scope_note": "Dashboard-scoped" }
+  },
+  "edges": [
+    { "from": "WPSHome", "to": "WPSHome.Starred",      "via": "click Quick access > Starred" },
+    { "from": "WPSHome", "to": "WPSHome.Shared",       "via": "click Quick access > Shared" },
+    { "from": "WPSHome", "to": "WPSHome.Received",     "via": "click Quick access > Received" },
+    { "from": "WPSHome", "to": "WPSHome.CreateMenu",   "via": "click Create File button" },
+    { "from": "WPSHome", "to": "SpreadsheetWithData",  "via": "click Workbook(3) from Recent (opens new tab)" },
+
+    { "from": "SpreadsheetWithData", "to": "Ribbon.Home",          "via": "click Home tab" },
+    { "from": "SpreadsheetWithData", "to": "Ribbon.Insert",        "via": "click Insert tab" },
+    { "from": "SpreadsheetWithData", "to": "Ribbon.Data",          "via": "click Data tab" },
+    { "from": "SpreadsheetWithData", "to": "Ribbon.Formulas",      "via": "click Formulas tab" },
+    { "from": "SpreadsheetWithData", "to": "Ribbon.Collaboration", "via": "click Collaboration tab" },
+    { "from": "SpreadsheetWithData", "to": "Ribbon.View",          "via": "click View tab" },
+    { "from": "SpreadsheetWithData", "to": "Ribbon.Efficiency",    "via": "click Efficiency tab" },
+
+    { "from": "Ribbon.Home", "to": "Ribbon.Home.Format",       "via": "click Format chevron" },
+    { "from": "Ribbon.Home", "to": "Ribbon.Home.Merge",        "via": "click Merge chevron" },
+    { "from": "Ribbon.Home", "to": "Ribbon.Home.Wrap",         "via": "click Wrap chevron" },
+    { "from": "Ribbon.Home", "to": "Ribbon.Home.NumberFormat", "via": "click General chevron" },
+
+    { "from": "Ribbon.Insert", "to": "ChartTypePicker.Column.flyout",    "via": "click Column chart icon" },
+    { "from": "Ribbon.Insert", "to": "ChartTypePicker.Line.flyout",      "via": "click Line chart icon" },
+    { "from": "Ribbon.Insert", "to": "ChartTypePicker.Pie.flyout",       "via": "click Pie chart icon" },
+    { "from": "Ribbon.Insert", "to": "ChartTypePicker.Bar.flyout",       "via": "click Bar chart icon" },
+    { "from": "Ribbon.Insert", "to": "ChartTypePicker.Area.flyout",      "via": "click Area chart icon" },
+    { "from": "Ribbon.Insert", "to": "ChartTypePicker.Scatter.flyout",   "via": "click Scatter chart icon" },
+    { "from": "Ribbon.Insert", "to": "ChartTypePicker.Stock.flyout",     "via": "click Stock chart icon" },
+    { "from": "Ribbon.Insert", "to": "ChartTypePicker.Radar.flyout",     "via": "click Radar chart icon" },
+    { "from": "Ribbon.Insert", "to": "ChartTypePicker.Combo.flyout",     "via": "click Combo chart icon" },
+    { "from": "Ribbon.Insert", "to": "ChartTypePicker.Sparkline.flyout", "via": "click Sparkline chart icon" },
+
+    { "from": "SpreadsheetWithData", "to": "ContextMenu.Cell",         "via": "right-click on cell" },
+    { "from": "SpreadsheetWithData", "to": "ContextMenu.Range",        "via": "select range A1:C5 then right-click" },
+    { "from": "SpreadsheetWithData", "to": "ContextMenu.ColumnHeader", "via": "right-click on column header A" },
+    { "from": "SpreadsheetWithData", "to": "ContextMenu.RowHeader",    "via": "right-click on row header 2" },
+    { "from": "SpreadsheetWithData", "to": "ContextMenu.SheetTab",     "via": "right-click on Sheet1 tab" },
+
+    { "from": "SpreadsheetWithData", "to": "AppChrome.HamburgerMenu", "via": "click ≡ button top-left" },
+    { "from": "SpreadsheetWithData", "to": "AppChrome.EditModeMenu",  "via": "click Edit Mode chevron" },
+    { "from": "SpreadsheetWithData", "to": "AppChrome.ShareDialog",   "via": "click Share button" },
+
+    { "from": "WPSHome",              "to": "DocsHome",                          "via": "click Docs in left nav" },
+    { "from": "WPSHome",              "to": "SheetsHome",                        "via": "location.href = /launch/sheet (empty in this account)" },
+    { "from": "WPSHome",              "to": "SlidesHome",                        "via": "location.href = /launch/slide (empty in this account)" },
+
+    { "from": "ContextMenu.Cell",     "to": "FormatCellsDialog.Number",          "via": "click Format Cells (Number tab is default)" },
+    { "from": "FormatCellsDialog.Number","to": "FormatCellsDialog.Number.dropdown","via": "click General format dropdown" },
+    { "from": "FormatCellsDialog.Number","to": "FormatCellsDialog.Cell",           "via": "click Cell tab" },
+    { "from": "FormatCellsDialog.Number","to": "FormatCellsDialog.Text",           "via": "click Text tab" },
+
+    { "from": "SpreadsheetWithData",  "to": "StatusBar.range-selected",          "via": "select B2:B6 — Sum/Average/Count appear at bottom" },
+    { "from": "SpreadsheetWithData",  "to": "StatusBar.sheet-list-menu",         "via": "click ≡ button bottom-left of sheet tabs row" },
+    { "from": "SpreadsheetWithData",  "to": "StatusBar.zoom-dropdown",           "via": "click zoom % at bottom-right" },
+
+    { "from": "Ribbon.Insert",            "to": "PivotTableDialog.create",      "via": "click PivotTable button" },
+    { "from": "PivotTableDialog.create",  "to": "PivotTableDialog.configured",  "via": "click OK (creates new sheet + pivot fields panel)" },
+    { "from": "PivotTableDialog.configured","to": "PivotTableDialog.display",    "via": "click Display tab" },
+    { "from": "PivotTableDialog.configured","to": "PivotTableDialog.with-fields","via": "check field checkboxes (Month, Revenue)" }
+  ],
+  "deferred": {
+    "_note": "Frontier items not yet captured at depth N. Pattern is identical to captured states; same 5-artifact set per node.",
+    "ribbon_dropdowns_not_yet_captured": [
+      "Ribbon.Home: FontFamily, FontSize, FillColor, Border, TextColor, Alignment chevron, Freeze, Conditional Format, Sort & Filter, Find",
+      "Ribbon.Insert: PivotTable.flyout, Cell.flyout, Row & Column.flyout, Checkbox.flyout, Drop-Down List.flyout, Picture.flyout, Symbol.flyout, Document watermark.flyout",
+      "Ribbon.Data: every dropdown",
+      "Ribbon.Formulas: function library dropdowns",
+      "Ribbon.Collaboration: every dropdown",
+      "Ribbon.View: Zoom, Window arrangement, Show/Hide toggles",
+      "Ribbon.Efficiency: AI features"
+    ],
+    "chart_subtype_renders": "All 10 chart families × their subtypes (~40 total). v1 captured these to _raw/v1/components/Charts/* (PNG only). Recapture with full artifact set deferred.",
+    "chart_edit_panels": "After inserting a chart, 4 side-toolbar icons (data, edit, paint, settings) open panels with tabs. Not yet captured.",
+    "dialogs": "Format Cells (right-click cell > Format Cells), Pivot Table config, Conditional Formatting rules editor, Sort/Filter dialog, Find & Replace dialog.",
+    "status_bar": "Zoom slider, sheet-list ≡, view-mode toggles, summary-stats config (right-click status bar).",
+    "leftnav_other_sections": "Drive, Apps, Docs (writer), Slides — out of scope (Sheets focus)."
+  }
+}

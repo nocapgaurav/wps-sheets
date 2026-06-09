@@ -1,0 +1,1 @@
+{ "name": "ContextMenu.Range", "kind": "context-menu", "parent_state": "SpreadsheetWithData", "depth_from_root": 2, "captured_at": "2026-05-25T12:28:00Z", "via": "select A1:C5 then right-click on range" }

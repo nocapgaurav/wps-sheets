@@ -1,0 +1,1 @@
+{ "name": "PivotTableDialog.variations.row-only", "kind": "screen", "parent_state": "PivotTableDialog.configured", "depth_from_root": 5, "captured_at": "2026-05-25T13:28:00Z", "via": "check Month only → Row zone populated, no Value/Column", "rendered_pivot": "A3:A10 listing Jan,Feb,Mar,Apr,May,Total,Grand Total" }

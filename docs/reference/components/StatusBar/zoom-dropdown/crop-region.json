@@ -1,0 +1,6 @@
+{
+  "parent_screen": "SpreadsheetWithData",
+  "region_label": "StatusBar.zoom-dropdown",
+  "notes": "Bottom status bar region; exact bbox not available from v2 captures.",
+  "available": false
+}

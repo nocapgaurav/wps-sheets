@@ -1,0 +1,10 @@
+{
+  "name": "Cross-Table Reference",
+  "menuClass": "ks-menu ks-component-panel component-dropdown-popup kd-popup-panel",
+  "menuRect": {
+    "top": 79,
+    "left": 1703,
+    "w": 217.484375,
+    "h": 123
+  }
+}

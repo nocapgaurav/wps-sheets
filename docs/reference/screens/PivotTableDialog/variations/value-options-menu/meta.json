@@ -1,0 +1,1 @@
+{ "name": "PivotTableDialog.variations.value-options-menu", "kind": "menu", "parent_state": "PivotTableDialog.with-fields", "depth_from_root": 6, "captured_at": "2026-05-25T13:30:00Z", "via": "click ⋮ on 'Sum of Revenue' chip in Value zone" }

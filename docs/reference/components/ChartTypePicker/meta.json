@@ -1,0 +1,9 @@
+{
+  "name": "ChartTypePicker",
+  "kind": "component",
+  "parent_screen": "Ribbon.Insert",
+  "flyouts": ["Column","Line","Pie","Bar","Area","Scatter","Stock","Radar","Combo","Sparkline"],
+  "families": ["Column","Line","Pie","Bar","Area","Scatter","Stock","Radar","Combo","Sparkline"],
+  "source": "_raw/v1/screens/ChartTypePicker + components/ChartTypePicker",
+  "notes": "flyouts/ = picker overlays with standard 5-artifact set. families/ = rendered chart PNG-only from _raw/v1."
+}

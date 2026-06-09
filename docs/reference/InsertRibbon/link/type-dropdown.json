@@ -1,0 +1,43 @@
+{
+  "rect": {
+    "x": 522,
+    "y": 487,
+    "w": 382,
+    "h": 334
+  },
+  "html": "<div data-fullviewport=\"true\" data-keep-edit=\"true\" class=\"ks-menu ks-component-panel et-hyper-link-type-panel component-dropdown-popup kd-popup-panel\" tabindex=\"0\" data-level=\"1\" style=\"left: 521.531px; top: 487px; height: auto;\"><div class=\"ks-menu-content\"><div class=\"ks-component-panel-content\"><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><span class=\"item-ellipse-text\">Link</span></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><span class=\"item-ellipse-text\">Cell</span></div></div></div><div class=\"ks-component-panel-item fold\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><span>Worksheet</span><div class=\"wo-button\"><button type=\"button\" class=\"kd-button kd-button-light kd-button-sm kd-button-icon\"><i class=\"kd-icon kd-icon-arrow_triangle_up\" style=\"line-height: 0;\"><svg width=\"1em\" height=\"1em\" viewBox=\"0 0 16 16\" fill=\"none\" stroke-width=\"1.5\"><g id=\"group-0\" stroke=\"#757575\" fill=\"#757575\"><path d=\"M11.3974 9.97612C11.6763 10.4224 11.3538 11 10.8258 11L5.1739 11C4.65395 11 4.33063 10.4377 4.59322 9.99104C5.59114 8.29358 6.32925 7.03806 7.33234 5.33181C7.58824 4.89652 8.21756 4.88772 8.48519 5.31598L11.3974 9.97612Z\" stroke=\"none\"></path></g></svg></i></button></div></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><span class=\"item-ellipse-text\">Sheet1</span></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><span class=\"item-ellipse-text\">Dashboard</span></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><span class=\"item-ellipse-text\">Dashboard (2)</span></div></div></div><div class=\"ks-component-panel-item fold\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><span>Defined Name</span><div class=\"wo-button\"><button type=\"button\" class=\"kd-button kd-button-light kd-button-sm kd-button-icon\"><i class=\"kd-icon kd-icon-arrow_triangle_down\" style=\"line-height: 0;\"><svg width=\"1em\" height=\"1em\" viewBox=\"0 0 16 16\" fill=\"none\" stroke-width=\"1.5\"><g id=\"group-0\" stroke=\"#6B6B6B\" fill=\"#6B6B6B\"><path d=\"M4.60262 6.02388C4.32371 5.57757 4.64617 5 5.17425 5H10.8261C11.346 5 11.6694 5.5623 11.4068 6.00896C10.4089 7.70642 9.67075 8.96194 8.66766 10.6682C8.41176 11.1035 7.78244 11.1123 7.51481 10.684L4.60262 6.02388Z\" stroke=\"none\"></path></g></svg></i></button></div></div></div></div><div class=\"ks-component-panel-item fold\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><span>AirScript Script</span><div class=\"wo-button\"><button type=\"button\" class=\"kd-button kd-button-light kd-button-sm kd-button-icon\"><i class=\"kd-icon kd-icon-arrow_triangle_up\" style=\"line-height: 0;\"><svg width=\"1em\" height=\"1em\" viewBox=\"0 0 16 16\" fill=\"none\" stroke-width=\"1.5\"><g id=\"group-0\" stroke=\"#757575\" fill=\"#757575\"><path d=\"M11.3974 9.97612C11.6763 10.4224 11.3538 11 10.8258 11L5.1739 11C4.65395 11 4.33063 10.4377 4.59322 9.99104C5.59114 8.29358 6.32925 7.03806 7.33234 5.33181C7.58824 4.89652 8.21756 4.88772 8.48519 5.31598L11.3974 9.97612Z\" stroke=\"none\"></path></g></svg></i></button></div></div></div></div></div></div></div>",
+  "options": [
+    {
+      "label": "Link",
+      "hasSubmenu": false
+    },
+    {
+      "label": "Cell",
+      "hasSubmenu": false
+    },
+    {
+      "label": "Worksheet",
+      "hasSubmenu": true
+    },
+    {
+      "label": "Sheet1",
+      "hasSubmenu": false
+    },
+    {
+      "label": "Dashboard",
+      "hasSubmenu": false
+    },
+    {
+      "label": "Dashboard (2)",
+      "hasSubmenu": false
+    },
+    {
+      "label": "Defined Name",
+      "hasSubmenu": true
+    },
+    {
+      "label": "AirScript Script",
+      "hasSubmenu": true
+    }
+  ]
+}

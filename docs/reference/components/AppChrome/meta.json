@@ -1,0 +1,8 @@
+{
+  "name": "AppChrome",
+  "kind": "component",
+  "parent_screen": "SpreadsheetWithData",
+  "sub_components": ["HamburgerMenu","EditModeMenu","ShareDialog"],
+  "states": ["idle"],
+  "source": "components/AppChrome"
+}

@@ -1,0 +1,1 @@
+export { WpsLogo } from "./WpsLogo";

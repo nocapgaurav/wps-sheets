@@ -1,0 +1,1 @@
+{ "name": "Dashboard.populated", "kind": "screen", "parent_state": "Dashboard.empty", "depth_from_root": 3, "captured_at": "2026-05-25T12:50:00Z", "via": "Bar Chart component placed via chart editor + OK", "components_visible": ["Bar Chart card (Unnamed chart, 6 months data, dual-axis Revenue+Growth)"] }

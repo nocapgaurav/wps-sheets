@@ -1,0 +1,10 @@
+{
+  "name": "CellGrid.drag.column-resize.during-resize",
+  "kind": "drag-state",
+  "parent_state": "SpreadsheetWithData",
+  "depth_from_root": 3,
+  "captured_at": "2026-05-25T12:15:00Z",
+  "via": "mouse.down at (110,146) on A/B header boundary, then mouse.move to (170,146) in 10 steps",
+  "feature": "column-resize",
+  "notes": "Column-resize WORKS. WPS shows an inline 'Pixels: 130' tooltip near the dragged boundary indicating the new column width in pixels. No dashed preview line was visible (preview is on canvas), but the live tooltip is the key affordance."
+}

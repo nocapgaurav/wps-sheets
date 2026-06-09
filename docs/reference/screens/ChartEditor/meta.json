@@ -1,0 +1,11 @@
+{
+  "name": "ChartEditor",
+  "kind": "modal-dialog",
+  "route": null,
+  "depth": 4,
+  "scope_note": "Dashboard-scoped chart editor",
+  "states": ["tab-type-and-data", "tab-chart-style", "tab-chart-style-theme-color-open", "tab-chart-style-elements-expanded", "chart-type-dropdown-open"],
+  "components": [],
+  "manual_name": false,
+  "source": "screens/ChartEditor"
+}

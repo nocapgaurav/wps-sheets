@@ -1,0 +1,26 @@
+{
+  "kind": "dropdown",
+  "parent_state": "Ribbon.Formulas",
+  "name": "CrossTableReference",
+  "label": "Cross-Table Reference",
+  "trigger": {
+    "type": "ribbon-button",
+    "selector": "button.kd-button.kd-button-dropdown",
+    "match_by_label": "Cross-Table Reference"
+  },
+  "menu": {
+    "class": "ks-menu ks-component-panel component-dropdown-popup kd-popup-panel",
+    "rect": {
+      "top": 79,
+      "left": 1703,
+      "w": 217.484375,
+      "h": 123
+    }
+  },
+  "source_url": "https://ap.wps.com/l/cbCaebBtGWJ06KhH",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "captured_at": "2026-05-25"
+}

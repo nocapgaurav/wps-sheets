@@ -1,0 +1,8 @@
+{
+  "name": "WPSHome",
+  "route": "https://docs.wps.com/?from=officialweb",
+  "parent": null,
+  "depth_from_root": 0,
+  "captured_at": "2026-05-25",
+  "components": ["LeftSidebar", "TopBar", "CreateFileCard", "QuickAccessTabs", "FileList"]
+}

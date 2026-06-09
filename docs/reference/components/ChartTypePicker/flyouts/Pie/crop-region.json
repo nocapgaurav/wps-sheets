@@ -1,0 +1,7 @@
+{
+  "parent_screen": "Ribbon.Insert",
+  "region_label": "ChartTypePicker.Pie.flyout",
+  "trigger_icon_cx": 1482,
+  "notes": "Flyout opens below ribbon at trigger icon; exact y/height varies. Screenshot captures full flyout.",
+  "available": false
+}

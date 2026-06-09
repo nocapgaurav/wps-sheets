@@ -1,0 +1,1 @@
+export { SlidesFilesPage } from "./SlidesFilesPage";

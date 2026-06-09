@@ -1,0 +1,6 @@
+{
+  "parent_screen": "SpreadsheetWithData",
+  "region_label": "Ribbon.Home",
+  "notes": "Full-width ribbon strip; crop coordinates not available (no AX bounding box in v2 captures). Use full-width of SpreadsheetWithData screenshot at ribbon height (~84px from top).",
+  "available": false
+}

@@ -1,0 +1,1 @@
+export { EfficiencyRibbon } from "./EfficiencyRibbon";

@@ -1,0 +1,22 @@
+{
+  "button": {
+    "x": 159.7109375,
+    "y": 47,
+    "width": 72.0078125,
+    "height": 28,
+    "top": 47,
+    "right": 231.71875,
+    "bottom": 75,
+    "left": 159.7109375
+  },
+  "popups": [
+    {
+      "cls": "ks-menu ks-component-panel et-cmd-bar-cell-menu component-dropdown-popup kd-popup-panel",
+      "x": 160,
+      "y": 79,
+      "w": 251,
+      "h": 159,
+      "text": ".kd-stroke-width-icon-regular{stroke-width:var(--kd-stroke-width-icon-regular, 1px); }.kd-stroke-width-icon-bold{stroke-width:1.2px; stroke-width:var(--kd-stroke-width-icon-bold, 1.2px); }.kd-color-icon-primary{fill:#333333; fill:var(--kd-color-icon-primary, #333333); stroke:#333333; stroke:var(--kd-color-icon-primary, #333333); }.kd-color-icon-green-primary{fill:#20804E; fill:var(--kd-color-icon-"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+/* One A4 sheet. Width/height are set inline based on the active PageSize. */
+.page {
+  background-color: var(--page-color, #ffffff);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  box-sizing: border-box;
+  position: relative;
+  margin: 0 auto 20px auto;
+  display: flex;
+  flex-direction: column;
+  overflow: visible;
+}
+
+.brandStamp {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: rgba(13, 13, 13, 0.46);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 20px;
+}
+
+.pageContent {
+  flex: 1 1 auto;
+  box-sizing: border-box;
+  overflow: hidden;
+  position: relative;
+}
+
+/* ProseMirror surface — globals because Tiptap renders ProseMirror nodes outside CSS-module scope. */
+.pageContent :global(.wps-prosemirror) {
+  outline: none;
+  font-family: var(--font-document, "Aptos", "Inter", "Segoe UI", system-ui, sans-serif);
+  font-size: 12pt;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #0d0d0d;
+  min-height: 100%;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.pageContent :global(.wps-prosemirror p) {
+  margin: 0 0 8px 0;
+}
+
+.pageContent :global(.wps-prosemirror p:last-child) {
+  margin-bottom: 0;
+}
+
+.pageContent :global(.wps-prosemirror h1) {
+  font-size: 26pt;
+  font-weight: 600;
+  margin: 12pt 0 8pt 0;
+}
+
+.pageContent :global(.wps-prosemirror h2) {
+  font-size: 20pt;
+  font-weight: 600;
+  margin: 10pt 0 6pt 0;
+}
+
+.pageContent :global(.wps-prosemirror h3) {
+  font-size: 16pt;
+  font-weight: 600;
+  margin: 8pt 0 4pt 0;
+}
+
+.pageContent :global(.wps-prosemirror strong),
+.pageContent :global(.wps-prosemirror b) {
+  font-weight: 700;
+}
+
+.pageContent :global(.wps-prosemirror ul),
+.pageContent :global(.wps-prosemirror ol) {
+  padding-left: 24px;
+  margin: 0 0 8px 0;
+}
+
+.pageContent :global(.wps-prosemirror blockquote) {
+  border-left: 3px solid #d1d5db;
+  padding-left: 12px;
+  color: #4b5563;
+  margin: 8px 0;
+}
+
+.pageContent :global(.wps-prosemirror table) {
+  border-collapse: collapse;
+  table-layout: fixed;
+  width: 100%;
+  margin: 8px 0;
+  overflow: hidden;
+}
+
+.pageContent :global(.wps-prosemirror table td),
+.pageContent :global(.wps-prosemirror table th) {
+  border: 1px solid #d1d5db;
+  padding: 6px 8px;
+  vertical-align: top;
+  position: relative;
+}
+
+.pageContent :global(.wps-prosemirror img) {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.pageContent :global(.wps-prosemirror a) {
+  color: #2563eb;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* Placeholder caret styles when the editor is empty */
+.pageContent :global(.wps-prosemirror.ProseMirror-focused) {
+  caret-color: #0d0d0d;
+}
+
+/* Selection */
+.pageContent :global(.wps-prosemirror ::selection) {
+  background-color: rgba(37, 99, 235, 0.18);
+}

@@ -1,0 +1,10 @@
+{
+  "name": "PivotTableDialog.drag.field-to-filter.during-drag",
+  "kind": "drag-state",
+  "parent_state": "SpreadsheetWithData",
+  "depth_from_root": 3,
+  "captured_at": "2026-05-25T12:18:30Z",
+  "via": "mouse.down at Growth field (1735,463), then mouse.move to (1680,620) in 10 steps",
+  "feature": "pivot-field-drag",
+  "notes": "Pivot field drag WORKS. A ghost/preview card of the dragged 'Growth' field is rendered at the cursor location (visible near y=620). The source row 'Growth' in the field list also gets a highlighted/active background while dragging. Drop-zone preview not visible at this mid-drag position; expect it to highlight once over the Filter box."
+}

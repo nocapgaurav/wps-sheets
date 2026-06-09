@@ -1,0 +1,13 @@
+{
+  "name": "PivotTableDialog",
+  "kind": "dialog",
+  "route": null,
+  "depth": 3,
+  "parent": "Ribbon.Insert",
+  "trigger": "Insert ribbon > PivotTable button",
+  "states": ["create", "configured", "display-tab", "with-fields"],
+  "variations": ["calculated-field-dialog","calculated-field-form","column-add-picker","filter-add-picker","right-click-menu","row-add-picker","row-col-value","row-filter-dropdown","row-only","show-as-submenu","summarize-by-submenu","value-add-picker","value-options-menu"],
+  "drag_states": ["field-idle","during-drag","after-drop"],
+  "manual_name": false,
+  "source": "screens/PivotTableDialog"
+}

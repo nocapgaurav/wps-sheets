@@ -1,0 +1,1 @@
+{ "name": "PivotTableDialog.variations.value-add-picker", "kind": "dropdown", "parent_state": "PivotTableDialog.configured", "depth_from_root": 5, "captured_at": "2026-05-25T13:25:00Z", "via": "click + button next to Value section header", "options": ["Month","Revenue","Growth","Date","Status"] }

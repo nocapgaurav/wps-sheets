@@ -1,0 +1,1 @@
+{ "name": "StatusBar.range-selected", "kind": "status", "parent_state": "SpreadsheetWithData", "depth_from_root": 2, "captured_at": "2026-05-25T12:55:00Z", "via": "select range B2:B6 to surface Sum/Average/Count in status bar" }

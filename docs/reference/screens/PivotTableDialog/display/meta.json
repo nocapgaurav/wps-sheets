@@ -1,0 +1,1 @@
+{ "name": "PivotTableDialog.display", "kind": "dialog-tab", "parent_state": "PivotTableDialog.configured", "depth_from_root": 5, "captured_at": "2026-05-25T13:12:00Z", "via": "click Display tab in PivotTable Fields panel" }

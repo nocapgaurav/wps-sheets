@@ -1,0 +1,11 @@
+{
+  "screen": "SpreadsheetWithData",
+  "components": [
+    { "name": "Ribbon", "role": "tabgroup", "crop_region": null },
+    { "name": "FormulaBar", "role": "toolbar", "crop_region": null },
+    { "name": "NameBox", "role": "textfield", "crop_region": null },
+    { "name": "CellGrid", "role": "scrollarea", "crop_region": null },
+    { "name": "SheetTabs", "role": "tabgroup", "crop_region": null },
+    { "name": "StatusBar", "role": "group", "crop_region": null }
+  ]
+}

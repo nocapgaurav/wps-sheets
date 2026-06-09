@@ -1,0 +1,1 @@
+{ "name": "PivotTableDialog.variations.column-add-picker", "kind": "dropdown", "parent_state": "PivotTableDialog.configured", "depth_from_root": 5, "captured_at": "2026-05-25T13:26:00Z", "via": "click + button next to Column section header" }

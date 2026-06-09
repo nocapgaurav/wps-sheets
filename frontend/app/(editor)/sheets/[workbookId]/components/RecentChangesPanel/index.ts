@@ -1,0 +1,1 @@
+export { RecentChangesPanel } from "./RecentChangesPanel";

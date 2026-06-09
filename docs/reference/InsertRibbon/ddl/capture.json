@@ -1,0 +1,23 @@
+{
+  "buttonRect": {
+    "x": 487.1953125,
+    "y": 47,
+    "width": 144.1328125,
+    "height": 28,
+    "top": 47,
+    "right": 631.328125,
+    "bottom": 75,
+    "left": 487.1953125
+  },
+  "popups": [
+    {
+      "cls": "ks-menu ks-component-panel et_validation_custom_list component-dropdown-popup kd-popup-panel",
+      "x": 487,
+      "y": 79,
+      "w": 354,
+      "h": 258
+    }
+  ],
+  "bestHtml": "<div data-fullviewport=\"true\" data-keep-edit=\"true\" class=\"ks-menu ks-component-panel et_validation_custom_list component-dropdown-popup kd-popup-panel\" tabindex=\"0\" data-level=\"1\" style=\"left:487.1953125px;top:79px\"><div class=\"ks-menu-content\"><div class=\"ks-component-panel-content\"><div class=\"title\">Apply an existing Drop-Down List:</div><div class=\"list\"><div class=\"list-items\"><div class=\"wo-button\"><button type=\"button\" class=\"kd-button kd-button-secondary kd-button-m\"><span class=\"kd-button-children pure\"><div class=\"item\">Yes</div><div class=\"item\">No</div></span></button></div></div><div class=\"list-items\"><div class=\"wo-button\"><button type=\"button\" class=\"kd-button kd-button-secondary kd-button-m\"><span class=\"kd-button-children pure\"><div class=\"item\">Not Started</div><div class=\"item\">In Progress</div><div class=\"item\">Completed</div></span></button></div></div><div class=\"list-items\"><div class=\"wo-button\"><button type=\"button\" class=\"kd-button kd-button-secondary kd-button-m\"><span class=\"kd-button-children pure\"><div class=\"item\">A</div><div class=\"item\">B</div><div class=\"item\">C</div></span></button></div></div></div><div><div class=\"bar\"></div><div class=\"custom-btn\"><div class=\"wo-button is-block\"><button alt-sc-position=\"left\" type=\"button\" class=\"kd-button kd-button-light kd-button-m\"><span class=\"kd-button-children pure\">Custom Drop-Down List</span></button></div></div><div class=\"clear-btn\"><div class=\"wo-button is-block\"><button alt-sc-position=\"left\" type=\"button\" class=\"kd-button kd-button-light kd-button-m\"><span class=\"kd-button-children pure\">Clear Drop-Down List</span></button></div></div></div></div></div></div>",
+  "bestText": "Apply an existing Drop-Down List:YesNoNot StartedIn ProgressCompletedABCCustom Drop-Down ListClear Drop-Down List"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "StatusBar",
+  "kind": "component",
+  "parent_screen": "SpreadsheetWithData",
+  "sub_states": ["range-selected","sheet-list-menu","zoom-dropdown"],
+  "source": "components/StatusBar"
+}

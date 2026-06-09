@@ -1,0 +1,6 @@
+{
+  "parent_screen": "SpreadsheetWithData",
+  "region_label": "AppChrome.ShareDialog",
+  "notes": "Overlaid menu/dialog; position tied to trigger button in top chrome bar. Crop not available.",
+  "available": false
+}

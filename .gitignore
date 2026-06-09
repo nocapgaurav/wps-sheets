@@ -1,0 +1,7 @@
+reference/wps-docs-insert
+reference/docs
+frontend/node_modules
+frontend/.next
+**/__pycache__
+**/*.pyc
+.mypy_cache

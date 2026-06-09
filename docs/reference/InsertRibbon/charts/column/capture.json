@@ -1,0 +1,11 @@
+{
+  "rect": {
+    "x": 1395,
+    "y": 79,
+    "w": 66,
+    "h": 160
+  },
+  "cls": "component-dropdown-popup kd-popup-panel",
+  "itemCount": 9,
+  "html": "<div class=\"component-dropdown-popup kd-popup-panel\" tabindex=\"0\" data-level=\"1\" style=\"left:1395.0546875px;top:79px;left:1395.0546875px;top:79px\"><div data-fullviewport=\"true\" data-keep-edit=\"true\" class=\"ks-menu ks-component-panel chart-submenu-panel\" tabindex=\"0\"><div class=\"ks-menu-content\"><div class=\"ks-component-panel-content\"><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_histogram1 undefined icons icons-chart icons-chart-36_histogram1\"></i></div></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_histogram2 undefined icons icons-chart icons-chart-36_histogram2\"></i></div></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_histogram3 undefined icons icons-chart icons-chart-36_histogram3\"></i></div></div></div></div></div></div></div></div>"
+}

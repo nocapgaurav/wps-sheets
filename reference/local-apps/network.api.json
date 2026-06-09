@@ -1,0 +1,36 @@
+[
+  {
+    "phase": "response",
+    "url": "http://localhost:3000/api/docssvr/api/v1/user/menus",
+    "method": "GET",
+    "status": 200,
+    "resourceType": "fetch",
+    "headers": {
+      "content-length": "727",
+      "date": "Mon, 25 May 2026 09:59:14 GMT",
+      "content-type": "application/json",
+      "vary": "Accept-Encoding",
+      "server": "uvicorn",
+      "connection": "close"
+    },
+    "ts": 1779703155041,
+    "body": "{\"menus\":[{\"id\":1,\"key\":\"Home\",\"pin_able\":false,\"pin_state\":\"pinned\",\"type\":\"permanent\",\"weight\":1},{\"id\":2,\"key\":\"Drive\",\"pin_able\":false,\"pin_state\":\"pinned\",\"type\":\"permanent\",\"weight\":2},{\"id\":14,\"key\":\"BusinessTry\",\"pin_able\":false,\"pin_state\":\"pinned\",\"type\":\"permanent\",\"weight\":3},{\"id\":4,\"key\":\"Apps\",\"pin_able\":false,\"pin_state\":\"pinned\",\"type\":\"permanent\",\"weight\":4},{\"id\":5,\"key\":\"Docs\",\"pin_able\":false,\"pin_state\":\"pinned\",\"type\":\"docs\",\"weight\":5},{\"id\":7,\"key\":\"Slides\",\"pin_able\":false,\"pin_state\":\"pinned\",\"type\":\"docs\",\"weight\":6},{\"id\":6,\"key\":\"Sheets\",\"pin_able\":false,\"pin_state\":\"pinned\",\"type\":\"docs\",\"weight\":7},{\"id\":8,\"key\":\"AirPage\",\"pin_able\":false,\"pin_state\":\"pinned\",\"type\":\"docs\",\"weight\":8}]}"
+  },
+  {
+    "phase": "response",
+    "url": "http://localhost:3000/api/v3/userinfo",
+    "method": "GET",
+    "status": 200,
+    "resourceType": "fetch",
+    "headers": {
+      "content-length": "424",
+      "date": "Mon, 25 May 2026 09:59:14 GMT",
+      "content-type": "application/json",
+      "vary": "Accept-Encoding",
+      "server": "uvicorn",
+      "connection": "close"
+    },
+    "ts": 1779703155041,
+    "body": "{\"avatar\":\"https://avatar.qwps.com/avatar/S3VzaGFsIFRhbGF0aQ\",\"curtime\":1779703155,\"first_login\":0,\"id\":747887098,\"is_company_account\":false,\"is_plus\":true,\"name\":\"Kushal Talati\",\"privilege\":{\"create_group\":true,\"remain_group_num\":10000000000},\"regtime\":1779697955,\"roamingswitch\":0,\"status\":\"active\",\"vipinfo\":{\"enabled\":null,\"expire_time\":2090740645,\"has_ad\":1,\"memberid\":10,\"name\":\"注册用户\"},\"web_guide_versions\":[]}"
+  }
+]

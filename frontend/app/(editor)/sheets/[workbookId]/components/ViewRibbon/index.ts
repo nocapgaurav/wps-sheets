@@ -1,0 +1,1 @@
+export { ViewRibbon } from "./ViewRibbon";

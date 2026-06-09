@@ -1,0 +1,13 @@
+{
+  "name": "FormatCellsDialog",
+  "kind": "dialog",
+  "route": null,
+  "depth": 3,
+  "parent": "ContextMenu.Cell",
+  "trigger": "right-click cell > Format Cells",
+  "states": ["tab-number", "tab-number-dropdown-open", "tab-cell", "tab-text"],
+  "components": [],
+  "notes": "WPS has only 3 tabs: Number, Cell, Text. Excel tabs (Alignment/Font/Border/Fill/Protection) do NOT exist in WPS.",
+  "manual_name": false,
+  "source": "screens/FormatCellsDialog"
+}

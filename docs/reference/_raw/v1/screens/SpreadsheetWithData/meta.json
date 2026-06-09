@@ -1,0 +1,19 @@
+{
+  "name": "SpreadsheetWithData",
+  "route": "https://ap.wps.com/l/cbCaebBtGWJ06KhH",
+  "parent": "WPSHome",
+  "depth_from_root": 1,
+  "captured_at": "2026-05-25",
+  "components": ["Ribbon", "FormulaBar", "NameBox", "CellGrid", "SheetTabs", "StatusBar"],
+  "seed_data": {
+    "A1:E1": ["Month", "Revenue", "Growth", "Date", "Status"],
+    "A2:E6": [
+      ["January",  1250.5,  0.12,  "2026-01-15", "Active"],
+      ["February", 1380.75, 0.085, "2026-02-15", "Active"],
+      ["March",    1420.0, -0.03,  "2026-03-15", "Hold"],
+      ["April",    1675.25, 0.18,  "2026-04-15", "Active"],
+      ["May",      1890.5,  0.128, "2026-05-15", "Active"]
+    ],
+    "A7:E7": ["Total", "=SUM(B2:B6)", "=AVERAGE(C2:C6)", "=MAX(D2:D6)", "=COUNTIF(E2:E6,\"Active\")"]
+  }
+}

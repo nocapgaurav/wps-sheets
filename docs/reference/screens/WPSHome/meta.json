@@ -1,0 +1,10 @@
+{
+  "name": "WPSHome",
+  "kind": "screen",
+  "route": "https://docs.wps.com/",
+  "depth": 0,
+  "states": ["idle", "populated"],
+  "components": ["LeftSidebar", "TopBar", "CreateFileCard", "QuickAccessTabs", "FileList"],
+  "manual_name": false,
+  "source": "_raw/v1/screens/WPSHome + screens/WPSHome"
+}

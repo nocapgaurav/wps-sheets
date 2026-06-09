@@ -1,0 +1,13 @@
+{
+  "composerCls": "disable-safe-bottom",
+  "components": [
+    "Bar Chart",
+    "Line Chart",
+    "Bar Graph",
+    "Pie Chart",
+    "Composite Chart",
+    "Statistical Number",
+    "Text"
+  ],
+  "sheetTabs": []
+}

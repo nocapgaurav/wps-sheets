@@ -1,0 +1,10 @@
+{
+  "name": "CellGrid.drag.range-move.during-drag",
+  "kind": "drag-state",
+  "parent_state": "SpreadsheetWithData",
+  "depth_from_root": 3,
+  "captured_at": "2026-05-25T12:11:30Z",
+  "via": "mouse.down at (140,265) on selection edge, then mouse.move to (400,295) in 10 steps with 500ms wait",
+  "feature": "range-move",
+  "notes": "No visible drag preview rendered while mouse button held mid-drag. WPS Sheets Web renders the grid on <canvas> (6 canvases detected), so any drag preview would be on the canvas; in this capture no ghost outline appeared. The selection rectangle around A2:B6 remained visible. Visible state change: none vs drag-cursor state."
+}

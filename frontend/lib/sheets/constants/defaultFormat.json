@@ -1,0 +1,21 @@
+{
+  "font_family": "宋体",
+  "font_size": 11,
+  "bold": false,
+  "italic": false,
+  "underline": false,
+  "strikethrough": false,
+  "text_color": "#1F2329",
+  "fill_color": "#FFFFFF",
+  "h_align": null,
+  "v_align": "middle",
+  "wrap": false,
+  "text_overflow": "overflow",
+  "number_format": "general",
+  "number_format_pattern": "",
+  "border_top": "none",
+  "border_right": "none",
+  "border_bottom": "none",
+  "border_left": "none",
+  "border_color": "#D8DBE0"
+}

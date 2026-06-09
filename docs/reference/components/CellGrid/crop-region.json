@@ -1,0 +1,6 @@
+{
+  "parent_screen": "SpreadsheetWithData",
+  "region_label": "CellGrid",
+  "notes": "Main grid area; crop coordinates not available from v1 captures.",
+  "available": false
+}

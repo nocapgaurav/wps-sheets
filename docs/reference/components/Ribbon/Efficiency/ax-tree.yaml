@@ -1,0 +1,151 @@
+- generic [ref=e2]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - button [ref=e8] [cursor=pointer]:
+          - img [ref=e10]
+        - button [ref=e15] [cursor=pointer]:
+          - img [ref=e17]
+        - button [ref=e23] [cursor=pointer]:
+          - img [ref=e25]
+        - generic [ref=e28]:
+          - generic [ref=e30]: Workbook(3)
+          - button [ref=e32] [cursor=pointer]:
+            - img [ref=e35]
+          - button [ref=e40] [cursor=pointer]:
+            - img [ref=e42]
+      - generic [ref=e47]:
+        - generic [ref=e50]:
+          - button "Home" [ref=e51]:
+            - generic [ref=e52]: Home
+          - button "Insert" [ref=e53]:
+            - generic [ref=e54]: Insert
+          - button "Data" [ref=e55]:
+            - generic [ref=e56]: Data
+          - button "Formulas" [ref=e57]:
+            - generic [ref=e58]: Formulas
+          - button "Collaboration" [ref=e59]:
+            - generic [ref=e60]: Collaboration
+          - button "View" [ref=e61]:
+            - generic [ref=e62]: View
+          - button "Efficiency" [ref=e63]:
+            - generic [ref=e64]: Efficiency
+        - button [disabled] [ref=e65]:
+          - img [ref=e67]
+        - button [ref=e70] [cursor=pointer]:
+          - img [ref=e72]
+      - generic [ref=e75]:
+        - button [ref=e77] [cursor=pointer]
+        - button "Share" [ref=e83] [cursor=pointer]:
+          - img [ref=e85]
+          - generic [ref=e90]: Share
+        - button "Edit Mode" [ref=e94] [cursor=pointer]:
+          - img [ref=e97]
+          - generic [ref=e101]: Edit Mode
+          - img [ref=e103]
+        - generic [ref=e107]:
+          - generic:
+            - img
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - generic: Workbook(3)
+          - generic:
+            - button:
+              - generic:
+                - generic:
+                  - img
+          - generic:
+            - generic:
+              - button:
+                - generic:
+                  - img
+  - generic [ref=e108]:
+    - generic [ref=e1638]:
+      - generic [ref=e1641]:
+        - button "Optimize File Size" [ref=e1644] [cursor=pointer]:
+          - img [ref=e1646]
+          - generic [ref=e1652]: Optimize File Size
+        - button "Export as PDF" [ref=e1655] [cursor=pointer]:
+          - img [ref=e1657]
+          - generic [ref=e1663]: Export as PDF
+        - button "Export as Picture" [ref=e1666] [cursor=pointer]:
+          - img [ref=e1668]
+          - generic [ref=e1674]: Export as Picture
+        - button "Export as DBSheet" [ref=e1677] [cursor=pointer]:
+          - img [ref=e1679]
+          - generic [ref=e1690]: Export as DBSheet
+          - img [ref=e1692]
+        - button "Automated process" [ref=e1697] [cursor=pointer]:
+          - img [ref=e1699]
+          - generic [ref=e1704]: Automated process
+        - button "Advanced Development" [ref=e1707] [cursor=pointer]:
+          - img [ref=e1709]
+          - generic [ref=e1715]: Advanced Development
+          - img [ref=e1717]
+        - button "Shortcuts" [ref=e1722] [cursor=pointer]:
+          - img [ref=e1724]
+          - generic [ref=e1727]: Shortcuts
+      - button [ref=e1729] [cursor=pointer]:
+        - img [ref=e1731]
+    - generic [ref=e523]:
+      - generic [ref=e525]:
+        - textbox [ref=e527]: E11
+        - generic [ref=e528]:
+          - generic [ref=e530]:
+            - button [ref=e532] [cursor=pointer]:
+              - img [ref=e534]
+            - button [ref=e539] [cursor=pointer]:
+              - img [ref=e541]
+          - generic [ref=e548]:
+            - button [ref=e551] [cursor=pointer]:
+              - img [ref=e553]
+            - textbox [ref=e565]
+      - generic [ref=e568]:
+        - generic [ref=e570]:
+          - generic:
+            - textbox [active]
+        - generic [ref=e585]:
+          - button [ref=e588] [cursor=pointer]
+          - button [ref=e595] [cursor=pointer]
+        - generic [ref=e598]:
+          - button [ref=e601] [cursor=pointer]
+          - button [ref=e608] [cursor=pointer]
+    - generic [ref=e611]:
+      - generic [ref=e612]:
+        - generic [ref=e613]:
+          - button [ref=e616] [cursor=pointer]:
+            - img [ref=e618]
+          - option "Sheet1" [ref=e630] [cursor=pointer]:
+            - generic [ref=e633]:
+              - generic:
+                - img
+                - img
+              - generic [ref=e634]: Sheet1
+          - button [ref=e638] [cursor=pointer]:
+            - img [ref=e640]
+        - button [ref=e646] [cursor=pointer]:
+          - img [ref=e648]
+      - generic [ref=e653]:
+        - button [ref=e664] [cursor=pointer]:
+          - img [ref=e666]
+        - generic [ref=e675]:
+          - button [ref=e677] [cursor=pointer]:
+            - img [ref=e679]
+          - button "100%" [ref=e682] [cursor=pointer]:
+            - generic [ref=e684]: 100%
+          - button [ref=e686] [cursor=pointer]:
+            - img [ref=e688]
+        - combobox [ref=e692]:
+          - generic [ref=e693]:
+            - button [ref=e695] [cursor=pointer]:
+              - img [ref=e697]
+            - button [ref=e702] [cursor=pointer]:
+              - img [ref=e704]
+        - button [ref=e708] [cursor=pointer]:
+          - img [ref=e710]
+        - button [ref=e717] [cursor=pointer]:
+          - img [ref=e719]
+        - button [ref=e728] [cursor=pointer]:
+          - img [ref=e730]

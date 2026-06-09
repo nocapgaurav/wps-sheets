@@ -1,0 +1,8 @@
+{
+  "name": "ContextMenus",
+  "kind": "component",
+  "parent_screen": "SpreadsheetWithData",
+  "variants": ["Cell","Range","ColumnHeader","RowHeader","SheetTab"],
+  "states": ["idle"],
+  "source": "components/ContextMenus"
+}

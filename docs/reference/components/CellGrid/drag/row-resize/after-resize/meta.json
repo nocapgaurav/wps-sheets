@@ -1,0 +1,10 @@
+{
+  "name": "CellGrid.drag.row-resize.after-resize",
+  "kind": "drag-state",
+  "parent_state": "SpreadsheetWithData",
+  "depth_from_root": 3,
+  "captured_at": "2026-05-25T12:17:00Z",
+  "via": "mouse.up at (20, 210) — released boundary at new position",
+  "feature": "row-resize",
+  "notes": "Row 1 is now visibly taller (approximately 50px vs original ~22px). All rows below shifted down. Header row content is vertically centered/aligned within the larger cell."
+}

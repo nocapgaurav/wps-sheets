@@ -1,0 +1,11 @@
+{
+  "name": "SpreadsheetWithData",
+  "kind": "screen",
+  "route": "https://ap.wps.com/l/cbCaebBtGWJ06KhH",
+  "depth": 1,
+  "active_tab": "Home",
+  "states": ["idle", "populated", "empty"],
+  "components": ["Ribbon", "FormulaBar", "NameBox", "CellGrid", "SheetTabs", "StatusBar"],
+  "manual_name": false,
+  "source": "_raw/v1/screens/SpreadsheetApp + screens/SpreadsheetWithData"
+}

@@ -1,0 +1,1 @@
+export { DocsFilesPage } from "./DocsFilesPage";

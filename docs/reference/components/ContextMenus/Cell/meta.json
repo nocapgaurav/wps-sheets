@@ -1,0 +1,1 @@
+{ "name": "ContextMenu.Cell", "kind": "context-menu", "parent_state": "SpreadsheetWithData", "depth_from_root": 2, "captured_at": "2026-05-25T12:26:00Z", "via": "right-click on cell (x=200,y=200)" }

@@ -1,0 +1,101 @@
+{
+  "line": {
+    "rect": {
+      "x": 1443,
+      "y": 79,
+      "w": 66,
+      "h": 310
+    },
+    "cls": "component-dropdown-popup kd-popup-panel",
+    "html": "<div class=\"component-dropdown-popup kd-popup-panel\" tabindex=\"0\" data-level=\"1\" style=\"left:1443.0546875px;top:79px;left:1443.0546875px;top:79px\"><div data-fullviewport=\"true\" data-keep-edit=\"true\" class=\"ks-menu ks-component-panel chart-submenu-panel\" tabindex=\"0\"><div class=\"ks-menu-content\"><div class=\"ks-component-panel-content\"><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_line1 undefined icons icons-chart icons-chart-36_line1\"></i></div></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_line2 undefined icons icons-chart icons-chart-36_line2\"></i></div></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_line3 undefined icons icons-chart icons-chart-36_line3\"></i></div></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_line4 undefined icons icons-chart icons-chart-36_line4\"></i></div></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_line5 undefined icons icons-chart icons-chart-36_line5\"></i></div></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_line6 undefined icons icons-chart icons-chart-36_line6\"></i></div></div></div></div></div></div></div></div>",
+    "text": ""
+  },
+  "pie": {
+    "rect": {
+      "x": 1491,
+      "y": 79,
+      "w": 66,
+      "h": 210
+    },
+    "cls": "component-dropdown-popup kd-popup-panel",
+    "html": "<div class=\"component-dropdown-popup kd-popup-panel\" tabindex=\"0\" data-level=\"1\" style=\"left:1491.0546875px;top:79px;left:1491.0546875px;top:79px\"><div data-fullviewport=\"true\" data-keep-edit=\"true\" class=\"ks-menu ks-component-panel chart-submenu-panel\" tabindex=\"0\"><div class=\"ks-menu-content\"><div class=\"ks-component-panel-content\"><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_pie1 undefined icons icons-chart icons-chart-36_pie1\"></i></div></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_pie2 undefined icons icons-chart icons-chart-36_pie2\"></i></div></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_pie3 undefined icons icons-chart icons-chart-36_pie3\"></i></div></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_pie4 undefined icons icons-chart icons-chart-36_pie4\"></i></div></div></div></div></div></div></div></div>",
+    "text": ""
+  },
+  "bar": {
+    "rect": {
+      "x": 1539,
+      "y": 79,
+      "w": 66,
+      "h": 160
+    },
+    "cls": "component-dropdown-popup kd-popup-panel",
+    "html": "<div class=\"component-dropdown-popup kd-popup-panel\" tabindex=\"0\" data-level=\"1\" style=\"left:1539.0546875px;top:79px;left:1539.0546875px;top:79px\"><div data-fullviewport=\"true\" data-keep-edit=\"true\" class=\"ks-menu ks-component-panel chart-submenu-panel\" tabindex=\"0\"><div class=\"ks-menu-content\"><div class=\"ks-component-panel-content\"><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_bar1 undefined icons icons-chart icons-chart-36_bar1\"></i></div></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_bar2 undefined icons icons-chart icons-chart-36_bar2\"></i></div></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_bar3 undefined icons icons-chart icons-chart-36_bar3\"></i></div></div></div></div></div></div></div></div>",
+    "text": ""
+  },
+  "area": {
+    "rect": {
+      "x": 1587,
+      "y": 79,
+      "w": 66,
+      "h": 160
+    },
+    "cls": "component-dropdown-popup kd-popup-panel",
+    "html": "<div class=\"component-dropdown-popup kd-popup-panel\" tabindex=\"0\" data-level=\"1\" style=\"left:1587.0546875px;top:79px;left:1587.0546875px;top:79px\"><div data-fullviewport=\"true\" data-keep-edit=\"true\" class=\"ks-menu ks-component-panel chart-submenu-panel\" tabindex=\"0\"><div class=\"ks-menu-content\"><div class=\"ks-component-panel-content\"><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_area1 undefined icons icons-chart icons-chart-36_area1\"></i></div></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_area2 undefined icons icons-chart icons-chart-36_area2\"></i></div></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_area3 undefined icons icons-chart icons-chart-36_area3\"></i></div></div></div></div></div></div></div></div>",
+    "text": ""
+  },
+  "scatter": {
+    "rect": {
+      "x": 1635,
+      "y": 79,
+      "w": 66,
+      "h": 310
+    },
+    "cls": "component-dropdown-popup kd-popup-panel",
+    "html": "<div class=\"component-dropdown-popup kd-popup-panel\" tabindex=\"0\" data-level=\"1\" style=\"left:1635.0546875px;top:79px;left:1635.0546875px;top:79px\"><div data-fullviewport=\"true\" data-keep-edit=\"true\" class=\"ks-menu ks-component-panel chart-submenu-panel\" tabindex=\"0\"><div class=\"ks-menu-content\"><div class=\"ks-component-panel-content\"><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_scatter1 undefined icons icons-chart icons-chart-36_scatter1\"></i></div></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_scatter2 undefined icons icons-chart icons-chart-36_scatter2\"></i></div></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_scatter3 undefined icons icons-chart icons-chart-36_scatter3\"></i></div></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_scatter4 undefined icons icons-chart icons-chart-36_scatter4\"></i></div></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_scatter5 undefined icons icons-chart icons-chart-36_scatter5\"></i></div></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_scatter6 undefined icons icons-chart icons-chart-36_scatter6\"></i></div></div></div></div></div></div></div></div>",
+    "text": ""
+  },
+  "stock": {
+    "rect": {
+      "x": 1683,
+      "y": 79,
+      "w": 66,
+      "h": 210
+    },
+    "cls": "component-dropdown-popup kd-popup-panel",
+    "html": "<div class=\"component-dropdown-popup kd-popup-panel\" tabindex=\"0\" data-level=\"1\" style=\"left:1683.0546875px;top:79px;left:1683.0546875px;top:79px\"><div data-fullviewport=\"true\" data-keep-edit=\"true\" class=\"ks-menu ks-component-panel chart-submenu-panel\" tabindex=\"0\"><div class=\"ks-menu-content\"><div class=\"ks-component-panel-content\"><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_stock1 undefined icons icons-chart icons-chart-36_stock1\"></i></div></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_stock2 undefined icons icons-chart icons-chart-36_stock2\"></i></div></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_stock3 undefined icons icons-chart icons-chart-36_stock3\"></i></div></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_stock4 undefined icons icons-chart icons-chart-36_stock4\"></i></div></div></div></div></div></div></div></div>",
+    "text": ""
+  },
+  "radar": {
+    "rect": {
+      "x": 1731,
+      "y": 79,
+      "w": 66,
+      "h": 160
+    },
+    "cls": "component-dropdown-popup kd-popup-panel",
+    "html": "<div class=\"component-dropdown-popup kd-popup-panel\" tabindex=\"0\" data-level=\"1\" style=\"left:1731.0546875px;top:79px;left:1731.0546875px;top:79px\"><div data-fullviewport=\"true\" data-keep-edit=\"true\" class=\"ks-menu ks-component-panel chart-submenu-panel\" tabindex=\"0\"><div class=\"ks-menu-content\"><div class=\"ks-component-panel-content\"><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_radar1 undefined icons icons-chart icons-chart-36_radar1\"></i></div></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_radar2 undefined icons icons-chart icons-chart-36_radar2\"></i></div></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_radar3 undefined icons icons-chart icons-chart-36_radar3\"></i></div></div></div></div></div></div></div></div>",
+    "text": ""
+  },
+  "combination": {
+    "rect": {
+      "x": 1779,
+      "y": 79,
+      "w": 66,
+      "h": 160
+    },
+    "cls": "component-dropdown-popup kd-popup-panel",
+    "html": "<div class=\"component-dropdown-popup kd-popup-panel\" tabindex=\"0\" data-level=\"1\" style=\"left:1779.0546875px;top:79px;left:1779.0546875px;top:79px\"><div data-fullviewport=\"true\" data-keep-edit=\"true\" class=\"ks-menu ks-component-panel chart-submenu-panel\" tabindex=\"0\"><div class=\"ks-menu-content\"><div class=\"ks-component-panel-content\"><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_combo1 undefined icons icons-chart icons-chart-36_combo1\"></i></div></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_combo2 undefined icons icons-chart icons-chart-36_combo2\"></i></div></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_combo3 undefined icons icons-chart icons-chart-36_combo3\"></i></div></div></div></div></div></div></div></div>",
+    "text": ""
+  },
+  "sparkline": {
+    "rect": {
+      "x": 1827,
+      "y": 79,
+      "w": 66,
+      "h": 160
+    },
+    "cls": "component-dropdown-popup kd-popup-panel",
+    "html": "<div class=\"component-dropdown-popup kd-popup-panel\" tabindex=\"0\" data-level=\"1\" style=\"left:1827.0546875px;top:79px;left:1827.0546875px;top:79px\"><div data-fullviewport=\"true\" data-keep-edit=\"true\" class=\"ks-menu ks-component-panel chart-submenu-panel\" tabindex=\"0\"><div class=\"ks-menu-content\"><div class=\"ks-component-panel-content\"><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_sparkline1 undefined icons icons-chart icons-chart-36_sparkline1\"></i></div></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_sparkline2 undefined icons icons-chart icons-chart-36_sparkline2\"></i></div></div></div></div><div class=\"ks-component-panel-item\"><div role=\"option\" class=\"ks-menu-item\"><div class=\"panel-item-content\"><div class=\"wo-component-icons\"><i class=\"kd-icon icon-36_sparkline3 undefined icons icons-chart icons-chart-36_sparkline3\"></i></div></div></div></div></div></div></div></div>",
+    "text": ""
+  }
+}
